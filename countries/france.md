@@ -1,6 +1,6 @@
 # 🇫🇷 France: all open internships 2027
 
-751 roles, newest first. [Back to the list](../README.md) · [Get the ones that fit your CV by email](https://jobdrop.email/?src=github-country)
+745 roles, newest first. [Back to the list](../README.md) · [Get the ones that fit your CV by email](https://jobdrop.email/?src=github-country)
 
 <table>
 <thead>
@@ -1127,111 +1127,6 @@
 <td>13d</td>
 </tr>
 <tr>
-<td><strong>Wavestone</strong></td>
-<td>Stage de fin d'études - Consultant·e AI et Data Platform (H/F)</td>
-<td>🇫🇷 Puteaux, IDF, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000164355079"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Stage de fin d'études - Consultant·e Artificial Intelligence for Business Transformation (H/F)</td>
-<td>🇫🇷 Puteaux, IDF, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000164353586"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Stage de fin d'études - Consultant·e Agentic &amp; GenAI Engineer (H/F)</td>
-<td>🇫🇷 Puteaux, IDF, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000164354192"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Stage de fin d'études - Consultant·e Machine Learning &amp; AI Engineer (H/F)</td>
-<td>🇫🇷 Puteaux, IDF, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000164354710"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Consultant.e AI &amp; Technology Transformation - Stage de fin d'études (H/F)</td>
-<td>🇫🇷 Puteaux, IDF, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000164351019"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>AI &amp; Cybersecurity Consultant - Stage de fin d'études (H/F)</td>
-<td>🇫🇷 Puteaux, IDF, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000164350978"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>AI &amp; Agentic Engineer - Stage de fin d'études (H/F)</td>
-<td>🇫🇷 Puteaux, IDF, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000164349100"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>AI for Software, Cloud &amp; Operations - Stage de fin d'études (H/F)</td>
-<td>🇫🇷 Puteaux, IDF, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000164350810"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>AI Strategy and Governance - Stage de fin d'études (H/F)</td>
-<td>🇫🇷 Puteaux, IDF, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000164349354"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>IA &amp; SI – Consultant·e Junior - CTO Advisory - stage de fin d'études</td>
-<td>🇫🇷 Paris, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000164254769"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>CTO, CIO &amp; IA - Consultant·e Junior en Transformation Digitale – CTO/CIO Advisory - stage de fin d'études</td>
-<td>🇫🇷 Paris, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000164251852"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Accompagner les Tech Leaders à l'ère de l'IA - Stage de fin d'études</td>
-<td>🇫🇷 Paris, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000164253900"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Cloud &amp; IA - Consultant·e Junior en Transformation Digitale - CTO Advisory – stage de fin d'études</td>
-<td>🇫🇷 Paris, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000164254689"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>IA &amp; Digital Workplace - Consultant·e Junior en Transformation Digitale - CTO Advisory – stage de fin d'études</td>
-<td>🇫🇷 Paris, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000164254185"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Smart Connectivity - Consultant·e Junior en Transformation Digitale - CTO Advisory – stage de fin d'études</td>
-<td>🇫🇷 Paris, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000164251863"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
-</tr>
-<tr>
 <td><strong>Deloitte</strong></td>
 <td>Stagiaire Business Development – Audit Private F/H</td>
 <td>🇫🇷 Paris La Défense</td>
@@ -1278,13 +1173,6 @@
 <td>Intern - Financial Controller  - Paris</td>
 <td>🇫🇷 9th arrondissement of Paris, 75009, Paris, France</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/artefactjobs/jobs/8964063002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>16d</td>
-</tr>
-<tr>
-<td><strong>Artefactlinkedin</strong></td>
-<td>Intern - Financial Controller  - Paris</td>
-<td>🇫🇷 9th arrondissement of Paris, 75009, Paris, France</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/artefactlinkedin/jobs/8964062002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>16d</td>
 </tr>
 <tr>
@@ -1362,13 +1250,6 @@
 <td>Internship – Research Intern &amp; Machine Learning Scientist</td>
 <td>🇫🇷 Levallois-Perret, IDF, France</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000164019029"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>16d</td>
-</tr>
-<tr>
-<td><strong>Sia</strong></td>
-<td>Final year internship - Marketing Data Scientist</td>
-<td>🇫🇷 Paris, IDF, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sia/744000164039714"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>16d</td>
 </tr>
 <tr>
@@ -1617,20 +1498,6 @@
 <td>19d</td>
 </tr>
 <tr>
-<td><strong>Wavestone</strong></td>
-<td>Comment créer de la valeur avec l'IA au sein du SI ? (Stage de fin d'études)</td>
-<td>🇫🇷 Paris, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000163493589"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>19d</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>AI Strategy &amp; Business Transformation - Stage de fin d'études (H/F)</td>
-<td>🇫🇷 Puteaux, IDF, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000163405019"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>19d</td>
-</tr>
-<tr>
 <td><strong>Expanscience</strong></td>
 <td>STAGIAIRE OU ALTERNANT(E) ASSISTANT(E) CHEF(FE) DE PROJET DIGITAL ET TRADE MARKETING</td>
 <td>🇫🇷 Paris la Défense, France</td>
@@ -1719,13 +1586,6 @@
 <td>Offre de stage de fin d'études – IA générative appliquée à l'Architecture d'Entreprise et à la CMDB</td>
 <td>🇫🇷 Paris, Région Île-de-France, France</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/mediaparticipations/744000163243183"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>20d</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Consultant·e Junior en Technologies Emergentes – CTO/CIO Advisory - stage de fin d'études</td>
-<td>🇫🇷 Paris, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000163225819"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>20d</td>
 </tr>
 <tr>
@@ -1859,13 +1719,6 @@
 <td>Stage de fin d'études QSE – Accès sécurité &amp; MASE H/F</td>
 <td>🇫🇷 Lorient, Bretagne, France</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/veoliaenvironnementsa/744000162476480"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>24d</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Comment redéfinir l’expérience collaborateur et le support utilisateur de demain ? (Stage de fin d'études)</td>
-<td>🇫🇷 Paris, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000162457359"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>24d</td>
 </tr>
 <tr>
@@ -2296,118 +2149,6 @@
 <td>32d</td>
 </tr>
 <tr>
-<td><strong>Airbus</strong></td>
-<td>ATR – Internship 2027 - Supply Aerostructure operating Model</td>
-<td>🇫🇷 Toulouse Area</td>
-<td><div align="center"><a href="https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/ATR---Internship-2027---Supply-Aerostructure-operating-Model-_JR10450541"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Airbus</strong></td>
-<td>ATR – Internship 2027  - Transformation méthodologique des SMS</td>
-<td>🇫🇷 Toulouse Area</td>
-<td><div align="center"><a href="https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/ATR---Internship-2027----Transformation-mthodologique-des-SMS_JR10450572"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Airbus</strong></td>
-<td>ATR - Internship 2027 - Process, Methods &amp; Tools Transformation</td>
-<td>🇫🇷 Toulouse Area</td>
-<td><div align="center"><a href="https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/ATR---Internship-2027---Process--Methods---Tools-Transformation_JR10450971"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Airbus</strong></td>
-<td>ATR - Internship - Accounting</td>
-<td>🇫🇷 Toulouse Area</td>
-<td><div align="center"><a href="https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/ATR---Internship---Accounting_JR10450824"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Airbus</strong></td>
-<td>ATR – Internship 2027 - Customs</td>
-<td>🇫🇷 Toulouse Area</td>
-<td><div align="center"><a href="https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/ATR---Internship-2027---Customs_JR10449017"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Airbus</strong></td>
-<td>ATR – Treasury Internship 2027</td>
-<td>🇫🇷 Toulouse Area</td>
-<td><div align="center"><a href="https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/ATR---Treasury-Internship-2027_JR10450805"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Airbus</strong></td>
-<td>ATR – Internship 2027  - Financial Analyst (F/M)</td>
-<td>🇫🇷 Toulouse Area</td>
-<td><div align="center"><a href="https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/ATR---Internship-2027----Financial-Analyst--F-M-_JR10448504"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Airbus</strong></td>
-<td>ATR – Internship 2027  - Development of a tool and methodologies to design next generation aicraft</td>
-<td>🇫🇷 Toulouse Area</td>
-<td><div align="center"><a href="https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/ATR---Internship-2027----Development-of-a-tool-and-methodologies-to-design-next-generation-aicraft_JR10450895"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Airbus</strong></td>
-<td>ATR Internship 2027- Stress/Repair Engineer</td>
-<td>🇫🇷 Toulouse Area</td>
-<td><div align="center"><a href="https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/ATR-Internship-2027--Stress-Repair-Engineer_JR10450734"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Airbus</strong></td>
-<td>ATR – Internship 2027 - Structure Fleet Support Daily repair Engineer</td>
-<td>🇫🇷 Toulouse Area</td>
-<td><div align="center"><a href="https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/ATR---Internship-2027---Structure-Fleet-Support-Daily-repair-Engineer_JR10450674"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Airbus</strong></td>
-<td>ATR - Internship - Electrical Hybrid Systems (F/M)</td>
-<td>🇫🇷 Toulouse Area</td>
-<td><div align="center"><a href="https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/ATR---Internship---Electrical-Hybrid-Systems--F-M-_JR10451223"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Airbus</strong></td>
-<td>ATR – Internship 2027  - Loads Engineer H/F</td>
-<td>🇫🇷 Toulouse Area</td>
-<td><div align="center"><a href="https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/ATR---Internship-2027----Loads-Engineer-H-F_JR10450450"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Airbus</strong></td>
-<td>ATR- Internship 2027 - Automatic Generator of Aircraft Performance Database</td>
-<td>🇫🇷 Toulouse Area</td>
-<td><div align="center"><a href="https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/ATR--Internship-2027---Automatic-Generator-of-Aircraft-Performance-Database_JR10450467"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Airbus</strong></td>
-<td>ATR – Internship 2027  - infra IA et deploiement de LLM</td>
-<td>🇫🇷 Toulouse Area</td>
-<td><div align="center"><a href="https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/ATR---Internship-2027----infra-IA-et-deploiement-de-LLM_JR10450491"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Airbus</strong></td>
-<td>ATR – Internship 2027 - Creative Marketing</td>
-<td>🇫🇷 Toulouse Area</td>
-<td><div align="center"><a href="https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/ATR---Internship-2027---Creative-Marketing_JR10449963"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Airbus</strong></td>
-<td>ATR - Internship- Geospatial Data Science (F/M)</td>
-<td>🇫🇷 Toulouse Area</td>
-<td><div align="center"><a href="https://ag.wd3.myworkdayjobs.com/Airbus/job/Toulouse-Area/ATR---Internship--Geospatial-Data-Science--F-M-_JR10448360"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
 <td><strong>Dacgroup</strong></td>
 <td>Stagiaire - Account Coordination</td>
 <td>🇫🇷 Paris, France</td>
@@ -2482,181 +2223,6 @@
 <td>Auditeur Stagiaire de fin d'études - Toulouse F/H</td>
 <td>🇫🇷 Toulouse</td>
 <td><div align="center"><a href="https://fina.wd103.myworkdayjobs.com/DeloitteRecrute/job/Toulouse/Auditeur-Stagiaire-de-fin-d-tudes---Toulouse--F-H-_R-8171"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Deloitte</strong></td>
-<td>Auditeur Stagiaire de fin d'études - Bordeaux F/H</td>
-<td>🇫🇷 Bordeaux</td>
-<td><div align="center"><a href="https://fina.wd103.myworkdayjobs.com/DeloitteRecrute/job/Bordeaux/Auditeur-Stagiaire-de-fin-d-tudes---Bordeaux--F-H-_R-8170"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Deloitte</strong></td>
-<td>Auditeur stagiaire de fin d'études - Lille F/H</td>
-<td>🇫🇷 Lille</td>
-<td><div align="center"><a href="https://fina.wd103.myworkdayjobs.com/DeloitteRecrute/job/Lille/Auditeur-stagiaire-de-fin-d-tudes---Lille-F-H_R-9154"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Deloitte</strong></td>
-<td>Auditeur stagiaire de fin d'études - Lyon F/H</td>
-<td>🇫🇷 Lyon</td>
-<td><div align="center"><a href="https://fina.wd103.myworkdayjobs.com/DeloitteRecrute/job/Lyon/Auditeur-stagiaire-de-fin-d-tudes---Lyon--F-H-_R-8023"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Deloitte</strong></td>
-<td>Auditeur stagiaire de fin d'études Grands Comptes &amp; Middle Markets – Paris-La Défense F/H</td>
-<td>🇫🇷 Paris La Défense</td>
-<td><div align="center"><a href="https://fina.wd103.myworkdayjobs.com/DeloitteRecrute/job/Paris-La-Dfense/Auditeur-stagiaire-de-fin-d-tudes-Grands-Comptes---Middle-Markets---Paris-La-Dfense-F-H_R-9112"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Deloitte</strong></td>
-<td>Stagiaire Stratégie IT - Organisation et Performance de la DSI F/H</td>
-<td>🇫🇷 Paris La Défense</td>
-<td><div align="center"><a href="https://fina.wd103.myworkdayjobs.com/DeloitteRecrute/job/Paris-La-Dfense/TS-T---Stagiaire-Stratgie-IT---Organisation-et-Performance-de-la-DSI-F-H_R-9473"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Deloitte</strong></td>
-<td>Stagiaire Transformation de la Fonction Finance F/H</td>
-<td>🇫🇷 Paris La Défense</td>
-<td><div align="center"><a href="https://fina.wd103.myworkdayjobs.com/DeloitteRecrute/job/Paris-La-Dfense/Stagiaire-Transformation-de-la-Fonction-Finance-F-H_R-7568"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Deloitte</strong></td>
-<td>Auditeur stagiaire Fonds Publics et Européens - Lille F/H</td>
-<td>🇫🇷 Lille</td>
-<td><div align="center"><a href="https://fina.wd103.myworkdayjobs.com/DeloitteRecrute/job/Lille/Auditeur-stagiaire-Fonds-Publics-et-Europens---Lille-F-H_R-7987"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Deloitte</strong></td>
-<td>Stagiaire en droit de l'immigration - Mobilité Internationale F/H</td>
-<td>🇫🇷 Paris La Défense</td>
-<td><div align="center"><a href="https://fina.wd103.myworkdayjobs.com/DeloitteRecrute/job/Paris-La-Dfense/Stagiaire-en-droit-de-l-immigration---Mobilit-Internationale-F-H_R-9425"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Deloitte</strong></td>
-<td>Stagiaire - Assistant Recrutement Janvier 2027 F/H</td>
-<td>🇫🇷 Paris La Défense</td>
-<td><div align="center"><a href="https://fina.wd103.myworkdayjobs.com/DeloitteRecrute/job/Paris-La-Dfense/Stagiaire---Assistant-Recrutement-Janvier-202-F-H_R-9378"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Deloitte</strong></td>
-<td>Stagiaire en droit de l'immigration - Mobilité Internationale F/H</td>
-<td>🇫🇷 Lyon</td>
-<td><div align="center"><a href="https://fina.wd103.myworkdayjobs.com/DeloitteRecrute/job/Lyon/Stagiaire-en-droit-de-l-immigration---Mobilit-Internationale-F-H_R-9369"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Deloitte</strong></td>
-<td>Stage de fin d'études - Consultant en conception et lancement de nouvelles offres</td>
-<td>🇫🇷 Paris La Défense</td>
-<td><div align="center"><a href="https://fina.wd103.myworkdayjobs.com/DeloitteRecrute/job/Paris-La-Dfense/Stage-de-fin-d-tudes---Consultant-innovation-et-entrepreneur-F-H_R-6739"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Deloitte</strong></td>
-<td>Stagiaire dans les métiers de la trésorerie F/H</td>
-<td>🇫🇷 Paris La Défense</td>
-<td><div align="center"><a href="https://fina.wd103.myworkdayjobs.com/DeloitteRecrute/job/Paris-La-Dfense/Stagiaire-dans-les-mtiers-de-la-trsorerie-F-H_R-9323"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Deloitte</strong></td>
-<td>Stagiaire Consultant(e)– Business Strategy (Industrie &amp; Aéronautique) H/F</td>
-<td>🇫🇷 Paris La Défense</td>
-<td><div align="center"><a href="https://fina.wd103.myworkdayjobs.com/DeloitteRecrute/job/Paris-La-Dfense/Stagiaire-Consultant-e---Business-Strategy--Industrie---Aronautique--H-F_R-9288"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Deloitte</strong></td>
-<td>Stagiaire en Fiscalité Individuelle / Mobilité Internationale F/H</td>
-<td>🇫🇷 Lyon</td>
-<td><div align="center"><a href="https://fina.wd103.myworkdayjobs.com/DeloitteRecrute/job/Lyon/Stagiaire-en-Fiscalit-Individuelle---Mobilit-Internationale-F-H_R-9282"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Deloitte</strong></td>
-<td>Auditeur stagiaire de fin d'études opérations financières F/H</td>
-<td>🇫🇷 Paris La Défense</td>
-<td><div align="center"><a href="https://fina.wd103.myworkdayjobs.com/DeloitteRecrute/job/Paris-La-Dfense/Auditeur-stagiaire-de-fin-d-tudes-oprations-financires--F-H-_R-8026"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Deloitte</strong></td>
-<td>Ingénieurs stagiaire de fin d'études - Paris La Défense F/H</td>
-<td>🇫🇷 Paris La Défense</td>
-<td><div align="center"><a href="https://fina.wd103.myworkdayjobs.com/DeloitteRecrute/job/Paris-La-Dfense/Ingnieurs-stagiaire-de-fin-d-tudes---Paris-La-Dfense---F-H_R-8312"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Deloitte</strong></td>
-<td>Auditeur stagiaire fin d'études audit IT F/H</td>
-<td>🇫🇷 Paris La Défense</td>
-<td><div align="center"><a href="https://fina.wd103.myworkdayjobs.com/DeloitteRecrute/job/Paris-La-Dfense/Auditeur-stagiaire-fin-d-tudes-audit-IT--F-H-_R-8011"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Deloitte</strong></td>
-<td>Auditeur stagiaire de fin d'études - US &amp; Inbound - Paris La Défense - (F/H)</td>
-<td>🇫🇷 Paris La Défense</td>
-<td><div align="center"><a href="https://fina.wd103.myworkdayjobs.com/DeloitteRecrute/job/Paris-La-Dfense/Auditeur-stagiaire-de-fin-d-tudes---US---Inbound---Paris-La-Dfense----F-H-_R-8504"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Deloitte</strong></td>
-<td>Stagiaire de fin d'études Equipe DPO / Privacy Office (F/H)</td>
-<td>🇫🇷 Paris La Défense</td>
-<td><div align="center"><a href="https://fina.wd103.myworkdayjobs.com/DeloitteRecrute/job/Paris-La-Dfense/Stagiaire-de-fin-d-tudes-Equipe-DPO---Privacy-Office--F-H-_R-8567"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Deloitte</strong></td>
-<td>Stagiaire en Actuariat F/H</td>
-<td>🇫🇷 Paris La Défense</td>
-<td><div align="center"><a href="https://fina.wd103.myworkdayjobs.com/DeloitteRecrute/job/Paris-La-Dfense/Stagiaire-en-Actuariat-F-H_R-8419"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Deloitte</strong></td>
-<td>Stagiaire en banque finance / risques (H/F)</td>
-<td>🇫🇷 Paris La Défense</td>
-<td><div align="center"><a href="https://fina.wd103.myworkdayjobs.com/DeloitteRecrute/job/Paris-La-Dfense/Stagiaire-en-banque-finance---risques--H-F-_R-6867"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Deloitte</strong></td>
-<td>Stage de fin d'études - Monitor Deloitte - Conseil en Stratégie (F/H)</td>
-<td>🇫🇷 Paris La Défense</td>
-<td><div align="center"><a href="https://fina.wd103.myworkdayjobs.com/DeloitteRecrute/job/Paris-La-Dfense/Monitor-Deloitte---Stage-de-fin-d-tudes---Conseil-en-Stratgie--H-F-_R-5222"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Deloitte</strong></td>
-<td>Stagiaire - Regulatory, Compliance and Control Secteur Assurance (F/H)</td>
-<td>🇫🇷 Paris La Défense</td>
-<td><div align="center"><a href="https://fina.wd103.myworkdayjobs.com/DeloitteRecrute/job/Paris-La-Dfense/Stagiaire---Regulatory--Compliance-and-Control-Secteur-Assurance--F-H-_R-8421"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Deloitte</strong></td>
-<td>Stagiaire en risque de marché &amp; modélisation bancaire (H/F)</td>
-<td>🇫🇷 Paris La Défense</td>
-<td><div align="center"><a href="https://fina.wd103.myworkdayjobs.com/DeloitteRecrute/job/Paris-La-Dfense/Stagiaire-en-risque-de-march---modlisation-bancaire--H-F-_R-6870"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Deloitte</strong></td>
-<td>Auditeur Stagiaire de fin d'études - Toulouse (H/F)</td>
-<td>🇫🇷 Toulouse</td>
-<td><div align="center"><a href="https://fina.wd103.myworkdayjobs.com/DeloitteRecrute/job/Toulouse/Auditeur-Stagiaire-de-fin-d-tudes---Toulouse--H-F-_R-6380"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>32d</td>
 </tr>
 <tr>
@@ -2790,48 +2356,6 @@
 <td>Data Platform Intern - Paris - March 2027</td>
 <td>🇫🇷 Paris</td>
 <td><div align="center"><a href="https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Data-Platform-Intern---Paris---March-2027_JR-055327-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Pernod Ricard</strong></td>
-<td>Global Sustainable Manufacturing Intern - february 2027</td>
-<td>🇫🇷 Paris</td>
-<td><div align="center"><a href="https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Global-Sustainable-Manufacturing-Intern---January-2027_JR-054831-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Pernod Ricard</strong></td>
-<td>Digital Marketing Intern – Havana Club - March 2027</td>
-<td>🇫🇷 Paris</td>
-<td><div align="center"><a href="https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Digital-Marketing-Intern---Havana-Club---March-2027_JR-055016"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Pernod Ricard</strong></td>
-<td>Stagiaire Commercial - Maison Yellow - Pernod Ricard - Janvier 2027</td>
-<td>🇫🇷 Marseille</td>
-<td><div align="center"><a href="https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Marseille/Stagiaire-Commercial---Maison-Yellow---Pernod-Ricard---Janvier-2027_JR-055113-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Pernod Ricard</strong></td>
-<td>Data Sciences Intern - January 2027 - Paris</td>
-<td>🇫🇷 Paris</td>
-<td><div align="center"><a href="https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Data-Sciences-Intern---January-2027---Paris_JR-055141-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Pernod Ricard</strong></td>
-<td>Stagiaire Logistique - Approvisionnement</td>
-<td>🇫🇷 Marseille</td>
-<td><div align="center"><a href="https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Marseille/Stagiaire-Logistique---Approvisionnement_JR-054955"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Pernod Ricard</strong></td>
-<td>Executive Assistant Intern</td>
-<td>🇫🇷 Paris</td>
-<td><div align="center"><a href="https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Paris/Executive-Assistant-Intern_JR-054753-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>32d</td>
 </tr>
 <tr>
@@ -3042,13 +2566,6 @@
 <td>Stagiaire de fin d'études Auditeur financier Banque - Paris - Janvier 2027 H/F</td>
 <td>🇫🇷 Levallois-Perret, IDF, France</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/mazars/744000160659969"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>34d</td>
-</tr>
-<tr>
-<td><strong>Sia</strong></td>
-<td>Final Year Internship Consultant - Risk &amp; Compliance</td>
-<td>🇫🇷 Paris, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sia/744000160661863"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>34d</td>
 </tr>
 <tr>
@@ -3416,20 +2933,6 @@
 <td>40d</td>
 </tr>
 <tr>
-<td><strong>Wavestone</strong></td>
-<td>Stage de fin d'études - Consultant.e Cloud, Infrastructures, Réseaux &amp; Workplace - Marseille</td>
-<td>🇫🇷 Marseille, Provence-Alpes-Côte d'Azur, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000159460240"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>40d</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Ingénieur d'affaires • Stage de fin d'études • IA &amp; Transformation • Grands comptes</td>
-<td>🇫🇷 Paris, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000159334350"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>40d</td>
-</tr>
-<tr>
 <td><strong>Voodoo</strong></td>
 <td>Legal Intern - Labor Law/Droit Social - PPI Internship - July 2027</td>
 <td>🇫🇷 Paris</td>
@@ -3486,20 +2989,6 @@
 <td>41d</td>
 </tr>
 <tr>
-<td><strong>Sia</strong></td>
-<td>Final Year Internship Consultant - Energy, Utilities &amp; Low Carbon Solutions</td>
-<td>🇫🇷 Paris, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sia/744000159210654"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>41d</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Stage de fin d'études / Alternance - Transport : Imaginez et accompagnez les mobilités de demain</td>
-<td>🇫🇷 Paris, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000159131411"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>41d</td>
-</tr>
-<tr>
 <td><strong>Aircall.io, Inc.</strong></td>
 <td>Sales Development Intern - French Market</td>
 <td>🇫🇷 Paris Office</td>
@@ -3553,20 +3042,6 @@
 <td>Forvis Mazars Avocats - Stage de fin d'études - Mobilité internationale et fiscalité individuelle– Début 2027 - Lyon - H/F</td>
 <td>🇫🇷 Lyon, Auvergne-Rhône-Alpes, France</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/mazars/744000158493129"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>45d</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Suggestion : Stage de fin d'études - Expérience client et performance commerciale par le digital</td>
-<td>🇫🇷 Paris, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000158462674"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>45d</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Suggestion : Stage de fin d'études / Alternance - Finance &amp; Achats : transformation par la Data et les SI</td>
-<td>🇫🇷 Paris, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000158463159"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>45d</td>
 </tr>
 <tr>
@@ -3640,38 +3115,10 @@
 <td>48d</td>
 </tr>
 <tr>
-<td><strong>Spie batignolles</strong></td>
-<td>Stage de Fin d'Études - Assistant Conducteur de Travaux Paysagers - H/F</td>
-<td>🇫🇷 Valognes, Normandie, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/spie-batignolles/744000157848800"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>48d</td>
-</tr>
-<tr>
-<td><strong>Spie batignolles</strong></td>
-<td>Stage de Fin d'Études - Assistant Conducteur de Travaux Paysagers - H/F</td>
-<td>🇫🇷 Mirville, Normandie, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/spie-batignolles/744000157843737"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>48d</td>
-</tr>
-<tr>
-<td><strong>Spie batignolles</strong></td>
-<td>Stage de Fin d'Études - Assistant Conducteur de Travaux Paysagers - H/F</td>
-<td>🇫🇷 Trappes, IDF, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/spie-batignolles/744000157839846"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>48d</td>
-</tr>
-<tr>
 <td><strong>AccorCorpo</strong></td>
 <td>Brand Assistant — Emerging Brands — Internship F/M/X</td>
 <td>🇫🇷 Issy-les-Moulineaux, IDF, France</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/accorcorpo/744000157501104"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>51d</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Stage de fin d'études - Consultant.e Data – Luxe, Retail, Hospitalité, Services</td>
-<td>🇫🇷 Paris, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000157477227"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>51d</td>
 </tr>
 <tr>
@@ -3766,20 +3213,6 @@
 <td>54d</td>
 </tr>
 <tr>
-<td><strong>AccorCorpo</strong></td>
-<td>Stagiaire Gestionnaire des tiers (H/F/X) - Direction Comptable Corporate</td>
-<td>🇫🇷 Issy-les-Moulineaux, IDF, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/accorcorpo/744000156496111"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>54d</td>
-</tr>
-<tr>
-<td><strong>AccorCorpo</strong></td>
-<td>B2B Sales &amp; Care – Business Analyst Intern - M/F/X</td>
-<td>🇫🇷 Issy-les-Moulineaux, IDF, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/accorcorpo/744000156478260"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>54d</td>
-</tr>
-<tr>
 <td><strong>MakiPeople</strong></td>
 <td>Workplace &amp; Security Engineer - Final Year Intern</td>
 <td>🇫🇷 Paris</td>
@@ -3822,24 +3255,10 @@
 <td>55d</td>
 </tr>
 <tr>
-<td><strong>MAZARS</strong></td>
-<td>Stagiaire de fin d'étude Consultant ERP Transformation - Janvier 2027 (H/F)</td>
-<td>🇫🇷 Levallois-Perret, IDF, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/mazars/744000156346029"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>55d</td>
-</tr>
-<tr>
 <td><strong>REXEL</strong></td>
 <td>Stagiaire Juriste Compliance</td>
 <td>🇫🇷 Paris, IDF, France</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/rexel1/744000156299569"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>55d</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Stage de fin d'études - Consultant.e Data/IA - Marseille</td>
-<td>🇫🇷 Marseille, Provence-Alpes-Côte d'Azur, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000156269469"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>55d</td>
 </tr>
 <tr>
@@ -3864,55 +3283,6 @@
 <td>59d</td>
 </tr>
 <tr>
-<td><strong>Artefactlinkedin</strong></td>
-<td>Accounting intern - Paris</td>
-<td>🇫🇷 9th arrondissement of Paris, 75009, Paris, France</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/artefactlinkedin/jobs/8891211002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>59d</td>
-</tr>
-<tr>
-<td><strong>AccorCorpo</strong></td>
-<td>Internship – Global Schools Partnerships &amp; Young Talent Acquisition Coordinator - 6 months - F/M/X</td>
-<td>🇫🇷 Issy-les-Moulineaux, IDF, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/accorcorpo/744000155806889"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>59d</td>
-</tr>
-<tr>
-<td><strong>MAZARS</strong></td>
-<td>Stagiaire de Fin d'Etudes Analyste Junior en Transaction Services - Real Estate &amp; Hospitality - Janvier 2027 H/F</td>
-<td>🇫🇷 Levallois-Perret, IDF, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/mazars/744000155802437"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>59d</td>
-</tr>
-<tr>
-<td><strong>Spie batignolles</strong></td>
-<td>Stage de Fin d'Études (PFE) - Conducteur de Travaux H/F</td>
-<td>🇫🇷 Dunkerque, Hauts-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/spie-batignolles/744000155693379"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>59d</td>
-</tr>
-<tr>
-<td><strong>Spie batignolles</strong></td>
-<td>Stage de Fin d'Études (PFE) - Conducteur de Travaux H/F</td>
-<td>🇫🇷 Wattrelos, Hauts-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/spie-batignolles/744000155691139"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>59d</td>
-</tr>
-<tr>
-<td><strong>Spie batignolles</strong></td>
-<td>Stage de Fin d'Études (PFE) - Conducteur de Travaux H/F</td>
-<td>🇫🇷 Château-Thierry, Hauts-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/spie-batignolles/744000155688409"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>59d</td>
-</tr>
-<tr>
-<td><strong>Spie batignolles</strong></td>
-<td>Stage de Fin d'Études (PFE) - Conducteur de Travaux H/F</td>
-<td>🇫🇷 Entzheim, Grand Est, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/spie-batignolles/744000155684783"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>59d</td>
-</tr>
-<tr>
 <td><strong>Talan</strong></td>
 <td>Stage de fin d'études - Consultant MDM (H/F)</td>
 <td>🇫🇷 Aix-en-Provence, Provence-Alpes-Côte d'Azur, France</td>
@@ -3924,13 +3294,6 @@
 <td>Customer Care Operations Intern (EN &amp; FR Speaker)</td>
 <td>🇫🇷 Paris</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/maki/dc780cf8-a4ed-472a-a084-04cd7717016d"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Artelia</strong></td>
-<td>STAGE de fin d'études - Mécanisme de liquéfaction statique : application aux barrages en remblais</td>
-<td>🇫🇷 Grenoble, Auvergne-Rhône-Alpes, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/artelia/744000155173809"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>2mo</td>
 </tr>
 <tr>
@@ -3948,13 +3311,6 @@
 <td>2mo</td>
 </tr>
 <tr>
-<td><strong>Wavestone</strong></td>
-<td>Consultant.e.s - Stage de fin d'études – Nantes –  IA – Digital Workplace : Comment profiter de l'intégration de Power Automate dans Copilot Studio?</td>
-<td>🇫🇷 Nantes, Pays de la Loire, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000155232930"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
 <td><strong>Doctolib</strong></td>
 <td>Software Engineering Intern - Fullstack (x/f/m) - Paris</td>
 <td>🇫🇷 Paris</td>
@@ -3962,38 +3318,10 @@
 <td>2mo</td>
 </tr>
 <tr>
-<td><strong>Wavestone</strong></td>
-<td>AI Strategy &amp; Business Transformation - Stage de fin d'études (H/F) - Nantes</td>
-<td>🇫🇷 Nantes, Pays de la Loire, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000154678122"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>AI Strategy and Governance - Stage de fin d'études (H/F) - Nantes</td>
-<td>🇫🇷 Nantes, Pays de la Loire, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000154678960"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Stage de fin d'études - Consultant.e transformation digitale - Transport, Infrastructure, Manufacturing &amp; Energy</td>
-<td>🇫🇷 Paris, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000154596239"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
 <td><strong>AlixPartners</strong></td>
 <td>AI &amp; Data – Intern</td>
 <td>🇫🇷 Paris</td>
 <td><div align="center"><a href="https://www.alixpartners.com/careers/7537505003?gh_jid=7537505003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Spie batignolles</strong></td>
-<td>Stage de Fin d'Études - Ingénieur Bureau d'Études Paysage - H/F</td>
-<td>🇫🇷 Mirville, Normandie, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/spie-batignolles/744000154422039"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>2mo</td>
 </tr>
 <tr>
@@ -4018,13 +3346,6 @@
 <td>2mo</td>
 </tr>
 <tr>
-<td><strong>Wavestone</strong></td>
-<td>AI Analytics &amp; Data Visualization - Stage de fin d'études (H/F)</td>
-<td>🇫🇷 Puteaux, IDF, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000154094559"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
 <td><strong>Vocca</strong></td>
 <td>Founder Associate to the CEO - End-of-studies internship (2K€/month)</td>
 <td>🇫🇷 Paris</td>
@@ -4039,13 +3360,6 @@
 <td>2mo</td>
 </tr>
 <tr>
-<td><strong>Artefactlinkedin</strong></td>
-<td>R&amp;D Intern - Fairness in Deep Learning - Paris</td>
-<td>🇫🇷 9th arrondissement of Paris, 75009, Paris, France</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/artefactlinkedin/jobs/8870459002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
 <td><strong>Lincoln International</strong></td>
 <td>Debt Advisory Internship (March 2027)</td>
 <td>🇫🇷 Paris, France</td>
@@ -4057,13 +3371,6 @@
 <td>Full time paid Internship DSU/ Stage DSU Paris</td>
 <td>🇫🇷 Paris</td>
 <td><div align="center"><a href="https://technopolis-group.jobs.personio.com/job/2827272"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>AccorCorpo</strong></td>
-<td>Global Social Media &amp; Influence Assistant - MIDSCALE &amp; ECONOMY brands - 6 Months Internship</td>
-<td>🇫🇷 Issy-les-Moulineaux, IDF, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/accorcorpo/744000153466979"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>2mo</td>
 </tr>
 <tr>
@@ -4137,38 +3444,10 @@
 <td>2mo</td>
 </tr>
 <tr>
-<td><strong>Wavestone</strong></td>
-<td>Stage de fin d'études / Conseil en Transformation, IA &amp; Technologies / Nantes</td>
-<td>🇫🇷 Nantes, Pays de la Loire, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000152672059"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
 <td><strong>American Library in Paris</strong></td>
 <td>Collections Internship</td>
 <td>🇫🇷 Paris, Île-de-France, France</td>
 <td><div align="center"><a href="https://americanlibraryinparis.recruitee.com/o/collections-internship"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Public Sector - Consultant.e stagiaire/alternant</td>
-<td>🇫🇷 Paris, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000152348439"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>MAZARS</strong></td>
-<td>Stagiaire de fin d'études Ingénieur Analyste Financier Transaction Services -2027 H/F</td>
-<td>🇫🇷 Levallois-Perret, IDF, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/mazars/744000152221119"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>MAZARS</strong></td>
-<td>Stagiaire Forensic &amp; Compliance Services - 2026 - H/F</td>
-<td>🇫🇷 Levallois-Perret, IDF, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/mazars/744000152200199"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>2mo</td>
 </tr>
 <tr>
@@ -4193,13 +3472,6 @@
 <td>2mo</td>
 </tr>
 <tr>
-<td><strong>AccorCorpo</strong></td>
-<td>Group Consolidation Analyst — Internship F/M/X</td>
-<td>🇫🇷 Issy-les-Moulineaux, IDF, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/accorcorpo/744000151899369"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
 <td><strong>Artefact</strong></td>
 <td>Staffing Career Track Internship / Apprenticeship</td>
 <td>🇫🇷 9th arrondissement of Paris, 75009, Paris, France</td>
@@ -4211,13 +3483,6 @@
 <td>Staffing Career Track Internship / Apprenticeship</td>
 <td>🇫🇷 9th arrondissement of Paris, 75009, Paris, France</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/artefactjobs/jobs/8830171002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Artefactlinkedin</strong></td>
-<td>Staffing Career Track Internship / Apprenticeship</td>
-<td>🇫🇷 9th arrondissement of Paris, 75009, Paris, France</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/artefactlinkedin/jobs/8830149002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>2mo</td>
 </tr>
 <tr>
@@ -4253,13 +3518,6 @@
 <td>Seller Onboarding and Support Intern</td>
 <td>🇫🇷 Paris</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/backmarket/a2d647bf-ab8d-48c5-8fa5-25d11fe55f54"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>MAZARS</strong></td>
-<td>Stagiaire de Césure en Audit Financier - 2027 (H/F)</td>
-<td>🇫🇷 Levallois-Perret, IDF, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/mazars/744000149897450"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>2mo</td>
 </tr>
 <tr>
@@ -4340,83 +3598,6 @@
 <td>2mo</td>
 </tr>
 <tr>
-<td><strong>Spie batignolles</strong></td>
-<td>Stage de Fin d'Études (PFE) - Conducteur de Travaux H/F</td>
-<td>🇫🇷 Chambéry, Auvergne-Rhône-Alpes, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/spie-batignolles/744000149530539"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Spie batignolles</strong></td>
-<td>Stage de Fin d'Études (PFE) - Conducteur de Travaux H/F</td>
-<td>🇫🇷 Longvic, Bourgogne-Franche-Comté, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/spie-batignolles/744000149529926"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Stage de fin d'études - Sujet de stage : Pilotage de grands projets : Sécuriser et accélérer les transformations stratégiques à fort enjeu</td>
-<td>🇫🇷 Paris, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000149527969"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Stage de fin d'études / Alternance - Sujet de stage : Management des directions Recherche et Innovation</td>
-<td>🇫🇷 Paris, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000149527719"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Stage de fin d'études / Alternance - Sujet de stage : Performance et digitalisation de l’ingénierie</td>
-<td>🇫🇷 Paris, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000149525650"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Stage de fin d'études / Alternance - Sujet de stage : Industrie 5.0 et performance des opérations, au cœur des stratégies et des transformations des acteurs industriels.</td>
-<td>🇫🇷 Paris, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000149526315"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Stage de fin d'études / Alternance - Sujet de stage : Transformation SI : transformer les SI pour répondre aux nouveaux enjeux du monde industriel et énergétique</td>
-<td>🇫🇷 Paris, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000149527379"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Stage de fin d'études - Sujet de stage : Accompagner la transformation digitale et durable des Supply Chains industrielles</td>
-<td>🇫🇷 Paris, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000149525606"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Stage de fin d'études / Alternance - Sujet de stage : Financement de l’innovation et de la R&amp;D</td>
-<td>🇫🇷 Paris, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000149527089"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Stage de fin d'études - Sujet de stage : Data, IA &amp; IoT : la performance des entreprises par la donnée</td>
-<td>🇫🇷 Paris, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000149526849"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Stage de fin d'études - Sujet de stage : Change – Accompagner les organisations dans la conduite du changement</td>
-<td>🇫🇷 Paris, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000149526499"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
 <td><strong>Egis Group</strong></td>
 <td>Stagiaire Fiscaliste Groupe H/F</td>
 <td>🇫🇷 Lyon, Auvergne-Rhône-Alpes, France</td>
@@ -4424,38 +3605,10 @@
 <td>3mo</td>
 </tr>
 <tr>
-<td><strong>Wavestone</strong></td>
-<td>Consultant.e.s en Cybersécurité – Nantes - Stage de fin d'études</td>
-<td>🇫🇷 Nantes, Pays de la Loire, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000148988599"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3mo</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Consultant.e.s en transformation IA / Data – Nantes - Stage de fin d'études</td>
-<td>🇫🇷 Nantes, Pays de la Loire, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000148988379"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3mo</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Consultant.e.s en transformation IT – Nantes - Stage de fin d'études</td>
-<td>🇫🇷 Nantes, Pays de la Loire, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000148973439"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3mo</td>
-</tr>
-<tr>
 <td><strong>Artefactjobs</strong></td>
 <td>Intern Data Analyst - Paris</td>
 <td>🇫🇷 9th arrondissement of Paris, 75009, Paris, France</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/artefactjobs/jobs/8795539002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3mo</td>
-</tr>
-<tr>
-<td><strong>Artefactlinkedin</strong></td>
-<td>Intern Data Analyst - Paris</td>
-<td>🇫🇷 9th arrondissement of Paris, 75009, Paris, France</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/artefactlinkedin/jobs/8795538002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>3mo</td>
 </tr>
 <tr>
@@ -4480,13 +3633,6 @@
 <td>3mo</td>
 </tr>
 <tr>
-<td><strong>Artefactlinkedin</strong></td>
-<td>Data Scientist Intern - Paris</td>
-<td>🇫🇷 9th arrondissement of Paris, 75009, Paris, France</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/artefactlinkedin/jobs/8785636002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3mo</td>
-</tr>
-<tr>
 <td><strong>Datadog</strong></td>
 <td>Applied Science Intern</td>
 <td>🇫🇷 Paris, France</td>
@@ -4508,13 +3654,6 @@
 <td>3mo</td>
 </tr>
 <tr>
-<td><strong>Wavestone</strong></td>
-<td>Stage de fin d'études - Business Development / Artificial Intelligence &amp; Digital Transformation</td>
-<td>🇫🇷 Paris, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000148173704"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3mo</td>
-</tr>
-<tr>
 <td><strong>Back Market</strong></td>
 <td>Financial Planning &amp; Analysis Intern</td>
 <td>🇫🇷 Bordeaux</td>
@@ -4533,13 +3672,6 @@
 <td>Stagiaire Ingénieur Études – Productible éolien &amp; solaire et analyse acoustique</td>
 <td>🇫🇷 Neuville-sur-Oise, IDF, France</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/enertrag/744000147958259"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3mo</td>
-</tr>
-<tr>
-<td><strong>MAZARS</strong></td>
-<td>Stagiaire chargé de projets RSE – Septembre 2026 - H/F</td>
-<td>🇫🇷 Levallois-Perret, IDF, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/mazars/744000147468599"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>3mo</td>
 </tr>
 <tr>
@@ -4592,111 +3724,6 @@
 <td>3mo</td>
 </tr>
 <tr>
-<td><strong>Wavestone</strong></td>
-<td>Consultant.e.s - Stage de fin d'études - Nantes - CYB - Quelles nouvelles méthodologies et modèles de gouvernance pour la sécurité ?</td>
-<td>🇫🇷 Nantes, Pays de la Loire, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000141503245"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4mo</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Consultant.e.s - Stage de fin d'études - Nantes - CYB - Cloud et sécurité : vers une association gagnante ?</td>
-<td>🇫🇷 Nantes, Pays de la Loire, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000141503529"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4mo</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Consultant.e.s - Stage de fin d'études - Nantes - CIO - Comment garantir la maîtrise et la cohérence des pratiques d’architecture dans un contexte multi-cloud ?</td>
-<td>🇫🇷 Nantes, Pays de la Loire, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000141501619"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4mo</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Consultant.e.s - Stage de fin d'études - Nantes - CIO - IA responsable : quels KPI et outils pour suivre et implémenter explicabilité, biais, censure ?</td>
-<td>🇫🇷 Nantes, Pays de la Loire, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000141498150"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4mo</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Consultant.e.s - Stage de fin d'études - Nantes – CIO – Architecture IT : Quelle est la place de l'architecte aujourd'hui dans les organisations en transformation Agile et Agile@Scale ?</td>
-<td>🇫🇷 Nantes, Pays de la Loire, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000141499589"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4mo</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Consultant.e.s - Stage de fin d'études - Nantes – CYB – Les agents IA pour le développement informatique augmentent-ils le niveau de sécurité du code ?</td>
-<td>🇫🇷 Nantes, Pays de la Loire, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000141498439"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4mo</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Consultant·e - Stage de fin d'études - Nantes – CYB – Comment augmenter le pentest et le red teaming à l'ère de l'IA générative ? Infrastructure, usages et doctrine offensive assistée par IA</td>
-<td>🇫🇷 Nantes, Pays de la Loire, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000141496819"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4mo</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Consultant.e.s - Stage de fin d'études - Nantes – CIO – Comment déployer un dispositif GenBI à l’échelle ? Architecture, gouvernance sémantique et conduite du changement</td>
-<td>🇫🇷 Nantes, Pays de la Loire, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000141495999"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4mo</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Consultant.e.s - Stage de fin d'études – Nantes – CIO / Citizen IT : quels leviers pour répondre aux besoins métiers au plus vite et au plus près des utilisateurs ?</td>
-<td>🇫🇷 Nantes, Pays de la Loire, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000141494489"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4mo</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Consultant.e.s - Stage de fin d'études - Nantes - CYB - Identity &amp; Access Management : Role mining &amp; Intelligence Artificielle</td>
-<td>🇫🇷 Nantes, Pays de la Loire, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000141493420"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4mo</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Consultant.e.s - Stage de fin d'études - Nantes - CYB - Identity Governance &amp; Administration : Repenser la place et la gestion de l'identité numérique</td>
-<td>🇫🇷 Nantes, Pays de la Loire, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000141493249"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4mo</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Consultant.e.s - Stage de fin d'études - Nantes – CYB – DevSecOps et agilité</td>
-<td>🇫🇷 Nantes, Pays de la Loire, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000141492638"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4mo</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Consultant.e.s - Stage de fin d'études - Nantes – CIO – IA × RSE – Comment maîtriser coûts et empreinte environnementale d’un système d’IA générative ? FinOps &amp; GreenOps des SIA</td>
-<td>🇫🇷 Nantes, Pays de la Loire, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000141491839"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4mo</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Consultant.e.s - Stage de fin d'études - Nantes - CYB - Quel framework et socle de sécurité à l'ère des nouvelles réglementations Européennes (NIS 2, REC, CRA, DORA) ?</td>
-<td>🇫🇷 Nantes, Pays de la Loire, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000141487086"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4mo</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Consultant.e.s - Stage de fin d'études - Nantes - CIO - Intelligence artificielle : comment choisir son architecture RAG ?</td>
-<td>🇫🇷 Nantes, Pays de la Loire, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000141488271"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4mo</td>
-</tr>
-<tr>
 <td><strong>IK Partners</strong></td>
 <td>Off-Cycle Analyst Intern – Paris</td>
 <td>🇫🇷 Paris, Île-de-France, France</td>
@@ -4708,13 +3735,6 @@
 <td>Stage de fin d'études en Intelligence Artificielle (H/F)</td>
 <td>🇫🇷 Nantes, France</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/epsa/744000139993826"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4mo</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Consultant.e.s en transformation IT - CTO Advisory – Nantes - Stage de fin d'études</td>
-<td>🇫🇷 Nantes, Pays de la Loire, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000139310519"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>4mo</td>
 </tr>
 <tr>
@@ -4753,13 +3773,6 @@
 <td>5mo</td>
 </tr>
 <tr>
-<td><strong>Sia</strong></td>
-<td>Final Year Internship Consultant - Marketing, Customer Experience &amp; Digital Transformation</td>
-<td>🇫🇷 Paris, IDF, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sia/744000134776030"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5mo</td>
-</tr>
-<tr>
 <td><strong>Barrière</strong></td>
 <td>Stagiaire Spa</td>
 <td>🇫🇷 DEAUVILLE, Normandie, France</td>
@@ -4771,13 +3784,6 @@
 <td>Insurance Graduate Program 🎓</td>
 <td>🇫🇷 Paris, France</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/alan/207a6ec4-1831-44a3-af4e-4ec42e7b7528"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5mo</td>
-</tr>
-<tr>
-<td><strong>MAZARS</strong></td>
-<td>Stage de fin d'études - Audit SI - Nantes - Janvier 2027 H/F</td>
-<td>🇫🇷 Saint-Herblain, Pays de la Loire, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/mazars/744000132820099"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>5mo</td>
 </tr>
 <tr>
@@ -4802,20 +3808,6 @@
 <td>6mo</td>
 </tr>
 <tr>
-<td><strong>Wavestone</strong></td>
-<td>Stage de fin d'études - Consultant·e Cybersécurité - Marseille</td>
-<td>🇫🇷 Marseille, Provence-Alpes-Côte d'Azur, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000130408158"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6mo</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Stage de fin d'études - Consultant.e en management - Cybersécurité - Marseille</td>
-<td>🇫🇷 Marseille, Provence-Alpes-Côte d'Azur, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000130407480"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6mo</td>
-</tr>
-<tr>
 <td><strong>Roland Berger</strong></td>
 <td>Stagiaire Consultant(e) (F/H) - 2027</td>
 <td>🇫🇷 Paris, IDF, France</td>
@@ -4827,20 +3819,6 @@
 <td>Strategy Consultant Intern - Paris Office</td>
 <td>🇫🇷 PARIS 08, Île-de-France, France</td>
 <td><div align="center"><a href="https://emertongroup.recruitee.com/o/emerton-strategy-consultant-intern-role"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6mo</td>
-</tr>
-<tr>
-<td><strong>Barrière</strong></td>
-<td>Stagiaire Sommellerie</td>
-<td>🇫🇷 PARIS, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/barriere/744000128745959"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6mo</td>
-</tr>
-<tr>
-<td><strong>Sia</strong></td>
-<td>Final Year Internship - Insurance</td>
-<td>🇫🇷 Paris, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sia/744000127485419"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>6mo</td>
 </tr>
 <tr>
@@ -4858,24 +3836,10 @@
 <td>7mo</td>
 </tr>
 <tr>
-<td><strong>Wavestone</strong></td>
-<td>Stage de fin d'études - Consultant.e Cloud, Infrastructures, Réseaux &amp; Workplace - Lyon</td>
-<td>🇫🇷 Villeurbanne, Auvergne-Rhône-Alpes, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000125944065"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>7mo</td>
-</tr>
-<tr>
 <td><strong>Palantir Technologies</strong></td>
 <td>Forward Deployed Software Engineer, Internship</td>
 <td>🇫🇷 Paris, France</td>
 <td><div align="center"><a href="https://jobs.lever.co/palantir/1b6f1d82-d459-4dea-8bc2-8d2ffe6f881a"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>7mo</td>
-</tr>
-<tr>
-<td><strong>Barrière</strong></td>
-<td>Stagiaire réception H/F</td>
-<td>🇫🇷 DEAUVILLE, Normandie, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/barriere/744000124890849"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>7mo</td>
 </tr>
 <tr>
@@ -4890,27 +3854,6 @@
 <td>Stagiaire restauration F&amp;B (H/F)</td>
 <td>🇫🇷 Marseille, Provence-Alpes-Côte d'Azur, France</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/rhg/744000123943425"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>7mo</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Stage de fin d'études – Business Developer Compte LVMH – division Luxe / Beauté / Retail</td>
-<td>🇫🇷 Puteaux, IDF, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000122626049"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>7mo</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Stage de fin d'études – Business Developer Compte Danone – division CPG / retail</td>
-<td>🇫🇷 Puteaux, IDF, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000122624430"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>7mo</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Stage de fin d'études – Business Developer Compte l'Oréal – division Luxe / beauté / retail</td>
-<td>🇫🇷 Puteaux, IDF, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000122620144"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>7mo</td>
 </tr>
 <tr>
@@ -4935,59 +3878,10 @@
 <td>8mo</td>
 </tr>
 <tr>
-<td><strong>MAZARS</strong></td>
-<td>Stagiaire Auditeur financier Ingénieur - Paris - Mars/Avril 2027 (H/F)</td>
-<td>🇫🇷 Levallois-Perret, IDF, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/mazars/744000121192887"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>8mo</td>
-</tr>
-<tr>
 <td><strong>VML/WPP Enterprise Solutions</strong></td>
 <td>Stage de fin d'études - Consultant.e Business Consulting F/H</td>
 <td>🇫🇷 Paris, France</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/vmlenterprisesolutions/jobs/8505524002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>8mo</td>
-</tr>
-<tr>
-<td><strong>Sia</strong></td>
-<td>Final Year Internship Consultant - Banking</td>
-<td>🇫🇷 Paris, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sia/744000117837587"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>8mo</td>
-</tr>
-<tr>
-<td><strong>Sia</strong></td>
-<td>Final Year Internship Consultant - Financial Services</td>
-<td>🇫🇷 Paris, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sia/744000117837228"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>8mo</td>
-</tr>
-<tr>
-<td><strong>Barrière</strong></td>
-<td>Stagiaire Réceptionniste spa</td>
-<td>🇫🇷 PARIS, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/barriere/744000117255657"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>8mo</td>
-</tr>
-<tr>
-<td><strong>Barrière</strong></td>
-<td>Stagiaire Cuisine</td>
-<td>🇫🇷 PARIS, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/barriere/744000117247187"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>8mo</td>
-</tr>
-<tr>
-<td><strong>Barrière</strong></td>
-<td>Stagiaire Restauration</td>
-<td>🇫🇷 PARIS, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/barriere/744000117235468"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>8mo</td>
-</tr>
-<tr>
-<td><strong>Barrière</strong></td>
-<td>Stagiaire Housekeeping</td>
-<td>🇫🇷 PARIS, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/barriere/744000117233907"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>8mo</td>
 </tr>
 <tr>
@@ -5047,13 +3941,6 @@
 <td>12mo</td>
 </tr>
 <tr>
-<td><strong>Sia</strong></td>
-<td>Stage de fin d'études - Consultant(e) Actuariat</td>
-<td>🇫🇷 Paris, IDF, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sia/744000093661213"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13mo</td>
-</tr>
-<tr>
 <td><strong>AlixPartners</strong></td>
 <td>Performance / Internship</td>
 <td>🇫🇷 Paris</td>
@@ -5080,20 +3967,6 @@
 <td>🇫🇷 Paris</td>
 <td><div align="center"><a href="https://jobs.lever.co/pigment/d29b429b-81a5-43f1-abe3-344b8defea7a"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>15mo</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Stage de fin d'études - Conseil transformation digitale - Secteur Public</td>
-<td>🇫🇷 Paris, Île-de-France, France</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000079501450"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>15mo</td>
-</tr>
-<tr>
-<td><strong>Wavestone</strong></td>
-<td>Internship/Apprenticeship offer - Career Fairs</td>
-<td>🇫🇷 Paris, OTHER</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000075490135"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>16mo</td>
 </tr>
 <tr>
 <td><strong>Theodo</strong></td>
@@ -5269,6 +4142,46 @@
 <td>🇫🇷 Paris, Île-de-France, France</td>
 <td><div align="center"><a href="https://advancy.recruitee.com/o/paris-strategy-consultant-intern-end-of-studies-hf"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>61mo</td>
+</tr>
+<tr>
+<td><strong>Wavestone</strong></td>
+<td colspan="4">↳ 70 more roles at Wavestone (newest 15 shown above)</td>
+</tr>
+<tr>
+<td><strong>Deloitte</strong></td>
+<td colspan="4">↳ 25 more roles at Deloitte (newest 15 shown above)</td>
+</tr>
+<tr>
+<td><strong>Airbus</strong></td>
+<td colspan="4">↳ 16 more roles at Airbus (newest 15 shown above)</td>
+</tr>
+<tr>
+<td><strong>Spie batignolles</strong></td>
+<td colspan="4">↳ 10 more roles at Spie batignolles (newest 15 shown above)</td>
+</tr>
+<tr>
+<td><strong>Sia</strong></td>
+<td colspan="4">↳ 8 more roles at Sia (newest 15 shown above)</td>
+</tr>
+<tr>
+<td><strong>MAZARS</strong></td>
+<td colspan="4">↳ 8 more roles at MAZARS (newest 15 shown above)</td>
+</tr>
+<tr>
+<td><strong>Pernod Ricard</strong></td>
+<td colspan="4">↳ 6 more roles at Pernod Ricard (newest 15 shown above)</td>
+</tr>
+<tr>
+<td><strong>Barrière</strong></td>
+<td colspan="4">↳ 6 more roles at Barrière (newest 15 shown above)</td>
+</tr>
+<tr>
+<td><strong>AccorCorpo</strong></td>
+<td colspan="4">↳ 5 more roles at AccorCorpo (newest 15 shown above)</td>
+</tr>
+<tr>
+<td><strong>Artelia</strong></td>
+<td colspan="4">↳ 1 more role at Artelia (newest 15 shown above)</td>
 </tr>
 </tbody>
 </table>

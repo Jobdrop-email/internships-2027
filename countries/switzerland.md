@@ -658,13 +658,6 @@
 <td>39d</td>
 </tr>
 <tr>
-<td><strong>CERN</strong></td>
-<td>Short Term Internship 2027 - Experimental Physics</td>
-<td>🇨🇭 Geneva, GE, Switzerland</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/cern/744000159619519"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>39d</td>
-</tr>
-<tr>
 <td><strong>Drees &amp; Sommer SE</strong></td>
 <td>Praktikum (w/m/d) Baumanagement / Bauleitung 80-100%</td>
 <td>🇨🇭 Zürich, ZH, Switzerland</td>
@@ -683,13 +676,6 @@
 <td>2027 Private Debt Product Management Intern</td>
 <td>🇨🇭 Zurich</td>
 <td><div align="center"><a href="https://www.stepstonegroup.com/current-opportunities/?gh_jid=8350072"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>40d</td>
-</tr>
-<tr>
-<td><strong>CERN</strong></td>
-<td>Short Term Internship 2027 - Applied Physics</td>
-<td>🇨🇭 Geneva, GE, Switzerland</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/cern/744000159422712"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>40d</td>
 </tr>
 <tr>
@@ -915,6 +901,10 @@
 <td>🇨🇭 Zürich</td>
 <td><div align="center"><a href="https://corealis.jobs.personio.com/job/2532504"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>118mo</td>
+</tr>
+<tr>
+<td><strong>CERN</strong></td>
+<td colspan="4">↳ 2 more roles at CERN (newest 15 shown above)</td>
 </tr>
 </tbody>
 </table>

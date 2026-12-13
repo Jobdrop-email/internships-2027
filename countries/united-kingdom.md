@@ -1,6 +1,6 @@
 # 🇬🇧 United Kingdom: all open internships 2027
 
-549 roles, newest first. [Back to the list](../README.md) · [Get the ones that fit your CV by email](https://jobdrop.email/?src=github-country)
+514 roles, newest first. [Back to the list](../README.md) · [Get the ones that fit your CV by email](https://jobdrop.email/?src=github-country)
 
 <table>
 <thead>
@@ -1337,62 +1337,6 @@
 <td>2mo</td>
 </tr>
 <tr>
-<td><strong>NBCUniversal</strong></td>
-<td>Content Planning &amp; Acquisitions Intern</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/nbcuniversal3/744000153449351"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>NBCUniversal</strong></td>
-<td>Commercial Strategy &amp; Operations Intern</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/nbcuniversal3/744000153451169"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>NBCUniversal</strong></td>
-<td>Consumer Products Creative Operations Intern</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/nbcuniversal3/744000153450969"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>NBCUniversal</strong></td>
-<td>Commercial Intern (Ad &amp; Affiliate Sales)</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/nbcuniversal3/744000153447699"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>NBCUniversal</strong></td>
-<td>Business Licensing Intern</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/nbcuniversal3/744000153444885"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>NBCUniversal</strong></td>
-<td>Business Data (Film IT) Intern</td>
-<td>🇬🇧 London, England, United Kingdom</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/nbcuniversal3/744000153444475"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>NBCUniversal</strong></td>
-<td>Acquisitions &amp; Production Intern</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/nbcuniversal3/744000153442579"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>NBCUniversal</strong></td>
-<td>Acquired Content Distribution Strategy Intern</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/nbcuniversal3/744000153436493"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
 <td><strong>Databricks</strong></td>
 <td>Software Engineering Intern (2027 Start) - London</td>
 <td>🇬🇧 London, United Kingdom</td>
@@ -1495,41 +1439,6 @@
 <td>RF Engineering Internship, Defence &amp; Security - Summer Placement (2027 start)</td>
 <td>🇬🇧 United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4995790101"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Cambridge Consultants</strong></td>
-<td>RF Engineering Internship, Telecommunications - Summer Placement (2027 start)</td>
-<td>🇬🇧 United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4989454101"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Cambridge Consultants</strong></td>
-<td>RF Systems Engineering Internship, Telecommunications (2027 start)</td>
-<td>🇬🇧 United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4989440101"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Cambridge Consultants</strong></td>
-<td>Software Engineering Internship (2027 start)</td>
-<td>🇬🇧 United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4995733101"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Cambridge Consultants</strong></td>
-<td>Software Test Engineering Internship (2027 start)</td>
-<td>🇬🇧 United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4995787101"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Cambridge Consultants</strong></td>
-<td>Sustainability Internship (2027 start)</td>
-<td>🇬🇧 United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4995701101"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>2mo</td>
 </tr>
 <tr>
@@ -1967,13 +1876,6 @@
 <td>12mo</td>
 </tr>
 <tr>
-<td><strong>Cambridge Consultants</strong></td>
-<td>PhD AI Internship - 6 or 12 months (2026 or 2027 start)</td>
-<td>🇬🇧 United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4700351101"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>12mo</td>
-</tr>
-<tr>
 <td><strong>Jump Crypto</strong></td>
 <td>Campus Intern Crypto Researcher 2026 LDN</td>
 <td>🇬🇧 London</td>
@@ -2072,45 +1974,10 @@
 <td>19mo</td>
 </tr>
 <tr>
-<td><strong>CFO Insights</strong></td>
-<td>Graduate Program (MBA Graduate) 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/6500272003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>21mo</td>
-</tr>
-<tr>
-<td><strong>HRtechX</strong></td>
-<td>Graduate Program (MBA Graduate) 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/6500273003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>21mo</td>
-</tr>
-<tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>Graduate Program (MBA Graduate) 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/6500275003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>21mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>Graduate Program (MBA Graduate) 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/6500276003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>21mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Graduate Program (MBA Graduate) 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/6500277003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>21mo</td>
-</tr>
-<tr>
 <td><strong>United Media</strong></td>
 <td>Graduate Program (MBA Graduate) 🎓</td>
 <td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/6500282003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/6500272003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>21mo</td>
 </tr>
 <tr>
@@ -2135,129 +2002,101 @@
 <td>28mo</td>
 </tr>
 <tr>
-<td><strong>CFO Insights</strong></td>
+<td><strong>United Media</strong></td>
 <td>Business Analyst Internship at CFO Insights</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5924538003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>33mo</td>
 </tr>
 <tr>
-<td><strong>CFO Insights</strong></td>
+<td><strong>United Media</strong></td>
 <td>Entrepreneur in Residence Internship at CFO Insights</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5924557003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>33mo</td>
 </tr>
 <tr>
-<td><strong>CFO Insights</strong></td>
+<td><strong>United Media</strong></td>
 <td>Global Business Operations Internship at CFO Insights</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5924587003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>33mo</td>
 </tr>
 <tr>
-<td><strong>CFO Insights</strong></td>
+<td><strong>United Media</strong></td>
 <td>Global Consulting Internship at CFO Insights</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5934509003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>33mo</td>
 </tr>
 <tr>
-<td><strong>CFO Insights</strong></td>
+<td><strong>United Media</strong></td>
 <td>Global Internship Program at CFO Insights</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5934522003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>33mo</td>
 </tr>
 <tr>
-<td><strong>CFO Insights</strong></td>
+<td><strong>United Media</strong></td>
 <td>Management Consulting Internship at CFO Insights</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5924761003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>33mo</td>
 </tr>
 <tr>
-<td><strong>CFO Insights</strong></td>
+<td><strong>United Media</strong></td>
 <td>Marketing Internship at CFO Insights</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5924777003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>33mo</td>
 </tr>
 <tr>
-<td><strong>CFO Insights</strong></td>
+<td><strong>United Media</strong></td>
 <td>Project Management Internship at CFO Insights</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5924810003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>33mo</td>
 </tr>
 <tr>
-<td><strong>CFO Insights</strong></td>
+<td><strong>United Media</strong></td>
 <td>Sales Internship at CFO Insights</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5924829003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>33mo</td>
 </tr>
 <tr>
-<td><strong>HRtechX</strong></td>
+<td><strong>United Media</strong></td>
 <td>Business Analyst Internship at HRTechX</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5934462003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>33mo</td>
 </tr>
 <tr>
-<td><strong>HRtechX</strong></td>
+<td><strong>United Media</strong></td>
 <td>Entrepreneur in Residence Internship at HRTechX</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5924567003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>33mo</td>
 </tr>
 <tr>
-<td><strong>HRtechX</strong></td>
+<td><strong>United Media</strong></td>
 <td>Global Business Operations Internship at HRTechX</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5924588003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>33mo</td>
 </tr>
 <tr>
-<td><strong>HRtechX</strong></td>
+<td><strong>United Media</strong></td>
 <td>Global Consulting Internship at HRTechX</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5924619003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>33mo</td>
 </tr>
 <tr>
-<td><strong>HRtechX</strong></td>
+<td><strong>United Media</strong></td>
 <td>Global Internship Program at HRTechX</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5924740003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>HRtechX</strong></td>
-<td>Management Consulting Internship at HRTechX</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5924765003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>HRtechX</strong></td>
-<td>Marketing Internship at HRTechX</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5924778003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>HRtechX</strong></td>
-<td>Project Management Internship at HRTechX</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5924813003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>HRtechX</strong></td>
-<td>Sales Internship at HRTechX</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5924830003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>33mo</td>
 </tr>
 <tr>
@@ -2331,1049 +2170,6 @@
 <td>33mo</td>
 </tr>
 <tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>Business Analyst Internship at Private Equity Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/5924544003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>Entrepreneur in Residence Internship at Private Equity Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/5924579003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>Global Business Operations Internship at Private Equity Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/5924595003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>Global Consulting Internship at Private Equity Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/5924732003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>Global Internship Program at Private Equity Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/5924751003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>Management Consulting Internship at Private Equity Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/5924772003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>Marketing Internship at Private Equity Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/5924800003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>Project Management Internship at Private Equity Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/5924823003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>Business Analyst Internship at Retail Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5924545003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>Entrepreneur in Residence Internship at Retail Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5924581003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>Global Business Operations Internship at Retail Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5924597003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>Global Consulting Internship at Retail Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5934518003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>Global Internship Program at Retail Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5924753003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>Management Consulting Internship at Retail Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5924773003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>Marketing Internship at Retail Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5924802003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>Project Management Internship at Retail Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5924824003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>Sales Internship at Retail Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5924846003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Business Analyst Internship at SetSales</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5924546003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Entrepreneur in Residence Internship at SetSales</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5924584003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Global Business Operations Internship at SetSales</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5924598003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Global Consulting Internship at SetSales</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5934520003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Global Internship Program at SetSales</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5924757003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Management Consulting Internship at SetSales</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5924774003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Marketing Internship at SetSales</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5924805003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Project Management Internship at SetSales</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5924826003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Sales Internship at SetSales</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5924847003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>Business Analyst Internship at United Media</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5924548003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>Entrepreneur in Residence Internship at United Media</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5924585003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>Event marketing internship (paid) at United Media</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5924551003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>Global Business Operations Internship at United Media</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5924599003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>Global Consulting Internship at United Media</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5934521003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>Global Internship Program at United Media</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5924759003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>Management Consulting Internship at United Media</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5924775003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>Marketing Internship at United Media</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5924807003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>Project Management Internship at United Media</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5924828003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>HRtechX</strong></td>
-<td>Management Graduate Program at HRTechX 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5918318003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>Management Graduate Program at Private Equity Insights 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/5918322003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>Management Graduate Program at Retail Insights 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5918323003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Management Graduate Program at SetSales 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5918326003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>Management Graduate Program at United Media 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5918328003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>Sales Internship at United Media</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5918252003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33mo</td>
-</tr>
-<tr>
-<td><strong>CFO Insights</strong></td>
-<td>Entrepreneur in Residence Intern (Danish speaker) CFO Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5857731003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>CFO Insights</strong></td>
-<td>Entrepreneur in Residence Intern (French speaker) CFO Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5857746003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>CFO Insights</strong></td>
-<td>Entrepreneur in Residence Intern (German speaker) CFO Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5857758003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>CFO Insights</strong></td>
-<td>Entrepreneur in Residence Intern (Italian speaker) CFO Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5857769003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>CFO Insights</strong></td>
-<td>Entrepreneur in Residence Intern (Scandinavian speaker) CFO Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5857787003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>CFO Insights</strong></td>
-<td>Entrepreneur in Residence Intern (Spanish speaker) CFO Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5857802003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>CFO Insights</strong></td>
-<td>Global Internship Program (Danish speaker) CFO Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5855904003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>CFO Insights</strong></td>
-<td>Global Internship Program (French speaker) CFO Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5855925003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>CFO Insights</strong></td>
-<td>Global Internship Program (German speaker) CFO Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5855933003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>CFO Insights</strong></td>
-<td>Global Internship Program (Italian speaker) CFO Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5855945003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>CFO Insights</strong></td>
-<td>Global Internship Program (Scandinavian speaker) CFO Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5857580003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>CFO Insights</strong></td>
-<td>Global Internship Program (Spanish speaker) CFO Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5857590003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>HRtechX</strong></td>
-<td>Entrepreneur in Residence Intern (Danish speaker) HRtechX</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5857734003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>HRtechX</strong></td>
-<td>Entrepreneur in Residence Intern (French speaker) HRtechX</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5857747003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>HRtechX</strong></td>
-<td>Entrepreneur in Residence Intern (German speaker) HRtechX</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5857759003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>HRtechX</strong></td>
-<td>Entrepreneur in Residence Intern (Italian speaker) HRtechX</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5857773003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>HRtechX</strong></td>
-<td>Entrepreneur in Residence Intern (Scandinavian speaker) HRtechX</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5857788003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>HRtechX</strong></td>
-<td>Entrepreneur in Residence Intern (Spanish speaker) HRtechX</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5857803003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>HRtechX</strong></td>
-<td>Global Internship Program (Danish speaker) HRtechX</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5855905003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>HRtechX</strong></td>
-<td>Global Internship Program (French speaker) HRtechX</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5855926003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>HRtechX</strong></td>
-<td>Global Internship Program (German speaker) HRtechX</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5855934003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>HRtechX</strong></td>
-<td>Global Internship Program (Italian speaker) HRtechX</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5857568003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>HRtechX</strong></td>
-<td>Global Internship Program (Scandinavian speaker) HRtechX</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5857581003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>HRtechX</strong></td>
-<td>Global Internship Program (Spanish speaker) HRtechX</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5857592003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>Entrepreneur in Residence Intern (Danish speaker) Private Equity Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/5857739003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>Entrepreneur in Residence Intern (French speaker) Private Equity Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/5857753003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>Entrepreneur in Residence Intern (German speaker) Private Equity Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/5857764003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>Entrepreneur in Residence Intern (Italian speaker) Private Equity Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/5857779003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>Entrepreneur in Residence Intern (Scandinavian speaker) Private Equity Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/5857793003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>Entrepreneur in Residence Intern (Spanish speaker) Private Equity Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/5857806003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>Global Internship Program (Danish speaker) Private Equity Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/5855908003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>Global Internship Program (French speaker) Private Equity Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/5855929003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>Global Internship Program (German speaker) Private Equity Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/5855937003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>Global Internship Program (Italian speaker) Private Equity Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/5857574003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>Global Internship Program (Scandinavian speaker) Private Equity Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/5857585003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>Global Internship Program (Spanish speaker) Private Equity Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/5857595003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>Entrepreneur in Residence Intern (Danish speaker) Retail Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5857741003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>Entrepreneur in Residence Intern (French speaker) Retail Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5857754003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>Entrepreneur in Residence Intern (German speaker) Retail Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5857765003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>Entrepreneur in Residence Intern (Italian speaker) Retail Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5857781003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>Entrepreneur in Residence Intern (Scandinavian speaker) Retail Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5857799003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>Entrepreneur in Residence Intern (Spanish speaker) Retail Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5857808003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>Global Internship Program (Danish speaker) Retail Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5855909003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>Global Internship Program (French speaker) Retail Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5855930003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>Global Internship Program (German speaker) Retail Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5855938003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>Global Internship Program (Italian speaker) Retail Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5857575003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>Global Internship Program (Scandinavian speaker) Retail Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5857586003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>Global Internship Program (Spanish speaker) Retail Insights</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5857597003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Entrepreneur in Residence Intern (Danish speaker) SetSales</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5857742003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Entrepreneur in Residence Intern (French speaker) SetSales</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5857755003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Entrepreneur in Residence Intern (German speaker) SetSales</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5857766003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Entrepreneur in Residence Intern (Italian speaker) SetSales</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5857782003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Entrepreneur in Residence Intern (Scandinavian speaker) SetSales</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5857800003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Entrepreneur in Residence Intern (Spanish speaker) SetSales</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5857809003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Global Internship Program (Danish speaker) SetSales</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5855917003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Global Internship Program (French speaker) SetSales</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5855931003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Global Internship Program (German speaker) SetSales</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5855943003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Global Internship Program (Italian speaker) SetSales</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5857578003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Global Internship Program (Scandinavian speaker) SetSales</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5857587003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Global Internship Program (Spanish speaker) SetSales</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5857598003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Management Graduate Program Intake (Italian speaker) SetSales 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5857560003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>Entrepreneur in Residence Intern(Danish speaker) United-Media</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5857743003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>Entrepreneur in Residence Intern (French speaker) United-Media</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5857756003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>Entrepreneur in Residence Intern (German speaker) United-Media</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5857767003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>Entrepreneur in Residence Intern (Italian speaker) United-Media</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5857786003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>Entrepreneur in Residence Intern (Scandinavian speaker) United-Media</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5857801003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>Entrepreneur in Residence Intern (Spanish speaker) United-Media</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5857810003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>Global Internship Program (Danish speaker) United-Media</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5855922003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>Global Internship Program (French speaker) United-Media</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5855932003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>Global Internship Program (German speaker) United-Media</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5855944003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>Global Internship Program (Italian speaker) United-Media</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5857579003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>Global Internship Program (Scandinavian speaker) United-Media</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5857588003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>Global Internship Program (Spanish speaker) United-Media</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5857599003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>CFO Insights</strong></td>
-<td>Management Graduate Program Intake (Danish speaker) CFO Insights 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5855918003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>CFO Insights</strong></td>
-<td>Management Graduate Program Intake (French speaker) CFO Insights 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5854871003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>CFO Insights</strong></td>
-<td>Management Graduate Program Intake (German speaker) CFO Insights 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5854997003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>CFO Insights</strong></td>
-<td>Management Graduate Program Intake (Italian speaker) CFO Insights 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5855022003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>CFO Insights</strong></td>
-<td>Management Graduate Program Intake (Scandinavian speaker) CFO Insights 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5855058003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>CFO Insights</strong></td>
-<td>Management Graduate Program Intake (Spanish speaker) CFO Insights 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5854983003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>HRtechX</strong></td>
-<td>Management Graduate Program Intake (Danish speaker) HRtechX 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5855044003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>HRtechX</strong></td>
-<td>Management Graduate Program Intake (French speaker) HRtechX 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5854901003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>HRtechX</strong></td>
-<td>Management Graduate Program Intake (German speaker) HRtechX 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5854999003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>HRtechX</strong></td>
-<td>Management Graduate Program Intake (Italian speaker) HRtechX 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5855023003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>HRtechX</strong></td>
-<td>Management Graduate Program Intake (Scandinavian speaker) HRtechX 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5855059003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>HRtechX</strong></td>
-<td>Management Graduate Program Intake (Spanish speaker) HRtechX 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5854984003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>Management Graduate Program Intake (Danish speaker) Private Equity Insights 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/5855050003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>Management Graduate Program Intake (French speaker) Private Equity Insights 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/5854949003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>Management Graduate Program Intake (German speaker) Private Equity Insights 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/5855006003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>Management Graduate Program Intake (Italian speaker) Private Equity Insights 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/5855026003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>Management Graduate Program Intake (Scandinavian speaker) Private Equity Insights 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/5855062003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>Management Graduate Program Intake (Spanish speaker) Private Equity Insights 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/5854987003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>Management Graduate Program Intake (Danish speaker) Retail Insights 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5855051003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>Management Graduate Program Intake (French speaker) Retail Insights 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5854951003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>Management Graduate Program Intake (German speaker) Retail Insights 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5855010003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>Management Graduate Program Intake (Italian speaker) Retail Insights 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5855032003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>Management Graduate Program Intake (Scandinavian speaker) Retail Insights 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5855063003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>Management Graduate Program Intake (Spanish speaker) Retail Insights 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5854988003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Management Graduate Program Intake (Danish speaker) SetSales 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5855052003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Management Graduate Program Intake (French speaker) SetSales 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5854955003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Management Graduate Program Intake (German speaker) SetSales 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5855013003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Management Graduate Program Intake (Scandinavian speaker) SetSales 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5855065003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Management Graduate Program Intake (Spanish speaker) SetSales 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5854993003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>Management Graduate Program Intake (Danish speaker) United-Media 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5855055003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>Management Graduate Program Intake (French speaker) United-Media 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5854956003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>Management Graduate Program Intake (German speaker) United-Media 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5855019003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>Management Graduate Program Intake (Italian speaker) United-Media 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5855033003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>Management Graduate Program Intake (Scandinavian speaker) United-Media 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5855066003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>Management Graduate Program Intake (Spanish speaker) United-Media 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5854994003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35mo</td>
-</tr>
-<tr>
 <td><strong>Nova Founders Capital</strong></td>
 <td>Global Internship Program (12 Month Program)</td>
 <td>🇬🇧 London, United Kingdom</td>
@@ -3395,258 +2191,6 @@
 <td>36mo</td>
 </tr>
 <tr>
-<td><strong>CFO Insights</strong></td>
-<td>6 months internship (Danish Speaker)</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5824626003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
-<td><strong>CFO Insights</strong></td>
-<td>B2B marketing internship (Danish Speaker)</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5824665003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
-<td><strong>CFO Insights</strong></td>
-<td>Danish Speaker email marketing internship</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5824656003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
-<td><strong>CFO Insights</strong></td>
-<td>Danish Speaker intern</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5824677003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
-<td><strong>CFO Insights</strong></td>
-<td>Marketing campaign intern (Danish Speaker)</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5824634003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
-<td><strong>CFO Insights</strong></td>
-<td>Marketing internship (Danish Speaker)</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5824615003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
-<td><strong>HRtechX</strong></td>
-<td>6 months internship (Danish Speaker)</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5824627003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
-<td><strong>HRtechX</strong></td>
-<td>B2B marketing internship (Danish Speaker)</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5824666003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
-<td><strong>HRtechX</strong></td>
-<td>Danish Speaker email marketing internship</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5824657003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
-<td><strong>HRtechX</strong></td>
-<td>Danish Speaker intern</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5824678003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
-<td><strong>HRtechX</strong></td>
-<td>Marketing campaign intern (Danish Speaker)</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5824635003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
-<td><strong>HRtechX</strong></td>
-<td>Marketing internship (Danish Speaker)</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5824616003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>6 months internship (Danish Speaker)</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/5824630003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>B2B marketing internship (Danish Speaker)</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/5824669003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>Danish Speaker email marketing internship</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/5824660003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>Danish Speaker intern</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/5824681003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>Marketing campaign intern (Danish Speaker)</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/5824648003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>Marketing internship (Danish Speaker)</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/5824620003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>6 months internship (Danish Speaker)</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5824631003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>B2B marketing internship (Danish Speaker)</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5824670003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>Danish Speaker email marketing internship</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5824661003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>Danish Speaker intern</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5824684003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>Marketing campaign intern (Danish Speaker)</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5824649003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>Marketing internship (Danish Speaker)</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5824621003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>6 months internship (Danish Speaker)</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5824632003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>B2B marketing internship (Danish Speaker)</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5824671003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Danish Speaker email marketing internship</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5824662003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Danish Speaker intern</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5824685003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Marketing campaign intern (Danish Speaker)</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5824650003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Marketing internship (Danish Speaker)</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5824623003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>6 months internship (Danish Speaker)</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5824633003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>B2B marketing internship (Danish Speaker)</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5824672003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>Danish Speaker email marketing internship</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5824663003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>Danish Speaker intern</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5824692003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>Marketing campaign intern (Danish Speaker)</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5824654003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>Marketing internship (Danish Speaker)</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5824625003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
-</tr>
-<tr>
 <td><strong>Prophet</strong></td>
 <td>Design Intern</td>
 <td>🇬🇧 London</td>
@@ -3659,90 +2203,6 @@
 <td>🇬🇧 London, Paris, New York, Singapore, Hong Kong</td>
 <td><div align="center"><a href="https://www.squarepoint-capital.com/open-opportunities?id=243853&gh_jid=243853"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>41mo</td>
-</tr>
-<tr>
-<td><strong>CFO Insights</strong></td>
-<td>Graduate Program - Marketing at CFO Insights 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5478614003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>47mo</td>
-</tr>
-<tr>
-<td><strong>HRtechX</strong></td>
-<td>Graduate Program - Marketing at HRtechX 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5478616003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>47mo</td>
-</tr>
-<tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>Graduate Program - Marketing at Private Equity Insights 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/5478621003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>47mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>Graduate Program - Marketing at Retail Insights 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5478622003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>47mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Graduate Program - Marketing  at SetSales 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5482574003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>47mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>Graduate Program - Marketing at United Media 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5478623003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>47mo</td>
-</tr>
-<tr>
-<td><strong>CFO Insights</strong></td>
-<td>Graduate Scheme at CFO Insights 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5417523003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>49mo</td>
-</tr>
-<tr>
-<td><strong>HRtechX</strong></td>
-<td>Graduate Scheme at HRtechX 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5417524003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>49mo</td>
-</tr>
-<tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>Graduate Scheme at Private Equity Insights 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/5417531003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>49mo</td>
-</tr>
-<tr>
-<td><strong>Retail Insights</strong></td>
-<td>Graduate Scheme at Retail Insights 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/retailinsights/jobs/5417535003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>49mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Graduate Scheme at SetSales 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/5417536003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>49mo</td>
-</tr>
-<tr>
-<td><strong>United Media</strong></td>
-<td>Graduate Scheme at United Media 🎓</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/5417537003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>49mo</td>
 </tr>
 <tr>
 <td><strong>FirstMind</strong></td>
@@ -3855,6 +2315,18 @@
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.lever.co/palantir/44129013-01e0-4699-8fc1-7a189bb37b63"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>95mo</td>
+</tr>
+<tr>
+<td><strong>United Media</strong></td>
+<td colspan="4">↳ 171 more roles at United Media (newest 15 shown above)</td>
+</tr>
+<tr>
+<td><strong>NBCUniversal</strong></td>
+<td colspan="4">↳ 8 more roles at NBCUniversal (newest 15 shown above)</td>
+</tr>
+<tr>
+<td><strong>Cambridge Consultants</strong></td>
+<td colspan="4">↳ 6 more roles at Cambridge Consultants (newest 15 shown above)</td>
 </tr>
 </tbody>
 </table>

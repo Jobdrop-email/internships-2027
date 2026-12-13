@@ -560,55 +560,6 @@
 <td>4d</td>
 </tr>
 <tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Vertrieb - Key Account Management</td>
-<td>🇩🇪 Leinfelden-Echterdingen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000166221872"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum in der Video- und Livestreamproduktion</td>
-<td>🇩🇪 Leinfelden-Echterdingen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000166221709"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum in der Entwicklung - Aufbau einer Wirkungsgraddatenbank</td>
-<td>🇩🇪 Horb am Neckar, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000166218109"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Werkstudent Supplier Material &amp; Quality Management (w/m/div.) 💼</td>
-<td>🇩🇪 Dresden, SN, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000166208030"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Werkstudent im Bereich Service Marketing (w/m/div.) 💼</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000166207779"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum in der Digitalisierung und Fertigungsplanung - Intralogistik</td>
-<td>🇩🇪 Immenstadt im Allgäu, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000166204549"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum Projektmanagement Bosch eBike Systems</td>
-<td>🇩🇪 Reutlingen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000166186969"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4d</td>
-</tr>
-<tr>
 <td><strong>Drees &amp; Sommer SE</strong></td>
 <td>Praktikant/Werkstudent (w/m/d) Terminplanung &amp; Lean Construction Management 💼</td>
 <td>🇩🇪 Leipzig, SN, Germany</td>
@@ -851,55 +802,6 @@
 <td>Werkstudent:in im Bereich Asset-Informationsmanagement 💼</td>
 <td>🇩🇪 Berlin, BE, Germany</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/bew/744000165980099"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Werkstudent für den Bereich Personal (m/w/div.) 💼</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000166024385"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum Chemische Analytik - Zuverlässigkeitstests &amp; Wafercharakterisierung</td>
-<td>🇩🇪 Dresden, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000166023948"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Bereich Werkslogistik Informationsfluss - remote möglich</td>
-<td>🇩🇪 Lohr am Main, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000165992693"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum Controlling mit Fokus auf Digitalisierung, Price Management &amp; KI</td>
-<td>🇩🇪 Karlsruhe, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000165977289"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum in Data Analytics und Automation</td>
-<td>🇩🇪 Wernau (Neckar), BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000165975204"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Werkstudent im Bereich Vertragswesen (w/m/div.) 💼</td>
-<td>🇩🇪 Kusterdingen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000165974004"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum in der automatisierten Erprobung von Wärmepumpen-Steuergeräten</td>
-<td>🇩🇪 Wernau (Neckar), BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000165924799"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>5d</td>
 </tr>
 <tr>
@@ -1232,69 +1134,6 @@
 <td>6d</td>
 </tr>
 <tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Bereich Systems Engineering – Sondermaschinenbau</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000165794967"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum Organisationsentwicklung Bosch eBike Systems</td>
-<td>🇩🇪 Reutlingen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000165759929"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Bereich industrielle Bildverarbeitung, Datenanalyse und KI</td>
-<td>🇩🇪 Reutlingen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000165748197"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Internationalen Einkauf</td>
-<td>🇩🇪 Karlsruhe, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000165746240"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Projekteinkauf</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000165738629"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Bereich Performance Controlling</td>
-<td>🇩🇪 Karlsruhe, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000165733870"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Projekteinkauf</td>
-<td>🇩🇪 München, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000165730528"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum in der Personalabteilung mit Fokus auf Ausbildung und Weiterbildung</td>
-<td>🇩🇪 Karlsruhe, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000165709778"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Werkstudent im Bereich Human Resources (w/m/div.) 💼</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000165686274"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
-</tr>
-<tr>
 <td><strong>Drees &amp; Sommer SE</strong></td>
 <td>Praktikant/Werkstudent (w/m/d) Baumanagement – Technische Gebäudeausrüstung 💼</td>
 <td>🇩🇪 Berlin, BE, Germany</td>
@@ -1544,76 +1383,6 @@
 <td>Praktikum in der Radioredaktion</td>
 <td>🇩🇪 Berlin, Berlin, Germany</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/bertelsmann-jobs/744000165198825"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>9d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Projektcontrolling</td>
-<td>🇩🇪 Hildesheim, NDS, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000165251539"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>9d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum IT-Projektmanagement in HR IT Abteilung</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000165246149"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>9d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum Sound Design bei Drive Units für Bosch eBike Systems</td>
-<td>🇩🇪 Reutlingen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000165229994"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>9d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum in der Mechanikentwicklung und Simulation</td>
-<td>🇩🇪 Schwäbisch Gmünd, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000165226119"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>9d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum in der Fertigungsplanung und im Industrial Engineering</td>
-<td>🇩🇪 Wernau (Neckar), BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000165219649"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>9d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum Softwareentwicklung im Projektmanagement-Umfeld</td>
-<td>🇩🇪 Reutlingen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000165218719"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>9d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Werkstudent, Fachpraktikant (m/w/d) Analog Circuit Design and Measurement 💼</td>
-<td>🇩🇪 Dresden, SAXONY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000165202274"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>9d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum Adaptive Regelung des elektrischen Antriebs einer Wärmepumpe</td>
-<td>🇩🇪 Renningen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000165185324"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>9d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum Human-AI Experience</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000165166769"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>9d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Mandatory Internship in Data Analysis in Purchasing Quality Management - Mobility Solutions</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000165165199"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>9d</td>
 </tr>
 <tr>
@@ -1911,41 +1680,6 @@
 <td>10d</td>
 </tr>
 <tr>
-<td><strong>Bosch Group</strong></td>
-<td>Werkstudent im Bereich Market Research (w/m/div.) 💼</td>
-<td>🇩🇪 Gunzenhausen, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000165085447"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Werkstudent im Fertigungsbereich Backend für Automatisierung und Augmented Reality (w/m/div.) 💼</td>
-<td>🇩🇪 Reutlingen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000165002919"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im internationalen Vertrieb und Sales – Sales Excellence &amp; Projektmanagement</td>
-<td>🇩🇪 Leinfelden-Echterdingen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164989623"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Mandatory Internship Data Analysis &amp; Quality Management in Automotive</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164981395"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum in der Logistik mit Schwerpunkt Inventory Planning Spare Parts</td>
-<td>🇩🇪 Wernau (Neckar), BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164961731"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
 <td><strong>Colliers International EMEA</strong></td>
 <td>Werkstudent (m/w/d) oder Praktikant (m/w/d) Retail Investment 💼</td>
 <td>🇩🇪 Berlin, BE, Germany</td>
@@ -2055,181 +1789,6 @@
 <td>Werkstudent Autovermietung (m/w/d) 💼</td>
 <td>🇩🇪 Minden, NRW, Germany</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000165076296"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Kaiserslautern, RP, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000165076720"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Wilhelmshaven, NDS, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000165037067"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Mönchengladbach, NRW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000165037404"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung Van &amp; Truck (m/w/d) 💼</td>
-<td>🇩🇪 Mainz, RP, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000165037169"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Fürth, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000165030879"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Ratingen, NRW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000165022179"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Lüneburg, NDS, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000165016999"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Delmenhorst, NDS, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000165002619"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Braunschweig, NDS, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000164999779"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Wolfsburg, NDS, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000164999139"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Erlangen, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000164995314"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Heilbronn, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000164990589"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Hildesheim, NDS, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000164986790"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Magdeburg, SA, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000164985829"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Aachen, NRW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000164982992"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung Van &amp; Truck  (m/w/d) 💼</td>
-<td>🇩🇪 Leipzig, SN, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000164969996"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Chemnitz, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000164967209"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Erfurt, TH, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000164966309"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Saarbrücken, SL, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000164963106"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Mainz, RP, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000164961480"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Hanau, HE, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000164961374"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Bochum, NRW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000164960310"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Darmstadt, HE, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000164959909"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Wuppertal, NRW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000164959020"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Bielefeld, NRW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000164959009"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>10d</td>
 </tr>
 <tr>
@@ -2359,62 +1918,6 @@
 <td>11d</td>
 </tr>
 <tr>
-<td><strong>Bertelsmann</strong></td>
-<td>Werkstudent Trainingsmanagement (m/w/d) 💼</td>
-<td>🇩🇪 Gütersloh, Nordrhein-Westfalen, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/bertelsmann-jobs/744000164789282"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>Bertelsmann</strong></td>
-<td>Praktikant:in im Bereich Public Affairs am Standort Berlin (m/w/d)</td>
-<td>🇩🇪 Berlin, Berlin, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/bertelsmann-jobs/744000164736499"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Werkstudent im Betrieblichen Mobilitätsmanagement (w/m/div.) 💼</td>
-<td>🇩🇪 Reutlingen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164828779"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Bereich UI/UX - Design</td>
-<td>🇩🇪 München, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164822636"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Mandatory Internship in Sales – Ford</td>
-<td>🇩🇪 Karlsruhe, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164796697"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Working Student in Marketing Industrial Hydraulics Service (f/m/div.) 💼</td>
-<td>🇩🇪 Lohr am Main, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164790439"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum UX/UI Design – Enterprise Applications &amp; Generative AI</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164767853"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum Konstruktion im Sondermaschinenbau</td>
-<td>🇩🇪 Blaichach, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164718421"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
 <td><strong>Brainlab</strong></td>
 <td>Working Student (m/f/d) – Commercial Office &amp; Sales Intelligence 💼</td>
 <td>🇩🇪 Munich, BY, Germany</td>
@@ -2475,69 +1978,6 @@
 <td>Working Student (f/m/d) - Full-Stack Software Developer for Applied AI Topics 💼</td>
 <td>🇩🇪 Potsdam, BB, Germany</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000164758145"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Dortmund, NRW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000164808139"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Osnabrück, NDS, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000164780684"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Neuss, NRW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000164762566"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Lübeck, SH, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000164761546"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Schwerin, MV, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000164757934"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Cottbus, BB, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000164757970"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Nuremberg, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000164753324"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Jena, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000164751927"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>11d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Gütersloh, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000164743947"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>11d</td>
 </tr>
 <tr>
@@ -2646,83 +2086,6 @@
 <td>12d</td>
 </tr>
 <tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum Softwareentwicklung - Computer Vision und AI</td>
-<td>🇩🇪 Abstatt, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164593338"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Werkstudent in der Entwicklung - 3D-CAD und Konstruktion (w/m/div.) 💼</td>
-<td>🇩🇪 Gunzenhausen, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164569060"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Mandatory Internship UX/UI Design and Prototyping for Connected Products - Bosch eBike Systems</td>
-<td>🇩🇪 Reutlingen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164562040"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Internship: Global Recruiting Governance &amp; Diversity, Equity and Inclusion (m/f/d)</td>
-<td>🇩🇪 Gerlingen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164549869"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum: Globale Recruiting-Governance &amp; Diversity, Equity and Inclusion (w/m/div.)</td>
-<td>🇩🇪 Gerlingen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164549369"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Werkstudent Design Entwicklung - Erprobung der Displays &amp; Remotes für Bosch eBike Systems (w/m/div.) 💼</td>
-<td>🇩🇪 Reutlingen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164543361"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum Global Supply Chain &amp; Supplier Management</td>
-<td>🇩🇪 Ansbach, Mittelfranken, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164542969"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Bereich Software Engineering</td>
-<td>🇩🇪 Immenstadt im Allgäu, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164541161"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum Data Analysis &amp; Software-Engineering UX</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164541699"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum in der Logistikplanung und -optimierung (w/m/div.)</td>
-<td>🇩🇪 Wernau (Neckar), BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164518329"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Internship Logistics Planning and Optimization</td>
-<td>🇩🇪 Wernau (Neckar), BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164515755"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
 <td><strong>Continental Group Sector ContiTech</strong></td>
 <td>Werkstudent (m/w/d) im Bereich Operations - REF3204A 💼</td>
 <td>🇩🇪 Dannenberg (Elbe), NDS, Germany</td>
@@ -2748,13 +2111,6 @@
 <td>Praktikant Payroll/ HR Operations &amp; Process Automation (m/w/d)</td>
 <td>🇩🇪 München, BY, Germany</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/scalablegmbh/744000164490030"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Essen, NRW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000164487119"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>12d</td>
 </tr>
 <tr>
@@ -2870,90 +2226,6 @@
 <td>13d</td>
 </tr>
 <tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum Marketing &amp; Customer Success bei Bosch OfficeOn</td>
-<td>🇩🇪 Leinfelden-Echterdingen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164352207"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Bereich Arbeits- und Umweltschutz / Environment, Health and Safety (EHS)</td>
-<td>🇩🇪 Immenstadt im Allgäu, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164349072"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Bereich Commercial Excellence</td>
-<td>🇩🇪 München, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164342859"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum Fertigungsplanung im Industrialisierungsprojekt Integrated Power Brake 2.X</td>
-<td>🇩🇪 Immenstadt im Allgäu, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164341529"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Bereich User Experience - UX-Design oder User Research</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164321632"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Werkstudent im Assistenzbereich (w/m/div.) 💼</td>
-<td>🇩🇪 Kusterdingen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164312368"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum Produkt Controlling im Halbleiterwerk</td>
-<td>🇩🇪 Reutlingen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164290460"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum in der Fertigungsplanung von Wasserstoffsensoren</td>
-<td>🇩🇪 Eisenach, TH, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164265054"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum - IT-Projektmanagement im Automobilbereich</td>
-<td>🇩🇪 Bamberg, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164258749"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Bereich Prozess- und Datenanalyse (Industrie 4.0)</td>
-<td>🇩🇪 Eisenach, TH, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164258499"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Bereich Automatisierung, Digitalisierung und fertigungsinterne Logistik</td>
-<td>🇩🇪 Reutlingen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164248669"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Werkstudent im Bereich Entwicklung Webanwendung im Projektmanagement Umfeld (w/m/div.) 💼</td>
-<td>🇩🇪 Reutlingen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164245939"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
-</tr>
-<tr>
 <td><strong>Drees &amp; Sommer SE</strong></td>
 <td>Werkstudent (w/m/d) Terminplanung &amp; Lean Construction Management 💼</td>
 <td>🇩🇪 München, BY, Germany</td>
@@ -2975,38 +2247,10 @@
 <td>13d</td>
 </tr>
 <tr>
-<td><strong>SAP</strong></td>
-<td>Working Student (f/m/d) – Business Steering - SAP Autonomous Suite 💼</td>
-<td>🇩🇪 Walldorf, Baden-Württemberg, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000164379618"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
-</tr>
-<tr>
-<td><strong>SAP</strong></td>
-<td>Working Student (f/m/d) – Full-Stack Software Developer for Applied AI Topics (Physical AI) 💼</td>
-<td>🇩🇪 Potsdam, BB, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000164305626"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
-</tr>
-<tr>
-<td><strong>SAP</strong></td>
-<td>Working Student (f/m/d) – IT Process Documentation, Enablement &amp; AI Innovation 💼</td>
-<td>🇩🇪 Walldorf, Baden-Württemberg, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000164253800"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
-</tr>
-<tr>
 <td><strong>Scalable GmbH</strong></td>
 <td>Product Strategy Internship - CPO Office (m/f/x)</td>
 <td>🇩🇪 München, BY, Germany</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/scalablegmbh/744000164251951"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung Van &amp; Truck (m/w/d) 💼</td>
-<td>🇩🇪 Frankfurt, HE, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000164348459"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>13d</td>
 </tr>
 <tr>
@@ -3157,62 +2401,6 @@
 <td>16d</td>
 </tr>
 <tr>
-<td><strong>Bertelsmann</strong></td>
-<td>Werkstudent (m/w/d)  Recht &amp; Compliance 💼</td>
-<td>🇩🇪 Dortmund, Nordrhein-Westfalen, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/bertelsmann-jobs/744000164018799"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>16d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum in KI-Schulungen, Prompting und AI Tools mit UX-Fokus</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164051902"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>16d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Produktdaten- und Änderungsmanagement</td>
-<td>🇩🇪 Elchingen, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164010903"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>16d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Launch Management &amp; Promotion Marketing</td>
-<td>🇩🇪 Leinfelden-Echterdingen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164008572"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>16d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum in Biophysik und Molekularbiologie (w/m/div.)</td>
-<td>🇩🇪 Renningen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000163995589"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>16d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Internship in Biophysics and Molecular Biology</td>
-<td>🇩🇪 Renningen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000163995124"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>16d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Werkstudent im Bereich Qualitätsmanagement und Methoden (m/w/div.) 💼</td>
-<td>🇩🇪 Ravensburg, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000163972739"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>16d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum in der Verpackungsentwicklung für die Automobilindustrie</td>
-<td>🇩🇪 Immenstadt im Allgäu, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000163970819"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>16d</td>
-</tr>
-<tr>
 <td><strong>Colliers International EMEA</strong></td>
 <td>Praktikant Investment (Real Estate) (m/w/d)</td>
 <td>🇩🇪 Frankfurt am Main, HE, Germany</td>
@@ -3234,59 +2422,10 @@
 <td>16d</td>
 </tr>
 <tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Werkstudent (w/m/d) Projektmanagement – Infrastruktur &amp; Städtebau 💼</td>
-<td>🇩🇪 Köln, NRW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000164058126"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>16d</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Werkstudent (w/m/d) Business Development 💼</td>
-<td>🇩🇪 Frankfurt am Main, HE, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000164023149"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>16d</td>
-</tr>
-<tr>
 <td><strong>KOSTAL Group</strong></td>
 <td>Werkstudent Projektmanagement und Digitalisierung (m/w/d/kA) 💼</td>
 <td>🇩🇪 Lüdenscheid, NRW, Germany</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/kostalgroup/744000163977090"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>16d</td>
-</tr>
-<tr>
-<td><strong>SAP</strong></td>
-<td>SAP iXp Intern (f/m/d) - HCM (Human Capital Management) Solution Advisory</td>
-<td>🇩🇪 Walldorf, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000164043023"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>16d</td>
-</tr>
-<tr>
-<td><strong>SAP</strong></td>
-<td>Working Student (f/m/d) - Software Development - Talent Management system 💼</td>
-<td>🇩🇪 Walldorf, Baden-Württemberg, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000164005583"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>16d</td>
-</tr>
-<tr>
-<td><strong>SAP</strong></td>
-<td>Working Student (f/m/d) – Experience Center Munich: Operations &amp; Content Specialist 💼</td>
-<td>🇩🇪 Garching, Bavaria, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000163976829"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>16d</td>
-</tr>
-<tr>
-<td><strong>SAP</strong></td>
-<td>Werkstudent (w/m/d) – PM Support / Customer Industry Solutions (CIS)) 💼</td>
-<td>🇩🇪 Walldorf, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000163974513"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>16d</td>
-</tr>
-<tr>
-<td><strong>SAP</strong></td>
-<td>Working Student (f/m/d) – PM Support / Customer Industry Solutions (CIS) 💼</td>
-<td>🇩🇪 Walldorf, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000163972234"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>16d</td>
 </tr>
 <tr>
@@ -3402,48 +2541,6 @@
 <td>17d</td>
 </tr>
 <tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Bereich Globales Portfolio und Strategie – Outdoor &amp; Garten (w/m/div.)</td>
-<td>🇩🇪 Leinfelden-Echterdingen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000163875847"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>17d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Internship Global Portfolio and Strategy – Outdoor Garden</td>
-<td>🇩🇪 Leinfelden-Echterdingen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000163876010"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>17d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Mandatory Internship Simulation &amp; Digital Twin in Manufacturing - Electrified Motion</td>
-<td>🇩🇪 Bühl, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000163872029"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>17d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Bereich Change-, Kommunikations- und Trainingsmanagement</td>
-<td>🇩🇪 Wernau (Neckar), BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000163852510"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>17d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum Simulationsgestützte Analyse und Optimierung der Regelung von Wärmepumpensystemen</td>
-<td>🇩🇪 Renningen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000163818349"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>17d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Werkstudent Recruiting (w/m/div.) 💼</td>
-<td>🇩🇪 Arnstadt, Thüringen, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000163807250"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>17d</td>
-</tr>
-<tr>
 <td><strong>Clifford Chance</strong></td>
 <td>Praktikant*in / Werkstudent*in (m/w/d) im Bereich IT-Support - Düsseldorf 💼</td>
 <td>🇩🇪 Düsseldorf, Germany</td>
@@ -3458,38 +2555,10 @@
 <td>17d</td>
 </tr>
 <tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Praktikant (w/m/d) Personalcontrolling &amp; HR Analytics</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000163858634"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>17d</td>
-</tr>
-<tr>
 <td><strong>E. Breuninger GmbH &amp; Co.</strong></td>
 <td>Werkstudent:in Merchandise Planning // hybrid 💼</td>
 <td>🇩🇪 Stuttgart, BW, Germany</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/ebreuningergmbhco/744000163876419"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>17d</td>
-</tr>
-<tr>
-<td><strong>SAP</strong></td>
-<td>Working Student (f/m/d) - Outdated libraries reduction at scale and AI cybersecurity findings handling 💼</td>
-<td>🇩🇪 Walldorf, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000163930468"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>17d</td>
-</tr>
-<tr>
-<td><strong>SAP</strong></td>
-<td>Working Student (f/m/d) -Strategic services, global communities &amp; communications support 💼</td>
-<td>🇩🇪 Walldorf, Baden - Württemberg, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000163886331"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>17d</td>
-</tr>
-<tr>
-<td><strong>SAP</strong></td>
-<td>Working Student (f/m/d) – Computing Education – Konzeption, Erstellung und Evaluation von Unterrichtsmaterial 💼</td>
-<td>🇩🇪 Walldorf, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000163816318"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>17d</td>
 </tr>
 <tr>
@@ -3605,94 +2674,10 @@
 <td>18d</td>
 </tr>
 <tr>
-<td><strong>Bertelsmann</strong></td>
-<td>Praktikum Redaktion (w/m/d)</td>
-<td>🇩🇪 Bremen, Bremen, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/bertelsmann-jobs/744000163725337"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>18d</td>
-</tr>
-<tr>
-<td><strong>Bertelsmann</strong></td>
-<td>Praktikum Redaktion (w/m/d)</td>
-<td>🇩🇪 Hamburg, Hamburg, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/bertelsmann-jobs/744000163716880"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>18d</td>
-</tr>
-<tr>
-<td><strong>Bertelsmann</strong></td>
-<td>Graphic Design Intern (m/w/d)</td>
-<td>🇩🇪 Köln, Nordrhein-Westfalen, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/bertelsmann-jobs/744000163691299"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>18d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Werkstudent Digital &amp; Performance Marketing - Google &amp; Meta Ads (w/m/div.) 💼</td>
-<td>🇩🇪 Wernau (Neckar), BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000163712434"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>18d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum Digital &amp; Performance Marketing - Google &amp; Meta Ads</td>
-<td>🇩🇪 Wernau (Neckar), BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000163690467"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>18d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Mandatory Internship Development of Manufacturing Processes for MEMS Environmental Sensors</td>
-<td>🇩🇪 Reutlingen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000163673129"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>18d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Personalmanagement mit Schwerpunkt Studierendenbetreuung</td>
-<td>🇩🇪 Abstatt, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000163665309"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>18d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im B2B-Marketing bei Bosch Home Comfort – Partner Experience</td>
-<td>🇩🇪 Wernau (Neckar), BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000163646659"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>18d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Mandatory Internship in Purchasing</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000163620280"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>18d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum Entwicklung und Konstruktion</td>
-<td>🇩🇪 Immenstadt im Allgäu, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000163620639"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>18d</td>
-</tr>
-<tr>
 <td><strong>Continental</strong></td>
 <td>Mandatory Internship -  Employer Branding &amp; Employee Engagement (m/f/d) -  REF100683S</td>
 <td>🇩🇪 Hannover, NDS, Germany</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/continental/744000163690402"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>18d</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Werkstudent (w/m/d) Projektmanagement Infrastrukturprojekte 💼</td>
-<td>🇩🇪 Hannover, NDS, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000163709740"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>18d</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Werkstudent (w/m/d) Architektur 💼</td>
-<td>🇩🇪 München, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000163621399"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>18d</td>
 </tr>
 <tr>
@@ -3794,20 +2779,6 @@
 <td>19d</td>
 </tr>
 <tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Bereich Interne Kommunikation</td>
-<td>🇩🇪 Reutlingen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000163501454"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>19d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Recruiting und Personalmanagement</td>
-<td>🇩🇪 Eisenach, TH, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000163408479"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>19d</td>
-</tr>
-<tr>
 <td><strong>Contilia</strong></td>
 <td>Psychologe im Praktikum (m/w/d)</td>
 <td>🇩🇪 Mülheim (Ruhr), Nordrhein-Westfalen, Germany</td>
@@ -3815,38 +2786,10 @@
 <td>19d</td>
 </tr>
 <tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Praktikant/Werkstudent (w/m/d) Ausschreibung und Vergabe 💼</td>
-<td>🇩🇪 Frankfurt am Main, HE, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000163395919"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>19d</td>
-</tr>
-<tr>
 <td><strong>JACOBS DOUWE EGBERTS</strong></td>
 <td>Werkstudent oder Praktikant (w/m/d) im Bereich Consumer Insights &amp; Relations 💼</td>
 <td>🇩🇪 Bremen, HB, Germany</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/jacobsdouweegberts/744000163405881"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>19d</td>
-</tr>
-<tr>
-<td><strong>SAP</strong></td>
-<td>Working Student (f/m/d) - CrossPM - SAP Globalization 💼</td>
-<td>🇩🇪 St.Leon-Rot, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000163403485"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>19d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) Flughafen 💼</td>
-<td>🇩🇪 Hahn, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000163458104"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>19d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent:in (m/w/d) Talent Acquisition – Executive Search 💼</td>
-<td>🇩🇪 Munich, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000163448060"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>19d</td>
 </tr>
 <tr>
@@ -3920,45 +2863,10 @@
 <td>20d</td>
 </tr>
 <tr>
-<td><strong>Bosch Group</strong></td>
-<td>Werkstudent Agentic AI &amp; Microsoft Copilot Studio (w/m/div.) 💼</td>
-<td>🇩🇪 Waltenhofen, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000163210699"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>20d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Werkstudent im Bereich Projektmanagement – Digitalisierung (w/m/div.) 💼</td>
-<td>🇩🇪 Gunzenhausen, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000163179588"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>20d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum oder Masterarbeit im Bereich NVH und Strukturdynamik-Simulation von Axialkolbenpumpen</td>
-<td>🇩🇪 Horb am Neckar, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000163160304"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>20d</td>
-</tr>
-<tr>
 <td><strong>Miltenyi Biotec</strong></td>
 <td>Werkstudent im Bereich Hilfs- und Prüfmittelentwicklung für Analysegeräte (m/w/d) 💼</td>
 <td>🇩🇪 Köln, Germany</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/miltenyibiotec1/744000163182219"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>20d</td>
-</tr>
-<tr>
-<td><strong>SAP</strong></td>
-<td>Working Student Junior Solution Advisor  / Solution Innovation Team, BTM Solution Advisory (m/f/d) 💼</td>
-<td>🇩🇪 Berlin, Berlin, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000163179368"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>20d</td>
-</tr>
-<tr>
-<td><strong>SAP</strong></td>
-<td>Working student (f/m/d): Executive Business Assistant to Global Head BTM Services 💼</td>
-<td>🇩🇪 Walldorf, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000163162829"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>20d</td>
 </tr>
 <tr>
@@ -4130,69 +3038,6 @@
 <td>23d</td>
 </tr>
 <tr>
-<td><strong>Bertelsmann</strong></td>
-<td>Werkstudent (m/w/d) Audience Relations 💼</td>
-<td>🇩🇪 München, Bayern, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/bertelsmann-jobs/744000162741827"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>23d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Product- und Industrial Design für Heiz- und Klimatechnik</td>
-<td>🇩🇪 Wernau (Neckar), BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000162734564"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>23d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Werkstudent für internationale Logistikplanung (w/m/div.) 💼</td>
-<td>🇩🇪 Abstatt, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000162722717"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>23d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum - Digitalisierung und Automatisierung in der Logistik</td>
-<td>🇩🇪 Bamberg, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000162721813"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>23d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Werkstudent im Bereich Sales Operations (w/m/div.) 💼</td>
-<td>🇩🇪 Wernau (Neckar), BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000162716429"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>23d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Bereich Sales Mercedes-Benz</td>
-<td>🇩🇪 Abstatt, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000162706099"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>23d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Bereich Event- und Trainingsmanagement</td>
-<td>🇩🇪 Wernau (Neckar), BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000162678276"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>23d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Werkstudent Event- und Trainingsmanagement (w/m/div.) 💼</td>
-<td>🇩🇪 Wernau (Neckar), BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000162678689"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>23d</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Praktikant/Werkstudent (w/m/d) Baumanagement Objektüberwachung 💼</td>
-<td>🇩🇪 Karlsruhe, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000162724670"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>23d</td>
-</tr>
-<tr>
 <td><strong>KOSTAL Group</strong></td>
 <td>Werkstudent (m/w/d/k.A.) Industrial Engineering 💼</td>
 <td>🇩🇪 Hagen, NRW, Germany</td>
@@ -4211,20 +3056,6 @@
 <td>Werkstudent:in (m/w/d) 💼</td>
 <td>🇩🇪 Baden-Baden, BW, Germany</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/nielseniq/744000162716150"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>23d</td>
-</tr>
-<tr>
-<td><strong>SAP</strong></td>
-<td>Working Student (f/m/d) - Distributed Energy Resources - Energy Data Management 💼</td>
-<td>🇩🇪 Walldorf, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000162667868"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>23d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Steuern/Tax (m/w/d) 💼</td>
-<td>🇩🇪 Munich, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000162684092"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>23d</td>
 </tr>
 <tr>
@@ -4340,66 +3171,10 @@
 <td>24d</td>
 </tr>
 <tr>
-<td><strong>Aumovio</strong></td>
-<td>Praktikum - Advanced Purchasing</td>
-<td>🇩🇪 Regensburg, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/aumovio/744000162478047"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>24d</td>
-</tr>
-<tr>
-<td><strong>Aumovio</strong></td>
-<td>Praktikum - Flächenmanagement / Real Estate</td>
-<td>🇩🇪 Regensburg, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/aumovio/744000162446019"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>24d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum Internationales Event Marketing</td>
-<td>🇩🇪 Leinfelden-Echterdingen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000162482769"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>24d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Trade Marketing</td>
-<td>🇩🇪 Leinfelden-Echterdingen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000162482079"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>24d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Projektmanagement - Sondermaschinenbau</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000162473999"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>24d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum in der Produktentwicklung im Bereich Zuverlässigkeitsanalyse</td>
-<td>🇩🇪 Lollar, HE, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000162446449"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>24d</td>
-</tr>
-<tr>
 <td><strong>Ramboll</strong></td>
 <td>Werkstudent (w/m/d): Business Development &amp; Projektmanagement 💼</td>
 <td>🇩🇪 Hamburg, Germany</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/ramboll3/744000162530449"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>24d</td>
-</tr>
-<tr>
-<td><strong>SAP</strong></td>
-<td>Working Student (f/m/d) - HCM Customer Advisory 💼</td>
-<td>🇩🇪 Garching bei München, Bavaria, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000162515249"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>24d</td>
-</tr>
-<tr>
-<td><strong>SAP</strong></td>
-<td>Working Student / Intern (f/m/d): Premium Engagement Controlling 💼</td>
-<td>🇩🇪 Walldorf, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000162514089"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>24d</td>
 </tr>
 <tr>
@@ -4564,55 +3339,6 @@
 <td>25d</td>
 </tr>
 <tr>
-<td><strong>Bertelsmann</strong></td>
-<td>Werkstudent Therapeutika-Datenbank (m/w/d) 💼</td>
-<td>🇩🇪 Frankfurt am Main, Hessen, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/bertelsmann-jobs/744000162260079"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>25d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Werkstudent in der Entwicklung mit Fokus Normung (w/m/div.) 💼</td>
-<td>🇩🇪 Wetzlar, HE, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000162328778"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>25d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Mandatory Internship in Strategic Purchasing</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000162308069"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>25d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum in der Logistik - Fertigungssteuerung &amp; Kundenplanung</td>
-<td>🇩🇪 Wernau (Neckar), BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000162294319"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>25d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Werkstudent im Qualitätsmanagement für Halbleiter (w/m/div.) 💼</td>
-<td>🇩🇪 Reutlingen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000162283205"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>25d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum Interne Kommunikation und Presse – Content Creation, Video und Design</td>
-<td>🇩🇪 Karlsruhe, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000162270049"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>25d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Werkstudent in der elektrischen Entwicklung (w/m/div.) 💼</td>
-<td>🇩🇪 Gunzenhausen, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000162244349"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>25d</td>
-</tr>
-<tr>
 <td><strong>Continental Group Sector ContiTech</strong></td>
 <td>(Pflicht)praktikum - Research &amp; Development – Recycling-Labor - REF2429F</td>
 <td>🇩🇪 Hannover, NDS, Germany</td>
@@ -4624,20 +3350,6 @@
 <td>Initiativbewerbung Praktikum DO &amp; CO</td>
 <td>🇩🇪 Munich, BY, Germany</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/doco1/744000162254889"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>25d</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Praktikant (w/m/d) Real Estate &amp; Real Asset Finance</td>
-<td>🇩🇪 Hamburg, HH, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000162322147"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>25d</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Praktikant (w/m/d) Cradle to Cradle® und Circular Economy</td>
-<td>🇩🇪 Hamburg, HH, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000162294259"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>25d</td>
 </tr>
 <tr>
@@ -4666,27 +3378,6 @@
 <td>Werkstudent (d/w/m) Steuern/Tax 💼</td>
 <td>🇩🇪 München, Germany</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/rexel1/744000162306119"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>25d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Ulm, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000162315959"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>25d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung Van &amp; Truck (m/w/d) 💼</td>
-<td>🇩🇪 Munich, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000162315054"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>25d</td>
-</tr>
-<tr>
-<td><strong>Airbus</strong></td>
-<td>Werkstudent (d/m/w) im Bereich After Sales 💼</td>
-<td>🇩🇪 Hamburg Area</td>
-<td><div align="center"><a href="https://ag.wd3.myworkdayjobs.com/Airbus/job/Hamburg-Area/Werkstudent--d-m-w--im-Bereich-After-Sales_JR10457748"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>25d</td>
 </tr>
 <tr>
@@ -4753,41 +3444,6 @@
 <td>26d</td>
 </tr>
 <tr>
-<td><strong>Bertelsmann</strong></td>
-<td>Werkstudent Digital Supply Chain Management (m/w/d) 💼</td>
-<td>🇩🇪 Gütersloh, Nordrhein-Westfalen, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/bertelsmann-jobs/744000162071710"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>26d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Werkstudent Assistenz (w/m/div.) 💼</td>
-<td>🇩🇪 Kusterdingen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000162068506"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>26d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum in Transfer Pricing und Controlling</td>
-<td>🇩🇪 Wernau (Neckar), BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000162056235"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>26d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Werkstudent Data Analytics &amp; Business Intelligence (w/m/div.) 💼</td>
-<td>🇩🇪 Gunzenhausen, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000162039594"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>26d</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Werkstudent (w/m/d) Technische Gebäudeausrüstung – HLSK (Heizung, Lüftung, Sanitär, Klima) 💼</td>
-<td>🇩🇪 Köln, NRW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000162034840"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>26d</td>
-</tr>
-<tr>
 <td><strong>E. Breuninger GmbH &amp; Co.</strong></td>
 <td>Werkstudent:in Logistik 💼</td>
 <td>🇩🇪 Sachsenheim, BW, Germany</td>
@@ -4827,13 +3483,6 @@
 <td>Praktikum Bereich Global Corporate Communications &amp; PR (all genders)</td>
 <td>🇩🇪 Munich, BY, Germany</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/rolandberger/744000162096189"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>26d</td>
-</tr>
-<tr>
-<td><strong>SAP</strong></td>
-<td>SAP iXp Intern (f/m/d) – Go-To-Market Strategy To Execution</td>
-<td>🇩🇪 Walldorf, Baden-Württemberg, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000162005368"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>26d</td>
 </tr>
 <tr>
@@ -4921,62 +3570,6 @@
 <td>27d</td>
 </tr>
 <tr>
-<td><strong>Bertelsmann</strong></td>
-<td>Intern Video Editing (w/m/d)</td>
-<td>🇩🇪 Köln, Nordrhein-Westfalen, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/bertelsmann-jobs/744000161738594"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>27d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum in der Werkstatt-Digitalisierung und Prozessmodernisierung</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000161817839"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>27d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Werkstudent Digitalisierung &amp; Business Intelligence im Controlling (w/m/div.) 💼</td>
-<td>🇩🇪 Lohr am Main, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000161791391"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>27d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Werkstudent im Bereich Gebäudesicherheit (w/m/div.) 💼</td>
-<td>🇩🇪 Hamburg, HH, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000161786268"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>27d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum Marketing und kreative CI-Gestaltung – Bosch Werkstattkonzepte</td>
-<td>🇩🇪 Karlsruhe, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000161777040"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>27d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum Entwicklung von Fertigungsverfahren für MEMS Inertialsensoren</td>
-<td>🇩🇪 Reutlingen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000161765924"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>27d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Bereich Corporate Communication</td>
-<td>🇩🇪 Eisenach, TH, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000161741009"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>27d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum in der Bremsregelsystemapplikation</td>
-<td>🇩🇪 Abstatt, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000161731569"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>27d</td>
-</tr>
-<tr>
 <td><strong>G.RAU GmbH &amp; Co. KG</strong></td>
 <td>Werkstudent (m/w/d) - Bereich Personal 💼</td>
 <td>🇩🇪 Pforzheim, BW, Germany</td>
@@ -4995,20 +3588,6 @@
 <td>Werkstudent Corporate Public Policy in Berlin (all genders) 💼</td>
 <td>🇩🇪 Berlin, BE, Germany</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/metromakro/744000161808869"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>27d</td>
-</tr>
-<tr>
-<td><strong>SAP</strong></td>
-<td>Working Student (f/m/d) – Business AI Strategy &amp; Advisory MEE 💼</td>
-<td>🇩🇪 Ratingen, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000161816539"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>27d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Göttingen, NDS, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000161842549"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>27d</td>
 </tr>
 <tr>
@@ -5075,34 +3654,6 @@
 <td>30d</td>
 </tr>
 <tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Bereich Human Resources / Talent Acquisition &amp; Development</td>
-<td>🇩🇪 Lohr am Main, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000161476996"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Werkstudent IT (w/m/div.) 💼</td>
-<td>🇩🇪 Arnstadt, Thüringen, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000161474019"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Bereich Industrial Design</td>
-<td>🇩🇪 Leinfelden-Echterdingen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000161450859"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Warehouse- und Prozessmanagement</td>
-<td>🇩🇪 Reutlingen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000161430899"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
-</tr>
-<tr>
 <td><strong>Continental</strong></td>
 <td>Praktikum - Entwicklung von Testmethoden - REF99821G</td>
 <td>🇩🇪 Hannover, NDS, Germany</td>
@@ -5149,20 +3700,6 @@
 <td>Werkstudent (m/w/d) Digital Marketing 💼</td>
 <td>🇩🇪 München, BY, Germany</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/motelone/744000161505739"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
-</tr>
-<tr>
-<td><strong>SAP</strong></td>
-<td>Werkstudent (w/m/d) – Digital Platforms Project Support 💼</td>
-<td>🇩🇪 Walldorf, Baden-Württemberg, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000161444498"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
-</tr>
-<tr>
-<td><strong>SAP</strong></td>
-<td>Working Student (f/m/d) – Digital Platforms Project Support 💼</td>
-<td>🇩🇪 Walldorf, Baden-Württemberg, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000161443039"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>30d</td>
 </tr>
 <tr>
@@ -5271,41 +3808,6 @@
 <td>31d</td>
 </tr>
 <tr>
-<td><strong>Bertelsmann</strong></td>
-<td>Praktikant:in im Bereich Corporate Responsibility - Schwerpunkt Gesundheit &amp; Well-being (m/w/d)</td>
-<td>🇩🇪 Gütersloh, Nordrhein-Westfalen, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/bertelsmann-jobs/744000161228592"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>31d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum Digital Marketing Communication</td>
-<td>🇩🇪 Elchingen, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000161311330"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>31d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Bereich Digital Learning und SAP S/4HANA Training</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000161294079"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>31d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im strategischen Key Account Management - Akku Allianzen und Private Label</td>
-<td>🇩🇪 Leinfelden-Echterdingen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000161286319"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>31d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Strategischen Einkauf</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000161274259"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>31d</td>
-</tr>
-<tr>
 <td><strong>Eurofins</strong></td>
 <td>Werkstudent:in / studentische Aushilfe (m/w/d) im Labor – Zentrale Probeneinwaage 💼</td>
 <td>🇩🇪 Berlin, BE, Germany</td>
@@ -5338,34 +3840,6 @@
 <td>Werkstudent Assistenz (all genders) 💼</td>
 <td>🇩🇪 Frankfurt am Main, HE, Germany</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/rolandberger/744000161290479"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>31d</td>
-</tr>
-<tr>
-<td><strong>SAP</strong></td>
-<td>Working Student (f/m/d) – Partner Led Territory TEM Support Inbox 💼</td>
-<td>🇩🇪 Walldorf, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000161226678"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>31d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Duisburg, NRW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000161335506"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>31d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000161229274"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>31d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Freiburg im Breisgau, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000161230691"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>31d</td>
 </tr>
 <tr>
@@ -5502,59 +3976,10 @@
 <td>32d</td>
 </tr>
 <tr>
-<td><strong>Bosch Group</strong></td>
-<td>Werkstudent im Testlabor – Hardware &amp; Automation (w/m/div.) 💼</td>
-<td>🇩🇪 Hildesheim, NDS, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000161082579"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Mandatory Internship AI Agent for Automated Machine Diagnostics and Root-Cause Analysis</td>
-<td>🇩🇪 Elchingen, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000161053719"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum in Content Management, Mediengestaltung und interne Kommunikation</td>
-<td>🇩🇪 Lohr am Main, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000161048500"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Werkstudent (w/m/d) HR Business Partner 💼</td>
-<td>🇩🇪 Frankfurt am Main, HE, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000161033449"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
 <td><strong>Roland Berger</strong></td>
 <td>Praktikum Global Marketing &amp; Communications / Sales Support (all genders)</td>
 <td>🇩🇪 Munich, BY, Germany</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/rolandberger/744000161062459"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Airbus</strong></td>
-<td>Werkstudent im Bereich "Projektmanagement / PMO" (d/m/w) 💼</td>
-<td>🇩🇪 Stuttgart Area</td>
-<td><div align="center"><a href="https://ag.wd3.myworkdayjobs.com/Airbus/job/Stuttgart-Area/Werkstudent-im-Bereich--Projektmanagement---PMO---d-m-w-_JR10453423"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Airbus</strong></td>
-<td>Werkstudent (d/m/w) im Bereich 5G- und LEO- Satellitenkommunikationssignale 💼</td>
-<td>🇩🇪 München Area</td>
-<td><div align="center"><a href="https://ag.wd3.myworkdayjobs.com/Airbus/job/Mnchen-Area/Working-student-on-5G-and-LEO-satellite-communication-signals--d-f-m-_JR10445545"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Airbus</strong></td>
-<td>Praktikum im Bereich "Power Supply Entwicklung für Raumfahrtanwendungen" (d/m/w)</td>
-<td>🇩🇪 Stuttgart Area</td>
-<td><div align="center"><a href="https://ag.wd3.myworkdayjobs.com/Airbus/job/Stuttgart-Area/Praktikum-im-Bereich--Power-Supply-Entwicklung-fr-Raumfahrtanwendungen---d-m-w-_JR10448238-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>32d</td>
 </tr>
 <tr>
@@ -5702,55 +4127,6 @@
 <td>Werkstudent (m/w/d) Entwässerungsplanung 💼</td>
 <td>🇩🇪 München (Neuried)</td>
 <td><div align="center"><a href="https://goldbeck.wd103.myworkdayjobs.com/goldbeck-jobs/job/Mnchen-Neuried/Werkstudent--m-w-d--Entwsserungsplanung_JobReq_001907-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Goldbeck</strong></td>
-<td>Werkstudent (m/w/d) Grundbau und Spezialtiefbau 💼</td>
-<td>🇩🇪 München (Neuried)</td>
-<td><div align="center"><a href="https://goldbeck.wd103.myworkdayjobs.com/goldbeck-jobs/job/Mnchen-Neuried/Werkstudent--m-w-d--Grundbau-und-Spezialtiefbau_JobReq_001901"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Goldbeck</strong></td>
-<td>Praktikant (m/w/d) Elektro-/ Versorgungstechnik im Hochbau</td>
-<td>🇩🇪 München (Neuried)</td>
-<td><div align="center"><a href="https://goldbeck.wd103.myworkdayjobs.com/goldbeck-jobs/job/Mnchen-Neuried/Praktikant--m-w-d--Elektro---Versorgungstechnik-im-Hochbau_JobReq_001855-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Goldbeck</strong></td>
-<td>Praktikant (m/w/d) Bauleitung</td>
-<td>🇩🇪 München (Neuried)</td>
-<td><div align="center"><a href="https://goldbeck.wd103.myworkdayjobs.com/goldbeck-jobs/job/Mnchen-Neuried/Praktikant--m-w-d--Bauleitung_JobReq_001852-2"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Goldbeck</strong></td>
-<td>Praktikant (m/w/d) Wirtschaftsingenieurwesen</td>
-<td>🇩🇪 München (Neuried)</td>
-<td><div align="center"><a href="https://goldbeck.wd103.myworkdayjobs.com/goldbeck-jobs/job/Mnchen-Neuried/Praktikant--m-w-d--Wirtschaftsingenieurwesen_JobReq_001841-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Goldbeck</strong></td>
-<td>Praktikant (m/w/d) Architektur</td>
-<td>🇩🇪 München (Neuried)</td>
-<td><div align="center"><a href="https://goldbeck.wd103.myworkdayjobs.com/goldbeck-jobs/job/Mnchen-Neuried/Praktikant--m-w-d--Architektur_JobReq_001838-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Goldbeck</strong></td>
-<td>Werkstudent / Praktikant (m/w/d) Technische Gebäudeausrüstung 💼</td>
-<td>🇩🇪 Köln (Hürth)</td>
-<td><div align="center"><a href="https://goldbeck.wd103.myworkdayjobs.com/goldbeck-jobs/job/Kln-Hrth/Werkstudent---Praktikant--m-w-d--Technische-Gebudeausrstung_JobReq_001571-2"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
-</tr>
-<tr>
-<td><strong>Goldbeck</strong></td>
-<td>Praktikant (m/w/d) in der Bau- und Projektleitung in Oberau bei Garmisch-Partenkirchen</td>
-<td>🇩🇪 München (Neuried)</td>
-<td><div align="center"><a href="https://goldbeck.wd103.myworkdayjobs.com/goldbeck-jobs/job/Mnchen-Neuried/Praktikant--m-w-d--in-der-Bau--und-Projektleitung-in-Oberau-bei-Garmisch-Partenkirchen_JobReq_000931-2"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>32d</td>
 </tr>
 <tr>
@@ -5950,34 +4326,6 @@
 <td>33d</td>
 </tr>
 <tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum Virtualisierung elektrischer Antriebe</td>
-<td>🇩🇪 Lohr am Main, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000160891810"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum in der Logistikplanung Schrägachse/Schrägscheibe</td>
-<td>🇩🇪 Elchingen, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000160876949"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum Global Services im Accounting - Forderungsmanagement</td>
-<td>🇩🇪 Karlsruhe, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000160855619"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33d</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Praktikant (w/m/d) HR Business Partner</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000160879835"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33d</td>
-</tr>
-<tr>
 <td><strong>JYSK</strong></td>
 <td>WERKSTUDENT/IN IM VERKAUF (M/W/D) - Mayen (10 Std) 💼</td>
 <td>🇩🇪 Mayen, RP, Germany</td>
@@ -5996,27 +4344,6 @@
 <td>Werkstudent (m/w/d) KI &amp; Digitalisierung in der Verfahrenstechnik 💼</td>
 <td>🇩🇪 Selb, BY, Germany</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/netzschgroup/744000160816829"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33d</td>
-</tr>
-<tr>
-<td><strong>SAP</strong></td>
-<td>Working Student (f/m/d) – Experience Center Walldorf Technical Business Support 💼</td>
-<td>🇩🇪 Walldorf, Baden-Württemberg, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000160861319"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33d</td>
-</tr>
-<tr>
-<td><strong>SAP</strong></td>
-<td>Werkstudent (w/m/d) - Experience Center Walldorf Technische Unterstützung 💼</td>
-<td>🇩🇪 Walldorf, Baden-Württemberg, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000160860643"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33d</td>
-</tr>
-<tr>
-<td><strong>SAP</strong></td>
-<td>Working Student (f/m/d) – Product Management: AI and Innovation 💼</td>
-<td>🇩🇪 Walldorf, Baden-Württemberg, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000160854378"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>33d</td>
 </tr>
 <tr>
@@ -6073,34 +4400,6 @@
 <td>Working Student Inbound Management (all genders) 💼</td>
 <td>🇩🇪 Hamburg, HH, Germany</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/aboutyougmbh/744000160572331"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>34d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Werkstudent im Bereich Change - Kommunikation &amp; Trainingsmanagement (w/m/div.) 💼</td>
-<td>🇩🇪 Wernau (Neckar), BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000160669369"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>34d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Bereich Produktionsmanagement / Leitwerk</td>
-<td>🇩🇪 Waiblingen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000160570139"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>34d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum Prozessoptimierung in der hochautomatisierten Fertigung</td>
-<td>🇩🇪 Immenstadt im Allgäu, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000160563777"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>34d</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Werkstudent (w/m/d) Projektmanagement Rechenzentrum 💼</td>
-<td>🇩🇪 Frankfurt am Main, HE, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000160540014"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>34d</td>
 </tr>
 <tr>
@@ -6202,38 +4501,10 @@
 <td>37d</td>
 </tr>
 <tr>
-<td><strong>Aumovio</strong></td>
-<td>Praktikum - embedded Software-Entwicklung</td>
-<td>🇩🇪 Ingolstadt, Bavaria, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/aumovio/744000160167744"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>37d</td>
-</tr>
-<tr>
 <td><strong>Axel Springer News Media National</strong></td>
 <td>Werkstudent Media Sales (m/w/d) 💼</td>
 <td>🇩🇪 Frankfurt am Main, HE, Germany</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/axelspringernewsmedianational/744000160135845"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>37d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Bereich Sondermaschinenbau und Anlagentechnik</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000160185500"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>37d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum im Projektmanagement im Einkauf eMobility</td>
-<td>🇩🇪 Reutlingen, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000160151666"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>37d</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Praktikant (w/m/d) HR - Employer Branding</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000160189951"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>37d</td>
 </tr>
 <tr>
@@ -6248,118 +4519,6 @@
 <td>WERKSTUDENT/IN IM VERKAUF (M/W/D) - Gerolstein (18 Std) 💼</td>
 <td>🇩🇪 Gerolstein, RP, Germany</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/jysk/744000160141468"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>37d</td>
-</tr>
-<tr>
-<td><strong>SAP</strong></td>
-<td>Working Student (f/m/d) – Platform User Experience Research 💼</td>
-<td>🇩🇪 Walldorf, Baden-Württemberg, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000160207757"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>37d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) Flughafen 💼</td>
-<td>🇩🇪 Dresden, SN, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000160195919"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>37d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Praktikum als Applied AI Engineer (m/w/d)</td>
-<td>🇩🇪 Munich, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000160193358"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>37d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung Van &amp; Truck (m/w/d) 💼</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000160172006"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>37d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Internship in Inhouse Consulting</td>
-<td>🇩🇪 Munich, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000160170900"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>37d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Bad Homburg, HE, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000160167334"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>37d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Leipzig, SN, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000160164981"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>37d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Offenbach, HE, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000160164344"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>37d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Bremen, HB, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000160164454"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>37d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Karlsruhe, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000160163770"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>37d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Wiesbaden, HE, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000160151610"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>37d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Lörrach, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000160151014"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>37d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Munich, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000160148189"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>37d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Walldorf, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000160146824"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>37d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Düsseldorf, NRW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000160140123"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>37d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Heidelberg, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000160136980"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>37d</td>
 </tr>
 <tr>
@@ -6409,146 +4568,6 @@
 <td>Working Student, Corporate Tax 💼</td>
 <td>🇩🇪 Berlin, Germany</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/deliveryhero/744000159792689"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>38d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Mannheim, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000159982539"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>38d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung Flughafen (m/w/d) 💼</td>
-<td>🇩🇪 Bremen, HB, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000159981479"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>38d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Leverkusen, NRW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000159980739"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>38d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Oldenburg, NDS, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000159980539"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>38d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Augsburg, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000159979959"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>38d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) Flughafen 💼</td>
-<td>🇩🇪 Düsseldorf, NRW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000159978168"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>38d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Hanover, NDS, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000159975100"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>38d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) Flughafen 💼</td>
-<td>🇩🇪 Münster, NRW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000159976470"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>38d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Berlin, BE, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000159973267"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>38d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Frankfurt, HE, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000159975529"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>38d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Paderborn, NRW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000159974509"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>38d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Koblenz, RP, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000159972600"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>38d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Kiel, SH, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000159972639"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>38d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Krefeld, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000159970104"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>38d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Cologne, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000159970569"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>38d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Münster, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000159967856"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>38d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Rostock, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000159969439"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>38d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Dresden, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000159967574"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>38d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Hamburg, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000159967234"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>38d</td>
-</tr>
-<tr>
-<td><strong>SIXT</strong></td>
-<td>Werkstudent Autovermietung (m/w/d) 💼</td>
-<td>🇩🇪 Ludwigshafen, RP, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000159936160"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>38d</td>
 </tr>
 <tr>
@@ -6636,13 +4655,6 @@
 <td>39d</td>
 </tr>
 <tr>
-<td><strong>ABOUT YOU SE &amp; Co. KG</strong></td>
-<td>Intern Wholesale Buying (all genders)</td>
-<td>🇩🇪 Hamburg, HH, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/aboutyougmbh/744000159682889"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>39d</td>
-</tr>
-<tr>
 <td><strong>ATP architekten ingenieure</strong></td>
 <td>Werkstudent (m/w/d) Architektur 💼</td>
 <td>🇩🇪 Aachen, NRW, Germany</td>
@@ -6650,59 +4662,10 @@
 <td>39d</td>
 </tr>
 <tr>
-<td><strong>Bertelsmann</strong></td>
-<td>(Pflicht-)Praktikum People (m/w/d)</td>
-<td>🇩🇪 Berlin, Berlin, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/bertelsmann-jobs/744000159630549"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>39d</td>
-</tr>
-<tr>
-<td><strong>Bertelsmann</strong></td>
-<td>Praktikant*in (m/w/d) im Bereich Presse und Veranstaltungen Goldmann/btb</td>
-<td>🇩🇪 München, Bayern, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/bertelsmann-jobs/744000159577865"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>39d</td>
-</tr>
-<tr>
 <td><strong>Continental Group Sector ContiTech</strong></td>
 <td>Werkstudent Quality Management (m/w/d) - REF2967C 💼</td>
 <td>🇩🇪 Herbolzheim, Baden-Wurttemberg, Germany</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/continentalgroupsectorcontitech/744000159580704"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>39d</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Praktikant (w/m/d) Baumanagement – Großbaustelle in Lingen</td>
-<td>🇩🇪 Düsseldorf, NRW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000159742044"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>39d</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Praktikant (w/m/d) Baumanagement – Großbaustelle in Lingen</td>
-<td>🇩🇪 Leipzig, SN, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000159742429"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>39d</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Praktikant (w/m/d) Baumanagement – Großbaustelle in Lingen</td>
-<td>🇩🇪 Hannover, NDS, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000159742399"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>39d</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Praktikant (w/m/d) Baumanagement – Großbaustelle in Lingen</td>
-<td>🇩🇪 Magdeburg, SA, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000159742389"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>39d</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Praktikant (w/m/d) Terminplanung &amp; Lean Construction Management</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000159556619"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>39d</td>
 </tr>
 <tr>
@@ -6811,27 +4774,6 @@
 <td>40d</td>
 </tr>
 <tr>
-<td><strong>Aumovio</strong></td>
-<td>Praktikum - HR Talent Acquisition</td>
-<td>🇩🇪 Regensburg, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/aumovio/744000159323045"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>40d</td>
-</tr>
-<tr>
-<td><strong>Aumovio</strong></td>
-<td>Praktikum - Employee Communication &amp; Events</td>
-<td>🇩🇪 Regensburg, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/aumovio/744000159310649"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>40d</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Praktikant (w/m/d) Projektmanagement Hochbau - Healthcare</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000159377749"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>40d</td>
-</tr>
-<tr>
 <td><strong>OTTO FUCHS KG</strong></td>
 <td>IT Experte - SAP Release &amp; Test Management (m/w/x) intern</td>
 <td>🇩🇪 Meinerzhagen, NRW, Germany</td>
@@ -6902,13 +4844,6 @@
 <td>41d</td>
 </tr>
 <tr>
-<td><strong>Aumovio</strong></td>
-<td>Praktikum - Fertigungsplanung</td>
-<td>🇩🇪 Regensburg, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/aumovio/744000159140274"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>41d</td>
-</tr>
-<tr>
 <td><strong>BRAINEFFECT</strong></td>
 <td>Praktikum Influencer Marketing DACH - Instagram (w/m/d)</td>
 <td>🇩🇪 Berlin</td>
@@ -6969,34 +4904,6 @@
 <td>Verkäuferin / Weihnachtsaushilfe (m/w/d) – Pop-up-Store / Teilzeit / Werkstudent 💼</td>
 <td>🇩🇪 Freiburg im Breisgau, Baden-Württemberg, Deutschland</td>
 <td><div align="center"><a href="https://gustileder.recruitee.com/o/verkauferin-weihnachtsaushilfe-mwd-pop-up-store-teilzeit-werkstudent"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>44d</td>
-</tr>
-<tr>
-<td><strong>Bertelsmann</strong></td>
-<td>Praktikant (m/w/d) im Programm Gesundheit</td>
-<td>🇩🇪 Gütersloh, Nordrhein-Westfalen, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/bertelsmann-jobs/744000158730319"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>44d</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Werkstudent (w/m/d)  im Bereich Gebäudeautomation 💼</td>
-<td>🇩🇪 Frankfurt am Main, HE, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000158739149"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>44d</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Werkstudent (w/m/d)  im Bereich Gebäudeautomation 💼</td>
-<td>🇩🇪 Dresden, SN, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000158723010"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>44d</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Werkstudent (w/m/d)  im Bereich Gebäudeautomation 💼</td>
-<td>🇩🇪 Düsseldorf, NRW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000158722934"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>44d</td>
 </tr>
 <tr>
@@ -7070,27 +4977,6 @@
 <td>45d</td>
 </tr>
 <tr>
-<td><strong>Bertelsmann</strong></td>
-<td>Praktikum bei GGP Media</td>
-<td>🇩🇪 Pößneck, Thüringen, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/bertelsmann-jobs/744000158455849"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>45d</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Werkstudent (w/m/d)  im Bereich Gebäudeautomation 💼</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000158469892"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>45d</td>
-</tr>
-<tr>
-<td><strong>SAP</strong></td>
-<td>SAP iXp Intern (f/m/d) — Global Health, Safety &amp; Well-Being Team (Sports)</td>
-<td>🇩🇪 Walldorf, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000158508563"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>45d</td>
-</tr>
-<tr>
 <td><strong>Lyceum</strong></td>
 <td>Creator in Residence (Intern)</td>
 <td>🇩🇪 Berlin</td>
@@ -7133,45 +5019,10 @@
 <td>46d</td>
 </tr>
 <tr>
-<td><strong>Aumovio</strong></td>
-<td>Praktikum - Digitalprojekte</td>
-<td>🇩🇪 Regensburg, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/aumovio/744000158285950"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>46d</td>
-</tr>
-<tr>
-<td><strong>Aumovio</strong></td>
-<td>Praktikum - Packaging Engineering &amp; Container Management</td>
-<td>🇩🇪 Regensburg, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/aumovio/744000158273749"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>46d</td>
-</tr>
-<tr>
-<td><strong>Aumovio</strong></td>
-<td>Praktikum - Projektmanagement / Value Management (ReDTC)</td>
-<td>🇩🇪 Regensburg, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/aumovio/744000158270106"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>46d</td>
-</tr>
-<tr>
-<td><strong>Aumovio</strong></td>
-<td>Praktikum - Analyse Entwicklungsbereich Fahrerassistenzsysteme</td>
-<td>🇩🇪 Ingolstadt, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/aumovio/744000158220079"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>46d</td>
-</tr>
-<tr>
 <td><strong>Axel Springer News Media National</strong></td>
 <td>Werkstudent / Social Media (m/w/d) 💼</td>
 <td>🇩🇪 Berlin, BE, Germany</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/axelspringernewsmedianational/744000158306485"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>46d</td>
-</tr>
-<tr>
-<td><strong>Bertelsmann</strong></td>
-<td>Initiativbewerbung Praktikum (m/w/d)</td>
-<td>🇩🇪 Gütersloh, Nordrhein-Westfalen, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/bertelsmann-jobs/744000158292089"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>46d</td>
 </tr>
 <tr>
@@ -7214,13 +5065,6 @@
 <td>Werkstudent*in SAP 💼</td>
 <td>🇩🇪 Wuppertal, NRW, Germany</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/barmeniagothaerag/744000157979184"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>47d</td>
-</tr>
-<tr>
-<td><strong>SAP</strong></td>
-<td>Working Student (f/m/d) - Strategic Customer Engagements 💼</td>
-<td>🇩🇪 Walldorf, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000158047899"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>47d</td>
 </tr>
 <tr>
@@ -7336,20 +5180,6 @@
 <td>51d</td>
 </tr>
 <tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Werkstudent (w/m/d) IT-Support 💼</td>
-<td>🇩🇪 München, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000157471295"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>51d</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Praktikant/Werkstudent (w/m/d) Projektmanagement Hochbau – Industrie 💼</td>
-<td>🇩🇪 München, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000157466165"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>51d</td>
-</tr>
-<tr>
 <td><strong>Roland Berger</strong></td>
 <td>Consulting Intern (all genders) – Bewirb dich bis zum 15. Januar 2027</td>
 <td>🇩🇪 Munich, BY, Germany</td>
@@ -7441,20 +5271,6 @@
 <td>53d</td>
 </tr>
 <tr>
-<td><strong>Bertelsmann</strong></td>
-<td>Werkstudent Video Living (w/m/d) 💼</td>
-<td>🇩🇪 Hamburg, Hamburg, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/bertelsmann-jobs/744000156805770"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>53d</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Praktikant (w/m/d) Baumanagement – Technische Gebäudeausrüstung in Biberach</td>
-<td>🇩🇪 Ulm, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000156789789"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>53d</td>
-</tr>
-<tr>
 <td><strong>Sobi</strong></td>
 <td>Werkstudent:in (m/w/d) – Field Force Support &amp; CRM-Datenqualität (Veeva) 💼</td>
 <td>🇩🇪 Munich, BY, Germany</td>
@@ -7532,31 +5348,10 @@
 <td>54d</td>
 </tr>
 <tr>
-<td><strong>Aumovio</strong></td>
-<td>Praktikum - Datenanalyse / Innovationsmanagement</td>
-<td>🇩🇪 Regensburg, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/aumovio/744000156531809"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>54d</td>
-</tr>
-<tr>
-<td><strong>Aumovio</strong></td>
-<td>Praktikum - IT / Mitarbeit an Plattformen des Innovations- und Ideenmanagements</td>
-<td>🇩🇪 Regensburg, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/aumovio/744000156529079"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>54d</td>
-</tr>
-<tr>
 <td><strong>Axel Springer News Media National</strong></td>
 <td>Werkstudent SEO (m/w/d) 💼</td>
 <td>🇩🇪 Berlin, BE, Germany</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/axelspringernewsmedianational/744000156502009"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>54d</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Werkstudent (w/m/d) Technical Advisory - Gebäude- und Versorgungstechnik (TGA) 💼</td>
-<td>🇩🇪 Frankfurt am Main, HE, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000156555249"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>54d</td>
 </tr>
 <tr>
@@ -7798,13 +5593,6 @@
 <td>2mo</td>
 </tr>
 <tr>
-<td><strong>Aumovio</strong></td>
-<td>Praktikum - Kommunikation, Marketing und Events</td>
-<td>🇩🇪 Regensburg, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/aumovio/744000155502419"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
 <td><strong>Miltenyi Biotec</strong></td>
 <td>Werkstudent im strategischen Einkauf (m/w/d) 💼</td>
 <td>🇩🇪 Bergisch Gladbach, Germany</td>
@@ -7928,27 +5716,6 @@
 <td>Praktikum PreSales im Bereich B2B-Vermarktung beim 1. FC Köln (m/w/d)</td>
 <td>🇩🇪 Köln</td>
 <td><div align="center"><a href="https://effzeh.jobs.personio.de/job/2838439"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Praktikant (w/m/d) Projektmanagement Hochbau</td>
-<td>🇩🇪 Ulm, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000155004209"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Praktikant (w/m/d) Terminplanung &amp; Lean Construction Management</td>
-<td>🇩🇪 Hamburg, HH, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000154974340"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Werkstudent (w/m/d) Claim- und Risikomanagement in Bau- und Immobilienprojekten 💼</td>
-<td>🇩🇪 München, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000154929200"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>2mo</td>
 </tr>
 <tr>
@@ -8141,13 +5908,6 @@
 <td>2mo</td>
 </tr>
 <tr>
-<td><strong>Aumovio</strong></td>
-<td>Praktikum - Softwareentwicklung mit .NET (Web, Mobile, Client)</td>
-<td>🇩🇪 Regensburg, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/aumovio/744000153757619"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
 <td><strong>NielsenIQ</strong></td>
 <td>NIQ Early Career Program: Werkstudent Sales Support (w/m/d) 💼</td>
 <td>🇩🇪 Frankfurt, Insterburger Str. 16, Germany</td>
@@ -8225,13 +5985,6 @@
 <td>2mo</td>
 </tr>
 <tr>
-<td><strong>Bertelsmann</strong></td>
-<td>Praktikant:in im Bereich Corporate Responsibility - Schwerpunkt Umwelt (m/w/d)</td>
-<td>🇩🇪 Gütersloh, Nordrhein-Westfalen, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/bertelsmann-jobs/744000152832754"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
 <td><strong>Entain</strong></td>
 <td>Praktikant:in Content Creation – Social Media &amp; Activations</td>
 <td>🇩🇪 Munich, Bavaria, Germany</td>
@@ -8264,13 +6017,6 @@
 <td>Business Operations Internship (w/m/d)</td>
 <td>🇩🇪 Berlin</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/enpal/b75bf6b5-f1af-4a3c-9ead-33e9ab819b85"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Aumovio</strong></td>
-<td>Praktikum - Innovationsmanagement</td>
-<td>🇩🇪 Regensburg, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/aumovio/744000152632319"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>2mo</td>
 </tr>
 <tr>
@@ -8316,20 +6062,6 @@
 <td>2mo</td>
 </tr>
 <tr>
-<td><strong>Aumovio</strong></td>
-<td>Praktikum - Operative und strategische HR-Prozesse</td>
-<td>🇩🇪 Regensburg, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/aumovio/744000152145029"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Aumovio</strong></td>
-<td>Praktikum - Strategy and Portfolio / Value Management</td>
-<td>🇩🇪 Regensburg, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/aumovio/744000152087179"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
 <td><strong>Interbrand</strong></td>
 <td>Praktikum Brand Design // Intern Brand Design (m/f/d)</td>
 <td>🇩🇪 Cologne</td>
@@ -8348,13 +6080,6 @@
 <td>Praktikum - Design &amp; Trend Research – Fokus Oberflächen / CMF - REF2171H</td>
 <td>🇩🇪 Weißbach, BW, Germany</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/continentalgroupsectorcontitech/744000151822560"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Praktikant (w/m/d) Engineering audiovisuelle Medientechnik</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000151794535"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>2mo</td>
 </tr>
 <tr>
@@ -8390,41 +6115,6 @@
 <td>Praktikant (m/w/d) Vertriebskommunikation Banken und Investment</td>
 <td>🇩🇪 Frankfurt am Main, Hessen, Germany</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/atlas4/744000151563099"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Werkstudent (w/m/d) Resilienz- und Sicherheitsberatung 💼</td>
-<td>🇩🇪 Köln, NRW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000151631699"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Werkstudent (w/m/d) Resilienz- und Sicherheitsberatung 💼</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000151631469"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Werkstudent (w/m/d) Resilienz- und Sicherheitsberatung 💼</td>
-<td>🇩🇪 Düsseldorf, NRW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000151629485"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Werkstudent (w/m/d) Resilienz- und Sicherheitsberatung 💼</td>
-<td>🇩🇪 München, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000151631179"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Werkstudent (w/m/d) Resilienz- und Sicherheitsberatung 💼</td>
-<td>🇩🇪 Frankfurt am Main, HE, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000151630869"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>2mo</td>
 </tr>
 <tr>
@@ -8467,41 +6157,6 @@
 <td>Werkstudent / Praktikant Finance (m/w/d) 💼</td>
 <td>🇩🇪 Frankfurt am Main</td>
 <td><div align="center"><a href="https://westbridge-group.jobs.personio.de/job/2807397"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Aumovio</strong></td>
-<td>Praktikum - System-Test bzw. System-Integration von High Performance Computern</td>
-<td>🇩🇪 Regensburg, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/aumovio/744000150988164"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Aumovio</strong></td>
-<td>Praktikum - Industrial Engineering mit Schwerpunkt Mess- und Prüftechnik und optischer Systeme</td>
-<td>🇩🇪 Regensburg, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/aumovio/744000150985246"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Aumovio</strong></td>
-<td>Praktikum - Controlling</td>
-<td>🇩🇪 Regensburg, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/aumovio/744000150983234"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Aumovio</strong></td>
-<td>Praktikum - Business Development und Marketing</td>
-<td>🇩🇪 Regensburg, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/aumovio/744000150981020"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Praktikant (w/m/d) HR Studierenden-Recruiting</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000150931424"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>2mo</td>
 </tr>
 <tr>
@@ -8596,13 +6251,6 @@
 <td>2mo</td>
 </tr>
 <tr>
-<td><strong>Aumovio</strong></td>
-<td>Praktikum - Human Relations / Studentenbetreuung</td>
-<td>🇩🇪 Regensburg, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/aumovio/744000150030559"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
 <td><strong>SOMFY Group</strong></td>
 <td>Praktikant (m/w/d) im Bereich Vertriebsmarketing (mind. 5 Monate)</td>
 <td>🇩🇪 Rottenburg, BW, Germany</td>
@@ -8621,20 +6269,6 @@
 <td>Werkstudent (m/w/d) - Human Resources 💼</td>
 <td>🇩🇪 Rostock, Mecklenburg-Vorpommern, Deutschland</td>
 <td><div align="center"><a href="https://gustileder.recruitee.com/o/werkstudent-mwd-human-resources"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Werkstudent (w/m/d) Projektmanagement Infrastruktur 💼</td>
-<td>🇩🇪 Frankfurt am Main, HE, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000149882639"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Praktikant (w/m/d) Brandschutz</td>
-<td>🇩🇪 Bremen, HB, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000149858554"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>2mo</td>
 </tr>
 <tr>
@@ -8736,13 +6370,6 @@
 <td>2mo</td>
 </tr>
 <tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Praktikant (w/m/d) Projektmanagement - Infrastruktur</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000149535019"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
 <td><strong>Marvel Fusion</strong></td>
 <td>Internship - Legal Trainee / Research Associate (f/m/x)</td>
 <td>🇩🇪 Munich</td>
@@ -8754,13 +6381,6 @@
 <td>Werkstudent Sachbearbeitung (m/w/d) 💼</td>
 <td>🇩🇪 Hamburg</td>
 <td><div align="center"><a href="https://grundeigentuemer-versicherung-vvag.jobs.personio.de/job/2795577"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3mo</td>
-</tr>
-<tr>
-<td><strong>Aumovio</strong></td>
-<td>Praktikum - Industrial Engineering mit Schwerpunkt Mess- und Prüftechnik und optischer Systeme - REF8426F</td>
-<td>🇩🇪 Regensburg, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/aumovio/744000149314054"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>3mo</td>
 </tr>
 <tr>
@@ -8817,13 +6437,6 @@
 <td>Praktikum (m/w/d) in der Produktion</td>
 <td>🇩🇪 Eichenzell, Hessen, Deutschland</td>
 <td><div align="center"><a href="https://jobs.papperts.de/o/praktikum-mwd-in-der-produktion"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3mo</td>
-</tr>
-<tr>
-<td><strong>Aumovio</strong></td>
-<td>Internship - Global Travel and Project Management - REF4314U</td>
-<td>🇩🇪 Hannover, NDS, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/aumovio/744000148990759"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>3mo</td>
 </tr>
 <tr>
@@ -9002,13 +6615,6 @@
 <td>3mo</td>
 </tr>
 <tr>
-<td><strong>Bertelsmann</strong></td>
-<td>Praktikant:in im Bereich Corporate Responsibility - Schwerpunkt Gesundheit und Arbeitsschutz (m/w/d)</td>
-<td>🇩🇪 Gütersloh, Nordrhein-Westfalen, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/bertelsmann-jobs/744000147446629"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3mo</td>
-</tr>
-<tr>
 <td><strong>Gerresheimer</strong></td>
 <td>Werkstudent (m/w/d) im Bereich Human Resources / People &amp; Organization 💼</td>
 <td>🇩🇪 Lohr a. Main, Bavaria, Germany</td>
@@ -9041,13 +6647,6 @@
 <td>Werkstudent (m/w/d) Digitalisierung &amp; Projektmanagement 💼</td>
 <td>🇩🇪 Frankfurt am Main</td>
 <td><div align="center"><a href="https://mensinger-gmbh.jobs.personio.de/job/2776243"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3mo</td>
-</tr>
-<tr>
-<td><strong>Bertelsmann</strong></td>
-<td>Praktikant Accounting and Reporting - Center of Expertise (m/w/d)</td>
-<td>🇩🇪 Rheda-Wiedenbrück, Nordrhein-Westfalen, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/bertelsmann-jobs/744000146649429"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>3mo</td>
 </tr>
 <tr>
@@ -9090,13 +6689,6 @@
 <td>Werkstudent (m/w/d) 💼</td>
 <td>🇩🇪 Konstanz, BW, Germany</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/eurofins/744000146415411"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3mo</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Werkstudent (w/m/d) Tragwerksplanung 💼</td>
-<td>🇩🇪 Hamburg, HH, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000146130559"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>3mo</td>
 </tr>
 <tr>
@@ -9275,13 +6867,6 @@
 <td>3mo</td>
 </tr>
 <tr>
-<td><strong>Bertelsmann</strong></td>
-<td>Internships and entry opportunities for graduates (m/f/d)</td>
-<td>🇩🇪 Gütersloh, Nordrhein-Westfalen, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/bertelsmann-jobs/744000144240019"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3mo</td>
-</tr>
-<tr>
 <td><strong>Knowunity GmbH</strong></td>
 <td>CEO Office Intern - Special Projects</td>
 <td>🇩🇪 Berlin</td>
@@ -9293,13 +6878,6 @@
 <td>Werkstudent Patient Operations (m/w/d)* 💼</td>
 <td>🇩🇪 Office Frankfurt</td>
 <td><div align="center"><a href="https://bloomwell.jobs.personio.com/job/2758402"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3mo</td>
-</tr>
-<tr>
-<td><strong>Aumovio</strong></td>
-<td>Praktikum - Projektmanagement / Vertrieb im Bereich Autonomous Mobility</td>
-<td>🇩🇪 Lindau (Bodensee), BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/aumovio/744000143986491"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>3mo</td>
 </tr>
 <tr>
@@ -9328,13 +6906,6 @@
 <td>People &amp; Culture Working Student (m/w/d) 💼</td>
 <td>🇩🇪 Munich</td>
 <td><div align="center"><a href="https://planetafoods.jobs.personio.de/job/2755621"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4mo</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Praktikant/Werkstudent (w/m/d) Projektmanagement Infrastrukturprojekte 💼</td>
-<td>🇩🇪 Hamburg, HH, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000143514439"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>4mo</td>
 </tr>
 <tr>
@@ -9471,13 +7042,6 @@
 <td>4mo</td>
 </tr>
 <tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Praktikant (w/m/d) Immobilien- &amp; Facility Management Beratung</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000141178750"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4mo</td>
-</tr>
-<tr>
 <td><strong>The Adaptavist Group</strong></td>
 <td>Werkstudent (m/w/d) IT Consulting - Schwerpunkt Atlassian 💼</td>
 <td>🇩🇪 Cologne, North Rhine-Westphalia, Germany</td>
@@ -9552,13 +7116,6 @@
 <td>Werkstudent Rechtsabteilung / Working Student Legal (m/w/d) 💼</td>
 <td>🇩🇪 Hamburg</td>
 <td><div align="center"><a href="https://teliogroup.jobs.personio.com/job/2731157"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4mo</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Werkstudent (w/m/d) Energieeffiziente Gebäude 💼</td>
-<td>🇩🇪 Ulm, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000139999670"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>4mo</td>
 </tr>
 <tr>
@@ -9657,41 +7214,6 @@
 <td>Werkstudent (Mensch) Business Insights &amp; Business Development 💼</td>
 <td>🇩🇪 Hamburg, Germany</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/wppmedia/jobs/5363950008"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4mo</td>
-</tr>
-<tr>
-<td><strong>Bertelsmann</strong></td>
-<td>Initiativbewerbung: Praktikum (m/w/d)</td>
-<td>🇩🇪 Berlin, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/bertelsmann-jobs/744000138563569"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4mo</td>
-</tr>
-<tr>
-<td><strong>Bertelsmann</strong></td>
-<td>Initiativbewerbung: Praktikum (m/w/d)</td>
-<td>🇩🇪 Verl, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/bertelsmann-jobs/744000138562706"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4mo</td>
-</tr>
-<tr>
-<td><strong>Bertelsmann</strong></td>
-<td>Initiativbewerbung: Praktikum (m/w/d)</td>
-<td>🇩🇪 Baden-Baden, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/bertelsmann-jobs/744000138562620"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4mo</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Werkstudent (w/m/d) IT-Systemadministration (IAM) 💼</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000138647020"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4mo</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Praktikant (w/m/d) Projektmanagement Hochbau</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000138619829"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>4mo</td>
 </tr>
 <tr>
@@ -9884,83 +7406,6 @@
 <td>5mo</td>
 </tr>
 <tr>
-<td><strong>Nord-Ostsee Automobile</strong></td>
-<td>Praktikum im Center Hyundai Hamburg-Bergedorf (m/w/d)</td>
-<td>🇩🇪 Hamburg, Hamburg, Deutschland</td>
-<td><div align="center"><a href="https://nordostseeautomobile.recruitee.com/o/praktikum-im-center-hyundai-hamburg-bergedorf-mwd"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5mo</td>
-</tr>
-<tr>
-<td><strong>Nord-Ostsee Automobile</strong></td>
-<td>Praktikum im Center Trittau (m/w/d)</td>
-<td>🇩🇪 Trittau, Schleswig-Holstein, Deutschland</td>
-<td><div align="center"><a href="https://nordostseeautomobile.recruitee.com/o/praktikum-im-center-trittau-mwd"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5mo</td>
-</tr>
-<tr>
-<td><strong>Nord-Ostsee Automobile</strong></td>
-<td>Praktikum im Center Ahrensburg (m/w/d)</td>
-<td>🇩🇪 Ahrensburg, Schleswig-Holstein, Deutschland</td>
-<td><div align="center"><a href="https://nordostseeautomobile.recruitee.com/o/praktikum-im-center-ahrensburg-mwd"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5mo</td>
-</tr>
-<tr>
-<td><strong>Nord-Ostsee Automobile</strong></td>
-<td>Praktikum im Center Reinbek (m/w/d)</td>
-<td>🇩🇪 Reinbek, Schleswig-Holstein, Deutschland</td>
-<td><div align="center"><a href="https://nordostseeautomobile.recruitee.com/o/praktikum-im-center-reinbek-mwd"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5mo</td>
-</tr>
-<tr>
-<td><strong>Nord-Ostsee Automobile</strong></td>
-<td>Praktikum im Center Hamburg-Bergedorf (m/w/d)</td>
-<td>🇩🇪 Hamburg, Hamburg, Deutschland</td>
-<td><div align="center"><a href="https://nordostseeautomobile.recruitee.com/o/praktikum-im-center-hamburg-bergedorf-mwd"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5mo</td>
-</tr>
-<tr>
-<td><strong>Nord-Ostsee Automobile</strong></td>
-<td>Praktikum im Center Hyundai Schleswig (m/w/d)</td>
-<td>🇩🇪 Schleswig, Schleswig-Holstein, Deutschland</td>
-<td><div align="center"><a href="https://nordostseeautomobile.recruitee.com/o/praktikum-im-center-hyundai-schleswig-mwd"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5mo</td>
-</tr>
-<tr>
-<td><strong>Nord-Ostsee Automobile</strong></td>
-<td>Praktikum im Center Hamburg-Am Rothenbaum (m/w/d)</td>
-<td>🇩🇪 Hamburg, Hamburg, Deutschland</td>
-<td><div align="center"><a href="https://nordostseeautomobile.recruitee.com/o/praktikum-im-center-hamburg-am-rothenbaum-mwd"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5mo</td>
-</tr>
-<tr>
-<td><strong>Nord-Ostsee Automobile</strong></td>
-<td>Praktikum im Center Hamburg-Elbe (m/w/d)</td>
-<td>🇩🇪 Hamburg, Hamburg, Deutschland</td>
-<td><div align="center"><a href="https://nordostseeautomobile.recruitee.com/o/praktikum-im-center-hamburg-elbe-mwd"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5mo</td>
-</tr>
-<tr>
-<td><strong>Nord-Ostsee Automobile</strong></td>
-<td>Praktikum im Center Marne (m/w/d)</td>
-<td>🇩🇪 Marne, Schleswig-Holstein, Deutschland</td>
-<td><div align="center"><a href="https://nordostseeautomobile.recruitee.com/o/praktikum-im-center-marne-mwd"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5mo</td>
-</tr>
-<tr>
-<td><strong>Nord-Ostsee Automobile</strong></td>
-<td>Praktikum im Center Hyundai Heide (m/w/d)</td>
-<td>🇩🇪 Heide, Schleswig-Holstein, Deutschland</td>
-<td><div align="center"><a href="https://nordostseeautomobile.recruitee.com/o/praktikum-im-center-hyundai-heide-mwd"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5mo</td>
-</tr>
-<tr>
-<td><strong>Nord-Ostsee Automobile</strong></td>
-<td>Praktikum im Center Eckernförde (m/w/d)</td>
-<td>🇩🇪 Eckernförde, Schleswig-Holstein, Deutschland</td>
-<td><div align="center"><a href="https://nordostseeautomobile.recruitee.com/o/praktikum-im-center-eckernforde-mwd"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5mo</td>
-</tr>
-<tr>
 <td><strong>]init[ AG</strong></td>
 <td>Werkstudent:in Consulting (all genders) 💼</td>
 <td>🇩🇪 Köln</td>
@@ -9972,27 +7417,6 @@
 <td>Werkstudent:in Consulting (all genders) 💼</td>
 <td>🇩🇪 Berlin</td>
 <td><div align="center"><a href="https://init-ag.jobs.personio.de/job/2712085"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5mo</td>
-</tr>
-<tr>
-<td><strong>Nord-Ostsee Automobile</strong></td>
-<td>Praktikum im Center Schleswig (m/w/d)</td>
-<td>🇩🇪 Schleswig, Schleswig-Holstein, Deutschland</td>
-<td><div align="center"><a href="https://nordostseeautomobile.recruitee.com/o/praktikum-im-center-schleswig-mwd"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5mo</td>
-</tr>
-<tr>
-<td><strong>Nord-Ostsee Automobile</strong></td>
-<td>Praktikum im Center Hamburg-Alstertal (m/w/d)</td>
-<td>🇩🇪 Hamburg, Hamburg, Deutschland</td>
-<td><div align="center"><a href="https://nordostseeautomobile.recruitee.com/o/praktikum-im-center-hamburg-alstertal-mwd"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5mo</td>
-</tr>
-<tr>
-<td><strong>Nord-Ostsee Automobile</strong></td>
-<td>Praktikum im Center Husum (m/w/d)</td>
-<td>🇩🇪 Husum, Schleswig-Holstein, Deutschland</td>
-<td><div align="center"><a href="https://nordostseeautomobile.recruitee.com/o/praktikum-im-center-husum-mwd"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>5mo</td>
 </tr>
 <tr>
@@ -10010,13 +7434,6 @@
 <td>5mo</td>
 </tr>
 <tr>
-<td><strong>Bertelsmann</strong></td>
-<td>Praktikant:in im Bereich Arbeitsrecht und Koordination Personalarbeit (m/w/d)</td>
-<td>🇩🇪 Gütersloh, Nordrhein-Westfalen, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/bertelsmann-jobs/744000137433459"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5mo</td>
-</tr>
-<tr>
 <td><strong>1KOMMA5° GmbH</strong></td>
 <td>Werkstudent:in - Search Engine Optimization (SEO) (m/w/d) 💼</td>
 <td>🇩🇪 Berlin</td>
@@ -10028,13 +7445,6 @@
 <td>Praktikant (m/w/d) Marketing Product Management Health &amp; Wellbeing - ab sofort</td>
 <td>🇩🇪 Frankfurt</td>
 <td><div align="center"><a href="https://mlh.jobs.personio.com/job/2708201"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5mo</td>
-</tr>
-<tr>
-<td><strong>Nord-Ostsee Automobile</strong></td>
-<td>Praktikum im Center Heide (m/w/d)</td>
-<td>🇩🇪 Heide, Schleswig-Holstein, Deutschland</td>
-<td><div align="center"><a href="https://nordostseeautomobile.recruitee.com/o/praktikum-im-center-heide-mwd"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>5mo</td>
 </tr>
 <tr>
@@ -10059,20 +7469,6 @@
 <td>5mo</td>
 </tr>
 <tr>
-<td><strong>Aumovio</strong></td>
-<td>Praktikum - Administration/Assistenz &amp; Business Development</td>
-<td>🇩🇪 Lindau, Bavaria, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/aumovio/744000136216179"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5mo</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Praktikant (w/m/d) Immobilienberatung</td>
-<td>🇩🇪 Düsseldorf, NRW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000136246139"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5mo</td>
-</tr>
-<tr>
 <td><strong>Mercanis</strong></td>
 <td>Growth Strategy &amp; GTM Intern (m/f/d)</td>
 <td>🇩🇪 Berlin</td>
@@ -10084,20 +7480,6 @@
 <td>Praktikant (m/w/d) Pharmazie/Naturwissenschaften/Life Sciences - November 2027</td>
 <td>🇩🇪 Frankfurt</td>
 <td><div align="center"><a href="https://mlh.jobs.personio.com/job/2700825"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5mo</td>
-</tr>
-<tr>
-<td><strong>Bertelsmann</strong></td>
-<td>Initiativbewerbung Praktikant:innen für die Bertelsmann Stiftung (m/w/d)</td>
-<td>🇩🇪 Gütersloh, Nordrhein-Westfalen, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/bertelsmann-jobs/744000136020474"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5mo</td>
-</tr>
-<tr>
-<td><strong>Bertelsmann</strong></td>
-<td>Praktikant Digital Supply Chain Management (m/w/d)</td>
-<td>🇩🇪 Gütersloh, Nordrhein-Westfalen, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/bertelsmann-jobs/744000135927009"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>5mo</td>
 </tr>
 <tr>
@@ -10140,13 +7522,6 @@
 <td>Werkstudent Transport &amp; Mobility (m/w/d) 💼</td>
 <td>🇩🇪 bundesweit, Germany</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/soprasteria1/744000135464669"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5mo</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Praktikant (w/m/d) Projektmanagement Hochbau</td>
-<td>🇩🇪 Freiburg im Breisgau, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000135028324"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>5mo</td>
 </tr>
 <tr>
@@ -10500,76 +7875,6 @@
 <td>6mo</td>
 </tr>
 <tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Praktikant (w/m/d) Baumanagement in Völklingen</td>
-<td>🇩🇪 Mannheim, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000128434876"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6mo</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Praktikant/Werkstudent (w/m/d) Baumanagement Objektüberwachung 💼</td>
-<td>🇩🇪 Mannheim, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000128427299"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6mo</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Praktikant (w/m/d) Facility Management Gebäudetechnik</td>
-<td>🇩🇪 Erfurt, TH, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000128424079"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6mo</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Praktikant (w/m/d) Facility Management Gebäudetechnik</td>
-<td>🇩🇪 Leipzig, SN, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000128422922"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6mo</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Pflicht-/freiwilliger Praktikant (w/m/d) internationales Projektmanagement Industriebau</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000128419729"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6mo</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Praktikant/Werkstudent (w/m/d) Baumanagement Objektüberwachung 💼</td>
-<td>🇩🇪 Freiburg im Breisgau, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000128410014"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6mo</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Werkstudent (w/m/d) BIM/ Digitalisierung im Baumanagement 💼</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000128411389"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6mo</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Praktikant/Werkstudent (w/m/d) Genehmigungsmanagement Industrie 💼</td>
-<td>🇩🇪 Dresden, SN, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000128409769"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6mo</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Praktikant (w/m/d) Projektmanagement Hochbau</td>
-<td>🇩🇪 Düsseldorf, NRW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000128409229"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6mo</td>
-</tr>
-<tr>
-<td><strong>Drees &amp; Sommer SE</strong></td>
-<td>Praktikant (w/m/d) Dekarbonisierung von Gebäuden und Portfolien</td>
-<td>🇩🇪 Stuttgart, BW, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000128406144"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6mo</td>
-</tr>
-<tr>
 <td><strong>Mercanis</strong></td>
 <td>Strategy Intern (m/f/d)</td>
 <td>🇩🇪 Berlin</td>
@@ -10906,13 +8211,6 @@
 <td>8mo</td>
 </tr>
 <tr>
-<td><strong>Aumovio</strong></td>
-<td>Praktikum im Bereich Software-Entwicklung - REF8204W</td>
-<td>🇩🇪 Ingolstadt, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/aumovio/744000119114588"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>8mo</td>
-</tr>
-<tr>
 <td><strong>Autarcenergy</strong></td>
 <td>Internship Venture Development</td>
 <td>🇩🇪 Berlin</td>
@@ -11004,13 +8302,6 @@
 <td>9mo</td>
 </tr>
 <tr>
-<td><strong>Aumovio</strong></td>
-<td>Praktikum - Projektmanagement / Value Management (ReDTC) - REF7641R</td>
-<td>🇩🇪 Regensburg, BY, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/aumovio/744000114959297"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>9mo</td>
-</tr>
-<tr>
 <td><strong>Isar Aerospace SE</strong></td>
 <td>Working Student, Ground Systems (m/f/d) 💼</td>
 <td>🇩🇪 Ottobrunn, Bavaria, Germany</td>
@@ -11036,13 +8327,6 @@
 <td>Internship R&amp;D</td>
 <td>🇩🇪 Stuttgart Schockenriedstr. 17</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/sereact/54f1304b-89fb-47b4-ade5-51e1c2a74f41"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>9mo</td>
-</tr>
-<tr>
-<td><strong>Aumovio</strong></td>
-<td>Mandatory Internship - Software Engineering &amp; HMI Design - REF6497T</td>
-<td>🇩🇪 Babenhausen, HE, Germany</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/aumovio/744000113753117"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>9mo</td>
 </tr>
 <tr>
@@ -11424,13 +8708,6 @@
 <td>12mo</td>
 </tr>
 <tr>
-<td><strong>1KOMMA5° GmbH</strong></td>
-<td>Working Student Data Engineering &amp; Analytics - Energy Operations (m/f/d) 💼</td>
-<td>🇩🇪 Berlin</td>
-<td><div align="center"><a href="https://1komma5grad.jobs.personio.de/job/2430941"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13mo</td>
-</tr>
-<tr>
 <td><strong>GWAdriga GmbH &amp; Co. KG</strong></td>
 <td>Praktikant/Werkstudent - IT-Operations (w/m/d) 💼</td>
 <td>🇩🇪 Berlin</td>
@@ -11522,13 +8799,6 @@
 <td>13mo</td>
 </tr>
 <tr>
-<td><strong>1KOMMA5° GmbH</strong></td>
-<td>Werkstudent:in (m/w/d) technischer Außendienst für Photovoltaik &amp; Energiesysteme - 1KOMMA5° München 💼</td>
-<td>🇩🇪 München</td>
-<td><div align="center"><a href="https://1komma5grad.jobs.personio.de/job/2391562"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>14mo</td>
-</tr>
-<tr>
 <td><strong>Effzeh</strong></td>
 <td>Praktikum Medien &amp; Kommunikation mit dem Schwerpunkt Social Media beim 1. FC Köln (m/w/d)</td>
 <td>🇩🇪 Köln</td>
@@ -11585,24 +8855,10 @@
 <td>14mo</td>
 </tr>
 <tr>
-<td><strong>1KOMMA5° GmbH</strong></td>
-<td>Werkstudent:in Process &amp; Operations - Energy (m/w/d) 💼</td>
-<td>🇩🇪 Berlin</td>
-<td><div align="center"><a href="https://1komma5grad.jobs.personio.de/job/2376808"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>14mo</td>
-</tr>
-<tr>
 <td><strong>Hemro Manufacturing Italy Srl.</strong></td>
 <td>Working Student (m/f/d) – Events, Communications &amp; Trade Marketing 💼</td>
 <td>🇩🇪 Deutschland</td>
 <td><div align="center"><a href="https://hemro.jobs.personio.de/job/2369955"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>14mo</td>
-</tr>
-<tr>
-<td><strong>1KOMMA5° GmbH</strong></td>
-<td>Internship Process &amp; Operations - Energy (m/f/d)</td>
-<td>🇩🇪 Berlin</td>
-<td><div align="center"><a href="https://1komma5grad.jobs.personio.de/job/2362808"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>14mo</td>
 </tr>
 <tr>
@@ -11624,13 +8880,6 @@
 <td>Sales Praktikum / Scaling Phase</td>
 <td>🇩🇪 Berlin, Berlin, Allemagne</td>
 <td><div align="center"><a href="https://matera.recruitee.com/o/sales-praktikum-scaling-phase-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>14mo</td>
-</tr>
-<tr>
-<td><strong>1KOMMA5° GmbH</strong></td>
-<td>Graduate Program - Sales &amp; Business Operations - 1KOMMA5° Berlin 🎓</td>
-<td>🇩🇪 Berlin</td>
-<td><div align="center"><a href="https://1komma5grad.jobs.personio.de/job/2354909"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>14mo</td>
 </tr>
 <tr>
@@ -12185,13 +9434,6 @@
 <td>🇩🇪 München</td>
 <td><div align="center"><a href="https://bears-with-benefits.jobs.personio.com/job/1792488"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>25mo</td>
-</tr>
-<tr>
-<td><strong>1KOMMA5° GmbH</strong></td>
-<td>Werkstudent:in (m/w/d) technische Planung Wärmepumpen - Remote, München, Berlin, Hamburg 💼</td>
-<td>🇩🇪 München</td>
-<td><div align="center"><a href="https://1komma5grad.jobs.personio.de/job/1788852"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>26mo</td>
 </tr>
 <tr>
 <td><strong>Picnic</strong></td>
@@ -13165,6 +10407,50 @@
 <td>🇩🇪 Hamburg</td>
 <td><div align="center"><a href="https://insurfox.jobs.personio.de/job/2361937"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>123mo</td>
+</tr>
+<tr>
+<td><strong>Bosch Group</strong></td>
+<td colspan="4">↳ 138 more roles at Bosch Group (newest 15 shown above)</td>
+</tr>
+<tr>
+<td><strong>SIXT</strong></td>
+<td colspan="4">↳ 80 more roles at SIXT (newest 15 shown above)</td>
+</tr>
+<tr>
+<td><strong>Drees &amp; Sommer SE</strong></td>
+<td colspan="4">↳ 59 more roles at Drees &amp; Sommer SE (newest 15 shown above)</td>
+</tr>
+<tr>
+<td><strong>Aumovio</strong></td>
+<td colspan="4">↳ 29 more roles at Aumovio (newest 15 shown above)</td>
+</tr>
+<tr>
+<td><strong>SAP</strong></td>
+<td colspan="4">↳ 28 more roles at SAP (newest 15 shown above)</td>
+</tr>
+<tr>
+<td><strong>Bertelsmann</strong></td>
+<td colspan="4">↳ 27 more roles at Bertelsmann (newest 15 shown above)</td>
+</tr>
+<tr>
+<td><strong>Nord-Ostsee Automobile</strong></td>
+<td colspan="4">↳ 15 more roles at Nord-Ostsee Automobile (newest 15 shown above)</td>
+</tr>
+<tr>
+<td><strong>Goldbeck</strong></td>
+<td colspan="4">↳ 7 more roles at Goldbeck (newest 15 shown above)</td>
+</tr>
+<tr>
+<td><strong>1KOMMA5° GmbH</strong></td>
+<td colspan="4">↳ 6 more roles at 1KOMMA5° GmbH (newest 15 shown above)</td>
+</tr>
+<tr>
+<td><strong>Airbus</strong></td>
+<td colspan="4">↳ 4 more roles at Airbus (newest 15 shown above)</td>
+</tr>
+<tr>
+<td><strong>ABOUT YOU SE &amp; Co. KG</strong></td>
+<td colspan="4">↳ 1 more role at ABOUT YOU SE &amp; Co. KG (newest 15 shown above)</td>
 </tr>
 </tbody>
 </table>

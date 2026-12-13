@@ -980,20 +980,6 @@
 <td>19d</td>
 </tr>
 <tr>
-<td><strong>Bosch Group</strong></td>
-<td>Academic Internship in Computer Science (f/m/div.)</td>
-<td>🇪🇺 Braga, Braga, Portugal</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000163410519"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>19d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Praktikum Fertigungsprozessentwicklung &amp; Technische IT (w/m/div.) ab Februar 2026</td>
-<td>🇪🇺 Hallein, Salzburg, Austria</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000163390435"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>19d</td>
-</tr>
-<tr>
 <td><strong>Red Bull</strong></td>
 <td>Consumer Collecting Intern</td>
 <td>🇪🇺 Warsaw, Masovian Voivodeship, Poland</td>
@@ -1040,20 +1026,6 @@
 <td>Retail Marketing Intern</td>
 <td>🇪🇺 Lisbon</td>
 <td><div align="center"><a href="https://jobs.lever.co/emma-sleep/75d2cff9-ef92-4c86-a601-b0832251e454"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>20d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Extracurricular Internship – Talent Acquisiton &amp; Sourcer (f/m/div.)</td>
-<td>🇪🇺 Aveiro, Portugal</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000163302801"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>20d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Extracurricular Internship: Administrative Assistant for Center of Engineering (f/m/div.)</td>
-<td>🇪🇺 Aveiro, Portugal</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000163281469"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>20d</td>
 </tr>
 <tr>
@@ -1131,41 +1103,6 @@
 <td>Internship Technical Office Engineer / Site Superintendent (Belgium)</td>
 <td>🇪🇺 Brussels, Brussels, Belgium</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/besix/744000162460730"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>24d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Extracurricular Internship: Lab Engineer within Heat Pump Development - Automation (f/m/div.)</td>
-<td>🇪🇺 Aveiro, Portugal</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000162572110"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>24d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Extracurricular Internship: Project Management for Digitalization (f/m/div.)</td>
-<td>🇪🇺 Aveiro, Portugal</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000162539869"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>24d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Digital Training &amp; Customer Engagement Internship (f/m/div.)</td>
-<td>🇪🇺 São João, Aveiro, Portugal</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000162502960"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>24d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Extracurricular Internship: Android Developer (f/m/div.)</td>
-<td>🇪🇺 Aveiro, Portugal</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000162493309"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>24d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Extracurricular Internship: iOS Developer (f/m/div.)</td>
-<td>🇪🇺 Aveiro, Portugal</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000162492837"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>24d</td>
 </tr>
 <tr>
@@ -1365,13 +1302,6 @@
 <td>27d</td>
 </tr>
 <tr>
-<td><strong>Bosch Group</strong></td>
-<td>Contract Management &amp; Export Control Intern (m/f/d)</td>
-<td>🇪🇺 Cernusco sul Naviglio, Lombardia, Italy</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000161849899"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>27d</td>
-</tr>
-<tr>
 <td><strong>Clifford Chance</strong></td>
 <td>Finance Intern</td>
 <td>🇪🇺 Milan, Italy</td>
@@ -1428,13 +1358,6 @@
 <td>30d</td>
 </tr>
 <tr>
-<td><strong>Bosch Group</strong></td>
-<td>Extracurricular Internship / Functional Consulting – AI Sales Solutions (f/m/div.)</td>
-<td>🇪🇺 Lisboa, Portugal</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000161544969"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
-</tr>
-<tr>
 <td><strong>NielsenIQ</strong></td>
 <td>NIQ Early Career Program: Data and Client Operations Intern (German and English)</td>
 <td>🇪🇺 Warsaw, Gdanski Business Center II, Inflancka 4B and 4C Street Buildin</td>
@@ -1460,20 +1383,6 @@
 <td>Intern, Media Operations and Innovation, Italy</td>
 <td>🇪🇺 Milan, Italy</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/wppmedia/jobs/5480137008"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>31d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Extracurricular Internship: Mechanical Development and Testing Engineer (f/m/div.)</td>
-<td>🇪🇺 Aveiro, Portugal</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000161271710"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>31d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Internship - Digitalization &amp; AI for Wiper Blade Testing</td>
-<td>🇪🇺 Tienen, Vlaanderen, Belgium</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000161264139"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>31d</td>
 </tr>
 <tr>
@@ -1799,20 +1708,6 @@
 <td>33d</td>
 </tr>
 <tr>
-<td><strong>Bosch Group</strong></td>
-<td>Academic Internship in Industrial Engineering and Management (f/m/div.)</td>
-<td>🇪🇺 Braga, Braga, Portugal</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000160893632"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Academic Internship in Management systems or Computing (f/m/div.)</td>
-<td>🇪🇺 Braga, Braga, Portugal</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000160895139"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33d</td>
-</tr>
-<tr>
 <td><strong>SAP</strong></td>
 <td>SAP iXp Intern CPIT – Corporate Functions &amp; Analytics (limited part-time)</td>
 <td>🇪🇺 Prague, Czechia</td>
@@ -1845,13 +1740,6 @@
 <td>Hospitality and Events Intelligence Internship</td>
 <td>🇪🇺 Athens, Georgia</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/kasa/jobs/8197274003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>34d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Extracurricular Internship: Data Engineering - Cloud Platform (f/m/div.)</td>
-<td>🇪🇺 Aveiro, Portugal</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000160598089"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>34d</td>
 </tr>
 <tr>
@@ -1932,13 +1820,6 @@
 <td>39d</td>
 </tr>
 <tr>
-<td><strong>Red Bull</strong></td>
-<td>Internship Video Editing</td>
-<td>🇪🇺 Wals-Siezenheim, Salzburg, Austria</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/redbull/744000159581229"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>39d</td>
-</tr>
-<tr>
 <td><strong>SAP</strong></td>
 <td>SAP iXp Intern – Tech Recruitment (limited contract)</td>
 <td>🇪🇺 Budapest, Hungary</td>
@@ -1981,31 +1862,10 @@
 <td>41d</td>
 </tr>
 <tr>
-<td><strong>Red Bull</strong></td>
-<td>Field Marketing Analyst Intern</td>
-<td>🇪🇺 Milan, Lombardy, Italy</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/redbull/744000159167867"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>41d</td>
-</tr>
-<tr>
-<td><strong>Red Bull</strong></td>
-<td>Consumer Collecting Intern</td>
-<td>🇪🇺 Milan, Lombardy, Italy</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/redbull/744000159157293"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>41d</td>
-</tr>
-<tr>
 <td><strong>Inetum</strong></td>
 <td>Telecommunications &amp; Cybersecurity Operations / Internship Program</td>
 <td>🇪🇺 Açores, Aveiro District, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/inetum2/744000158797217"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>44d</td>
-</tr>
-<tr>
-<td><strong>Red Bull</strong></td>
-<td>Customer Service Intern</td>
-<td>🇪🇺 Milan, Lombardy, Italy</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/redbull/744000158705732"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>44d</td>
 </tr>
 <tr>
@@ -2058,27 +1918,6 @@
 <td>47d</td>
 </tr>
 <tr>
-<td><strong>Red Bull</strong></td>
-<td>Trade Marketing Intern</td>
-<td>🇪🇺 Milan, Lombardy, Italy</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/redbull/744000158026564"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>47d</td>
-</tr>
-<tr>
-<td><strong>Red Bull</strong></td>
-<td>On Premise Trade Marketing Intern</td>
-<td>🇪🇺 Milan, Lombardy, Italy</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/redbull/744000158025689"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>47d</td>
-</tr>
-<tr>
-<td><strong>Red Bull</strong></td>
-<td>On Premise Sales Analyst Intern</td>
-<td>🇪🇺 Milan, Lombardy, Italy</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/redbull/744000158024193"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>47d</td>
-</tr>
-<tr>
 <td><strong>Roland Berger</strong></td>
 <td>Roland Berger x Icons I Consulting Intern Wien (all genders) - bewirb dich jetzt bis zum 15. Januar 2027</td>
 <td>🇪🇺 Vienna, Vienna, Austria</td>
@@ -2114,24 +1953,10 @@
 <td>48d</td>
 </tr>
 <tr>
-<td><strong>Red Bull</strong></td>
-<td>Internship Process Management</td>
-<td>🇪🇺 Elsbethen, Salzburg, Austria</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/redbull/744000157424409"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>51d</td>
-</tr>
-<tr>
 <td><strong>Eurofins</strong></td>
 <td>Internship / Working Student Opportunity – Controlling Support (20–30 Hours per Week) 💼</td>
 <td>🇪🇺 Katowice, Silesian Voivodeship, Poland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/eurofins/744000157129498"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>52d</td>
-</tr>
-<tr>
-<td><strong>Red Bull</strong></td>
-<td>Internship Breaking</td>
-<td>🇪🇺 Fuschl, Salzburg, Austria</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/redbull/744000157082033"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>52d</td>
 </tr>
 <tr>
@@ -2338,13 +2163,6 @@
 <td>2mo</td>
 </tr>
 <tr>
-<td><strong>Red Bull</strong></td>
-<td>Working Student HRIS 💼</td>
-<td>🇪🇺 Elsbethen, Salzburg, Austria</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/redbull/744000153733269"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
 <td><strong>Deliveroo</strong></td>
 <td>Local Marketing Intern</td>
 <td>🇪🇺 Brussels, Belgium</td>
@@ -2492,27 +2310,6 @@
 <td>3mo</td>
 </tr>
 <tr>
-<td><strong>Indie Campers</strong></td>
-<td>Tourism &amp; Operations Internship</td>
-<td>🇪🇺 Warszawa, Masovian Voivodeship, Poland</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/indiecampers/jobs/8806035002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3mo</td>
-</tr>
-<tr>
-<td><strong>Indie Campers</strong></td>
-<td>Tourism &amp; Operations Internship</td>
-<td>🇪🇺 Athens Depot</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/indiecampers/jobs/8768774002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3mo</td>
-</tr>
-<tr>
-<td><strong>Indie Campers</strong></td>
-<td>Tourism &amp; Operations Internship</td>
-<td>🇪🇺 Brussels Hoofstedelijk Gewest#Région de Bruxelles-Capitale, Belgium</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/indiecampers/jobs/8764854002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3mo</td>
-</tr>
-<tr>
 <td><strong>Deloitte</strong></td>
 <td>Junior Consultant/Praktikant:in (all genders) Digital Accounting ab 30 Stunden</td>
 <td>🇪🇺 Vienna, Vienna, Austria</td>
@@ -2545,13 +2342,6 @@
 <td>Campaign Marketing Specialist - Internship</td>
 <td>🇪🇺 Reggio Emilia, Emilia-Romagna, Italy</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/maxmarafashiongroup/744000148198694"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3mo</td>
-</tr>
-<tr>
-<td><strong>Indie Campers</strong></td>
-<td>Tourism &amp; Operations Internship</td>
-<td>🇪🇺 Wien, Wien, Austria</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/indiecampers/jobs/8768808002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>3mo</td>
 </tr>
 <tr>
@@ -3064,6 +2854,18 @@
 <td>🇪🇺 Vienna, Wien, Austria</td>
 <td><div align="center"><a href="https://cee.jobs.greenpeace.org/o/praktikum-in-osterreich"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>103mo</td>
+</tr>
+<tr>
+<td><strong>Bosch Group</strong></td>
+<td colspan="4">↳ 16 more roles at Bosch Group (newest 15 shown above)</td>
+</tr>
+<tr>
+<td><strong>Red Bull</strong></td>
+<td colspan="4">↳ 10 more roles at Red Bull (newest 15 shown above)</td>
+</tr>
+<tr>
+<td><strong>Indie Campers</strong></td>
+<td colspan="4">↳ 4 more roles at Indie Campers (newest 15 shown above)</td>
 </tr>
 </tbody>
 </table>

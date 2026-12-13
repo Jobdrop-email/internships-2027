@@ -2359,13 +2359,6 @@
 <td>29mo</td>
 </tr>
 <tr>
-<td><strong>Picnic</strong></td>
-<td>Working Student - Talent Acquisition 💼</td>
-<td>🇳🇱 Amsterdam, North Holland, Netherlands</td>
-<td><div align="center"><a href="https://jobs.picnic.app/nl/vacancies?gh_jid=6020061"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30mo</td>
-</tr>
-<tr>
 <td><strong>Summum</strong></td>
 <td>Graphic Design Intern</td>
 <td>🇳🇱 Amsterdam</td>
@@ -2394,13 +2387,6 @@
 <td>37mo</td>
 </tr>
 <tr>
-<td><strong>Picnic</strong></td>
-<td>Working Student - Category Management 💼</td>
-<td>🇳🇱 Amsterdam, North Holland, Netherlands</td>
-<td><div align="center"><a href="https://jobs.picnic.app/nl/vacancies?gh_jid=5378258"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>39mo</td>
-</tr>
-<tr>
 <td><strong>Databricks</strong></td>
 <td>Software Engineering Intern (2027 Start) - Amsterdam</td>
 <td>🇳🇱 Amsterdam, Netherlands</td>
@@ -2422,13 +2408,6 @@
 <td>43mo</td>
 </tr>
 <tr>
-<td><strong>Picnic</strong></td>
-<td>Working Student - Business Analyst Commercial 💼</td>
-<td>🇳🇱 Amsterdam, North Holland, Netherlands</td>
-<td><div align="center"><a href="https://jobs.picnic.app/nl/vacancies?gh_jid=2987976"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>44mo</td>
-</tr>
-<tr>
 <td><strong>Ogilvy</strong></td>
 <td>Internship opportunities</td>
 <td>🇳🇱 Amsterdam, Netherlands</td>
@@ -2443,20 +2422,6 @@
 <td>57mo</td>
 </tr>
 <tr>
-<td><strong>Picnic</strong></td>
-<td>Tech Academy: Java Graduate Program 🎓</td>
-<td>🇳🇱 Amsterdam, North Holland, Netherlands</td>
-<td><div align="center"><a href="https://jobs.picnic.app/nl/vacancies?gh_jid=3646168"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>61mo</td>
-</tr>
-<tr>
-<td><strong>Picnic</strong></td>
-<td>Intern - Business Analyst</td>
-<td>🇳🇱 Amsterdam, North Holland, Netherlands</td>
-<td><div align="center"><a href="https://jobs.picnic.app/nl/vacancies?gh_jid=1233127"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>74mo</td>
-</tr>
-<tr>
 <td><strong>Iris van Herpen BV</strong></td>
 <td>Atelier internship</td>
 <td>🇳🇱 Amsterdam, Noord-Holland, Netherlands</td>
@@ -2469,6 +2434,10 @@
 <td>🇳🇱 Amsterdam, Noord-Holland, Netherlands</td>
 <td><div align="center"><a href="https://irisvanherpen.recruitee.com/o/2d-and-3d-graphic-design-internship"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>82mo</td>
+</tr>
+<tr>
+<td><strong>Picnic</strong></td>
+<td colspan="4">↳ 5 more roles at Picnic (newest 15 shown above)</td>
 </tr>
 </tbody>
 </table>

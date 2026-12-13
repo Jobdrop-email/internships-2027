@@ -1,6 +1,6 @@
 # 🇸🇪 Nordics: all open internships 2027
 
-64 roles, newest first. [Back to the list](../README.md) · [Get the ones that fit your CV by email](https://jobdrop.email/?src=github-country)
+62 roles, newest first. [Back to the list](../README.md) · [Get the ones that fit your CV by email](https://jobdrop.email/?src=github-country)
 
 <table>
 <thead>
@@ -441,24 +441,10 @@
 <td>19mo</td>
 </tr>
 <tr>
-<td><strong>Private Equity Insights</strong></td>
-<td>Internship Volunteer</td>
-<td>🇸🇪 Copenhagen, Denmark</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/6567879003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>19mo</td>
-</tr>
-<tr>
-<td><strong>SetSales</strong></td>
-<td>Internship Volunteer</td>
-<td>🇸🇪 Copenhagen, Denmark</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/setsales/jobs/6567880003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>19mo</td>
-</tr>
-<tr>
 <td><strong>United Media</strong></td>
 <td>Internship Volunteer</td>
 <td>🇸🇪 Copenhagen, Denmark</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/unitedmedia/jobs/6567881003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td><div align="center"><a href="https://job-boards.greenhouse.io/privateequityinsights/jobs/6567879003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>19mo</td>
 </tr>
 </tbody>
