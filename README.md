@@ -43,7 +43,7 @@ Use this repo to find **2027 internships, placements, working-student roles and 
 
 > **Looking for something else?**
 >
-> 🌍 All 4,271 open roles at 1,037 companies, by country: [🇬🇧 United Kingdom](countries/united-kingdom.md) (514) · [🇮🇪 Ireland](countries/ireland.md) (22) · [🇫🇷 France](countries/france.md) (745) · [🇩🇪 Germany](countries/germany.md) (1879) · [🇳🇱 Netherlands](countries/netherlands.md) (351) · [🇪🇸 Spain](countries/spain.md) (133) · [🇨🇭 Switzerland](countries/switzerland.md) (129) · [🇸🇪 Nordics](countries/nordics.md) (62) · [🇪🇺 Other Europe](countries/other-europe.md) (436)
+> 🌍 All 4,268 open roles at 1,035 companies, by country: [🇬🇧 United Kingdom](countries/united-kingdom.md) (511) · [🇮🇪 Ireland](countries/ireland.md) (22) · [🇫🇷 France](countries/france.md) (745) · [🇩🇪 Germany](countries/germany.md) (1879) · [🇳🇱 Netherlands](countries/netherlands.md) (351) · [🇪🇸 Spain](countries/spain.md) (133) · [🇨🇭 Switzerland](countries/switzerland.md) (129) · [🇸🇪 Nordics](countries/nordics.md) (62) · [🇪🇺 Other Europe](countries/other-europe.md) (436)
 
 ---
 

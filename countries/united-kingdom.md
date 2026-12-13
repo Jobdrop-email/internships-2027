@@ -1,6 +1,6 @@
 # 🇬🇧 United Kingdom: all open internships 2027
 
-514 roles, newest first. [Back to the list](../README.md) · [Get the ones that fit your CV by email](https://jobdrop.email/?src=github-country)
+511 roles, newest first. [Back to the list](../README.md) · [Get the ones that fit your CV by email](https://jobdrop.email/?src=github-country)
 
 <table>
 <thead>
@@ -858,13 +858,6 @@
 <td>Growth Marketing Intern (Discovery) - Remote</td>
 <td>🇬🇧 United Kingdom</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/reedsy/5ae9e48e-1b22-431a-baac-1250b37de581"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>38d</td>
-</tr>
-<tr>
-<td><strong>5364856Uhdfnvbkldfnbhrpkdfgbdvtyhro</strong></td>
-<td>Quantitative Investment Research Intern (London)</td>
-<td>🇬🇧 London</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/5364856uhdfnvbkldfnbhrpkdfgbdvtyhro/jobs/8926928002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>38d</td>
 </tr>
 <tr>
@@ -1855,13 +1848,6 @@
 <td>8mo</td>
 </tr>
 <tr>
-<td><strong>5364856Uhdfnvbkldfnbhrpkdfgbdvtyhro</strong></td>
-<td>London Masters Internship Programme 2026-27</td>
-<td>🇬🇧 London</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/5364856uhdfnvbkldfnbhrpkdfgbdvtyhro/jobs/8398248002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10mo</td>
-</tr>
-<tr>
 <td><strong>PAI PARTNERS SAS</strong></td>
 <td>ESG internship / London / 6-months</td>
 <td>🇬🇧 London, Greater London, United Kingdom</td>
@@ -1979,13 +1965,6 @@
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/6500272003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>21mo</td>
-</tr>
-<tr>
-<td><strong>Demo Uipath Com</strong></td>
-<td>HRIS Intern UK</td>
-<td>🇬🇧 London</td>
-<td><div align="center"><a href="https://jobs.ashbyhq.com/demo.uipath.com/595f3521-c84e-457c-ad1b-c865eb41d03f"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>22mo</td>
 </tr>
 <tr>
 <td><strong>Method, a GlobalLogic company</strong></td>
