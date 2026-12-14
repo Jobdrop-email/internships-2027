@@ -1,6 +1,6 @@
 # 🇬🇧 United Kingdom: all open internships 2027
 
-511 roles, newest first. [Back to the list](../README.md) · [Get the ones that fit your CV by email](https://jobdrop.email/?src=github-country)
+494 roles, newest first. [Back to the list](../README.md) · [Get the ones that fit your CV by email](https://jobdrop.email/?src=github-country)
 
 <table>
 <thead>
@@ -14,38 +14,38 @@
 </thead>
 <tbody>
 <tr>
-<td>🆕 <strong>Odin</strong></td>
+<td>🆕 <strong>Deloitte</strong></td>
+<td>Stagiaire Audit – Londres (UK) H/F</td>
+<td>🇬🇧 Londres (Constantin UK)</td>
+<td><div align="center"><a href="https://fina.wd103.myworkdayjobs.com/DeloitteRecrute/job/Londres-Constantin-UK/Stagiaire-Audit---Londres--UK--H-F_R-9830-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>2d</td>
+</tr>
+<tr>
+<td><strong>Odin</strong></td>
 <td>Growth Intern</td>
 <td>🇬🇧 London</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/odin/e281af49-4198-4fe1-a2f6-aa85f5275d2c"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2d</td>
+<td>3d</td>
 </tr>
 <tr>
-<td>🆕 <strong>Turner &amp; Townsend</strong></td>
+<td><strong>Cambridge Consultants</strong></td>
+<td>RF Engineering Internship – Defence &amp; Security - 12 months (2027 start)</td>
+<td>🇬🇧 United Kingdom</td>
+<td><div align="center"><a href="https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/5031101101"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>3d</td>
+</tr>
+<tr>
+<td><strong>Krollbondratingagency</strong></td>
+<td>2027 Intern - CMBS (London)</td>
+<td>🇬🇧 London, United Kingdom</td>
+<td><div align="center"><a href="https://job-boards.greenhouse.io/krollbondratingagency/jobs/8971637002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>3d</td>
+</tr>
+<tr>
+<td><strong>Turner &amp; Townsend</strong></td>
 <td>Graduate Programme 2027 - Building Surveying - Leeds 🎓</td>
 <td>🇬🇧 Leeds, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/turnertownsend/744000166608263"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2d</td>
-</tr>
-<tr>
-<td><strong>Match Group</strong></td>
-<td>Communications Internship</td>
-<td>🇬🇧 London, England</td>
-<td><div align="center"><a href="https://jobs.lever.co/matchgroup/7986e420-3d6c-40e3-af1b-f065a54298c3"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Undergraduate Placement Year 2027 Fleet &amp; Field Administrator (Internship)</td>
-<td>🇬🇧 Worcester, England, United Kingdom</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000166426639"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3d</td>
-</tr>
-<tr>
-<td><strong>Egis Group</strong></td>
-<td>Register Your Interest - Egis Graduate Programme 2027 🎓</td>
-<td>🇬🇧 London, England, United Kingdom</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/egisgroup/744000166466159"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>3d</td>
 </tr>
 <tr>
@@ -77,31 +77,38 @@
 <td>3d</td>
 </tr>
 <tr>
+<td><strong>Match Group</strong></td>
+<td>Communications Internship</td>
+<td>🇬🇧 London, England</td>
+<td><div align="center"><a href="https://jobs.lever.co/matchgroup/7986e420-3d6c-40e3-af1b-f065a54298c3"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>4d</td>
+</tr>
+<tr>
+<td><strong>Bosch Group</strong></td>
+<td>Undergraduate Placement Year 2027 Fleet &amp; Field Administrator (Internship)</td>
+<td>🇬🇧 Worcester, England, United Kingdom</td>
+<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000166426639"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>4d</td>
+</tr>
+<tr>
+<td><strong>Egis Group</strong></td>
+<td>Register Your Interest - Egis Graduate Programme 2027 🎓</td>
+<td>🇬🇧 London, England, United Kingdom</td>
+<td><div align="center"><a href="https://jobs.smartrecruiters.com/egisgroup/744000166466159"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>4d</td>
+</tr>
+<tr>
 <td><strong>Aptura</strong></td>
 <td>Expert Network Intern</td>
 <td>🇬🇧 London</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/aptura/8aca1e2d-34e7-47a1-82d3-3629234f1c58"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4d</td>
+<td>5d</td>
 </tr>
 <tr>
 <td><strong>Ayming</strong></td>
 <td>HR Intern</td>
 <td>🇬🇧 London, England, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/ayming/744000166210961"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4d</td>
-</tr>
-<tr>
-<td><strong>Keyrock</strong></td>
-<td>DeFi Quant Trader Intern (Digital Assets Market Making) - Brussels</td>
-<td>🇬🇧 London</td>
-<td><div align="center"><a href="https://jobs.ashbyhq.com/Keyrock/5dc81385-337e-471a-9269-baa9fc08005d"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5d</td>
-</tr>
-<tr>
-<td><strong>Boskalis</strong></td>
-<td>Boskalis Engineering Graduate Scheme 🎓</td>
-<td>🇬🇧 Aberdeen, Scotland, United Kingdom</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boskalis/744000166037029"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>5d</td>
 </tr>
 <tr>
@@ -112,151 +119,158 @@
 <td>5d</td>
 </tr>
 <tr>
+<td><strong>Keyrock</strong></td>
+<td>DeFi Quant Trader Intern (Digital Assets Market Making) - Brussels</td>
+<td>🇬🇧 London</td>
+<td><div align="center"><a href="https://jobs.ashbyhq.com/Keyrock/5dc81385-337e-471a-9269-baa9fc08005d"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>6d</td>
+</tr>
+<tr>
+<td><strong>Boskalis</strong></td>
+<td>Boskalis Engineering Graduate Scheme 🎓</td>
+<td>🇬🇧 Aberdeen, Scotland, United Kingdom</td>
+<td><div align="center"><a href="https://jobs.smartrecruiters.com/boskalis/744000166037029"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>6d</td>
+</tr>
+<tr>
 <td><strong>KnowBe4</strong></td>
 <td>Marketing Intern (Demand Generation) (Located in London)</td>
 <td>🇬🇧 London, England, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/knowbe4/jobs/8970698002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>Intropic</strong></td>
 <td>Equity L/S Client &amp; Growth Intern</td>
 <td>🇬🇧 London UK</td>
 <td><div align="center"><a href="https://jobs.lever.co/intropic/04c2808b-f2ca-459c-8cde-2ac2c6a09196"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>Woven by Toyota</strong></td>
 <td>Software Engineer, Data Search (Internship)</td>
 <td>🇬🇧 London</td>
 <td><div align="center"><a href="https://jobs.lever.co/woven-by-toyota/3d09d6b6-e9b8-44ae-a59e-d3aba1b8e587"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>UK Atomic Energy Authority</strong></td>
 <td>Year in Industry - Engineering Analyst (IED)</td>
 <td>🇬🇧 Abingdon, Oxfordshire, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/ukatomicenergyauthority/744000165699499"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>UK Atomic Energy Authority</strong></td>
 <td>Year in Industry - Mechanical (Magnets)</td>
 <td>🇬🇧 Abingdon, Oxfordshire, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/ukatomicenergyauthority/744000165699169"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>UK Atomic Energy Authority</strong></td>
 <td>Year in Industry - Mechatronics (RACE)</td>
 <td>🇬🇧 Abingdon, Oxfordshire, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/ukatomicenergyauthority/744000165698490"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>UK Atomic Energy Authority</strong></td>
 <td>Year in Industry - Process Engineer (TFC)</td>
 <td>🇬🇧 Abingdon, Oxfordshire, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/ukatomicenergyauthority/744000165696840"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>UK Atomic Energy Authority</strong></td>
 <td>Year in Industry - Fusion Technology</td>
 <td>🇬🇧 Rotherham, Yorkshire, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/ukatomicenergyauthority/744000165697999"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>UK Atomic Energy Authority</strong></td>
 <td>Year in Industry Student - Process Engineering</td>
 <td>🇬🇧 Abingdon, Oxfordshire, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/ukatomicenergyauthority/744000165697869"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>UK Atomic Energy Authority</strong></td>
 <td>Year in Industry Student - Mechanical Engineer (IED)</td>
 <td>🇬🇧 Abingdon, Oxfordshire, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/ukatomicenergyauthority/744000165697559"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>UK Atomic Energy Authority</strong></td>
 <td>Year in Industry - Mechanical (Robotics)</td>
 <td>🇬🇧 Abingdon, Oxfordshire, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/ukatomicenergyauthority/744000165695441"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>UK Atomic Energy Authority</strong></td>
 <td>Year in Industry - Process Engineering (IED)</td>
 <td>🇬🇧 Abingdon, Oxfordshire, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/ukatomicenergyauthority/744000165697309"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>UK Atomic Energy Authority</strong></td>
 <td>Year in Industry - R&amp;D Engineer</td>
 <td>🇬🇧 Abingdon, Oxfordshire, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/ukatomicenergyauthority/744000165697170"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>UK Atomic Energy Authority</strong></td>
 <td>Year in Industry - Engineering Analysis (IED)</td>
 <td>🇬🇧 Abingdon, Oxfordshire, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/ukatomicenergyauthority/744000165697060"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>Keyrock</strong></td>
 <td>DeFi Quant Trader Intern (Credit) - London</td>
 <td>🇬🇧 London</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/Keyrock/959a9226-816b-4894-80e6-feaa79018d03"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>7d</td>
+<td>8d</td>
 </tr>
 <tr>
 <td><strong>Keyrock</strong></td>
 <td>Innovation Quant Developer Intern (DeFi/Corporate Development) - London</td>
 <td>🇬🇧 London</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/Keyrock/99a38fdd-4250-42b9-a92b-5c0f48d563fd"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>7d</td>
+<td>8d</td>
 </tr>
 <tr>
 <td><strong>Keyrock</strong></td>
 <td>DeFi Quant Research Intern (Digital Assets Market Making) - Brussels</td>
 <td>🇬🇧 London</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/Keyrock/c29f8615-0846-4a81-83eb-56dc46522dd1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>7d</td>
+<td>8d</td>
 </tr>
 <tr>
 <td><strong>Ashfield MedComms</strong></td>
 <td>Medical Communications Graduate Scheme - allegro.DRIVE 🎓</td>
 <td>🇬🇧 Glasgow, Scotland</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/ashfieldmedcomms/jobs/8453945"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>7d</td>
+<td>8d</td>
 </tr>
 <tr>
 <td><strong>Inizio Medical</strong></td>
 <td>Medical Communications Graduate Scheme - allegro.DRIVE 🎓</td>
 <td>🇬🇧 Macclesfield, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/iniziomedical/jobs/8453944"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>7d</td>
+<td>8d</td>
 </tr>
 <tr>
 <td><strong>Inizio Medical</strong></td>
 <td>Medical Communications Graduate Scheme - allegro.DRIVE 🎓</td>
 <td>🇬🇧 Manchester, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/iniziomedical/jobs/8453943"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
-<td><strong>Teza Technologies</strong></td>
-<td>Teza 2027 "Quantitative Research" Internship</td>
-<td>🇬🇧 London</td>
-<td><div align="center"><a href="https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>9d</td>
+<td>8d</td>
 </tr>
 <tr>
 <td><strong>COKE</strong></td>
@@ -308,31 +322,10 @@
 <td>9d</td>
 </tr>
 <tr>
-<td><strong>Aptura</strong></td>
-<td>AI Operations Intern</td>
+<td><strong>Teza Technologies</strong></td>
+<td>Teza 2027 "Quantitative Research" Internship</td>
 <td>🇬🇧 London</td>
-<td><div align="center"><a href="https://jobs.ashbyhq.com/aptura/ebad3d70-496d-4e81-a790-8674b0e9d147"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>Human Rights Watch</strong></td>
-<td>Crisis, Conflict and Arms Division Intern</td>
-<td>🇬🇧 London, England, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/humanrightswatch/jobs/8970415002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>KnowBe4</strong></td>
-<td>Sales Development Representative Intern (Located in London)</td>
-<td>🇬🇧 London, England, United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/knowbe4/jobs/8968885002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Undergraduate Placement Year 2027 – Product Reliability Intern</td>
-<td>🇬🇧 Worcester, England, United Kingdom</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000165047429"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td><div align="center"><a href="https://jobs.ashbyhq.com/teza-technologies/97aa06da-19b6-4baf-b8e4-4cd3b7f229b8"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>10d</td>
 </tr>
 <tr>
@@ -343,17 +336,31 @@
 <td>10d</td>
 </tr>
 <tr>
-<td><strong>Wayve</strong></td>
-<td>Intern, FORGE</td>
-<td>🇬🇧 London, United Kingdom</td>
-<td><div align="center"><a href="https://jobs.ashbyhq.com/wayve/cc8748b7-4391-4a04-a302-75413ccd0ee1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td><strong>Aptura</strong></td>
+<td>AI Operations Intern</td>
+<td>🇬🇧 London</td>
+<td><div align="center"><a href="https://jobs.ashbyhq.com/aptura/ebad3d70-496d-4e81-a790-8674b0e9d147"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>11d</td>
 </tr>
 <tr>
-<td><strong>Rothesay Graduates</strong></td>
-<td>2027 Graduate Programme - Quantitative Credit Risk Trader 🎓</td>
-<td>🇬🇧 London</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/rothesaygraduates/jobs/8811239002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td><strong>Human Rights Watch</strong></td>
+<td>Crisis, Conflict and Arms Division Intern</td>
+<td>🇬🇧 London, England, United Kingdom</td>
+<td><div align="center"><a href="https://job-boards.greenhouse.io/humanrightswatch/jobs/8970415002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>11d</td>
+</tr>
+<tr>
+<td><strong>KnowBe4</strong></td>
+<td>Sales Development Representative Intern (Located in London)</td>
+<td>🇬🇧 London, England, United Kingdom</td>
+<td><div align="center"><a href="https://job-boards.greenhouse.io/knowbe4/jobs/8968885002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>11d</td>
+</tr>
+<tr>
+<td><strong>Bosch Group</strong></td>
+<td>Undergraduate Placement Year 2027 – Product Reliability Intern</td>
+<td>🇬🇧 Worcester, England, United Kingdom</td>
+<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000165047429"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>11d</td>
 </tr>
 <tr>
@@ -364,52 +371,52 @@
 <td>11d</td>
 </tr>
 <tr>
+<td><strong>Wayve</strong></td>
+<td>Intern, FORGE</td>
+<td>🇬🇧 London, United Kingdom</td>
+<td><div align="center"><a href="https://jobs.ashbyhq.com/wayve/cc8748b7-4391-4a04-a302-75413ccd0ee1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>12d</td>
+</tr>
+<tr>
+<td><strong>Rothesay Graduates</strong></td>
+<td>2027 Graduate Programme - Quantitative Credit Risk Trader 🎓</td>
+<td>🇬🇧 London</td>
+<td><div align="center"><a href="https://job-boards.greenhouse.io/rothesaygraduates/jobs/8811239002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>12d</td>
+</tr>
+<tr>
 <td><strong>MakiPeople</strong></td>
 <td>Assessment Science Intern</td>
 <td>🇬🇧 London</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/maki/9d8a5edf-bb5e-4ecd-a9dd-f9140e8800ba"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>12d</td>
+<td>13d</td>
 </tr>
 <tr>
 <td><strong>Engelhart</strong></td>
 <td>AI &amp; Agentic Platform Intern (AI &amp; software engineering sandwich placement year)</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/engelhart/jobs/8429849"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>12d</td>
+<td>13d</td>
 </tr>
 <tr>
 <td><strong>Engelhart</strong></td>
 <td>Application Support Intern (software engineering sandwich placement year)</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/engelhart/jobs/8429192"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>12d</td>
+<td>13d</td>
 </tr>
 <tr>
 <td><strong>Engelhart</strong></td>
 <td>People Analyst Intern (HR sandwich placement year)</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/engelhart/jobs/8416622"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>12d</td>
+<td>13d</td>
 </tr>
 <tr>
 <td><strong>Financial Times</strong></td>
 <td>Advertising Client Services Intern (12 months)</td>
 <td>🇬🇧 United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.eu.greenhouse.io/financialtimes33/jobs/5055025101"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>12d</td>
-</tr>
-<tr>
-<td><strong>Qube Research &amp; Technologies</strong></td>
-<td>2027 – Placement Year Internship, Networks Site Reliability Engineer</td>
-<td>🇬🇧 London</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964939002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
-</tr>
-<tr>
-<td><strong>Bosch Group</strong></td>
-<td>Undergraduate Placement Year 2027 – Product Management Intern</td>
-<td>🇬🇧 Worcester, England, United Kingdom</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164273439"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>13d</td>
 </tr>
 <tr>
@@ -420,38 +427,31 @@
 <td>13d</td>
 </tr>
 <tr>
+<td><strong>Qube Research &amp; Technologies</strong></td>
+<td>2027 – Placement Year Internship, Networks Site Reliability Engineer</td>
+<td>🇬🇧 London</td>
+<td><div align="center"><a href="https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964939002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>14d</td>
+</tr>
+<tr>
+<td><strong>Bosch Group</strong></td>
+<td>Undergraduate Placement Year 2027 – Product Management Intern</td>
+<td>🇬🇧 Worcester, England, United Kingdom</td>
+<td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164273439"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>14d</td>
+</tr>
+<tr>
 <td><strong>PQShield</strong></td>
 <td>Internship - Hardware Engineer (Placement Year 2027)</td>
 <td>🇬🇧 Oxford preferred</td>
 <td><div align="center"><a href="https://pqshield.com/careers/apply/5049819101?gh_jid=5049819101"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>17d</td>
+<td>18d</td>
 </tr>
 <tr>
 <td><strong>PQShield</strong></td>
 <td>Internship - Software Engineer (Placement Year 2027)</td>
 <td>🇬🇧 Oxford preferred</td>
 <td><div align="center"><a href="https://pqshield.com/careers/apply/5049820101?gh_jid=5049820101"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>17d</td>
-</tr>
-<tr>
-<td><strong>Aptura</strong></td>
-<td>LBS Winter Intern</td>
-<td>🇬🇧 London</td>
-<td><div align="center"><a href="https://jobs.ashbyhq.com/aptura/0c0de1af-340e-4442-a5c4-a82792771480"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>18d</td>
-</tr>
-<tr>
-<td><strong>Plural Strategy</strong></td>
-<td>Strategy Consulting Intern</td>
-<td>🇬🇧 London</td>
-<td><div align="center"><a href="https://www.pluralstrategy.com/job/?gh_jid=8209088003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>18d</td>
-</tr>
-<tr>
-<td><strong>PAI PARTNERS SAS</strong></td>
-<td>UK Investment Team internship / London / 6-months / January 2027</td>
-<td>🇬🇧 London, Greater London, United Kingdom</td>
-<td><div align="center"><a href="https://careers.paipartners.com/o/uk-investment-team-internship-london-6-months-january-2027"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>18d</td>
 </tr>
 <tr>
@@ -462,108 +462,115 @@
 <td>18d</td>
 </tr>
 <tr>
+<td><strong>Aptura</strong></td>
+<td>LBS Winter Intern</td>
+<td>🇬🇧 London</td>
+<td><div align="center"><a href="https://jobs.ashbyhq.com/aptura/0c0de1af-340e-4442-a5c4-a82792771480"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>19d</td>
+</tr>
+<tr>
+<td><strong>Plural Strategy</strong></td>
+<td>Strategy Consulting Intern</td>
+<td>🇬🇧 London</td>
+<td><div align="center"><a href="https://www.pluralstrategy.com/job/?gh_jid=8209088003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>19d</td>
+</tr>
+<tr>
+<td><strong>PAI PARTNERS SAS</strong></td>
+<td>UK Investment Team internship / London / 6-months / January 2027</td>
+<td>🇬🇧 London, Greater London, United Kingdom</td>
+<td><div align="center"><a href="https://careers.paipartners.com/o/uk-investment-team-internship-london-6-months-january-2027"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>19d</td>
+</tr>
+<tr>
 <td><strong>PA Consulting</strong></td>
 <td>2027 Summer Internship - Digital (Digital Trust &amp; Cyber Security) - London</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/paconsulting/744000163421819"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>19d</td>
+<td>20d</td>
 </tr>
 <tr>
 <td><strong>Mbarecruitingcra</strong></td>
 <td>Intern - Risk, Investigations &amp; Analytics practice (2027 Start)</td>
 <td>🇬🇧 London</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/mbarecruitingcra/jobs/8300719"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>20d</td>
+<td>21d</td>
 </tr>
 <tr>
 <td><strong>Upvest</strong></td>
 <td>UK Strategy Intern (f/m/d)</td>
 <td>🇬🇧 London</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/upvest/5b81800f-c504-4fd7-ba16-c6a3fa42b4f5"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>23d</td>
+<td>24d</td>
 </tr>
 <tr>
 <td><strong>Upvest</strong></td>
 <td>Compliance Analyst Intern (f/m/d)</td>
 <td>🇬🇧 London</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/upvest/b2698ee6-0ffa-46dd-8b61-207765c02160"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>23d</td>
+<td>24d</td>
 </tr>
 <tr>
 <td><strong>Join Our Talent Community</strong></td>
 <td>2027 London Software Engineering Internship</td>
 <td>🇬🇧 London, England, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/axontalentcommunity/jobs/8159006003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>23d</td>
+<td>24d</td>
 </tr>
 <tr>
 <td><strong>Method, a GlobalLogic company</strong></td>
 <td>Residency Internship Program - Data Design</td>
 <td>🇬🇧 London</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/method/jobs/8207621003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>23d</td>
+<td>24d</td>
 </tr>
 <tr>
 <td><strong>Method, a GlobalLogic company</strong></td>
 <td>Residency Internship Program - Product Management</td>
 <td>🇬🇧 London</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/method/jobs/8207611003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>23d</td>
-</tr>
-<tr>
-<td><strong>The Athletic Media Company</strong></td>
-<td>UK Newsroom Student Intern, Summer 2027 (London)</td>
-<td>🇬🇧 London</td>
-<td><div align="center"><a href="https://jobs.lever.co/theathletic/5f03b71f-6f2d-4767-9edb-368cf88a6f45"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>23d</td>
+<td>24d</td>
 </tr>
 <tr>
 <td><strong>Deliveroo</strong></td>
 <td>Software Engineering Summer Internship 2027 (London)</td>
 <td>🇬🇧 London, United Kingdom - Deliveroo</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/deliveroo/jobs/8398982"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>24d</td>
+<td>25d</td>
 </tr>
 <tr>
 <td><strong>Schonfeld</strong></td>
 <td>2027 PhD Quantitative Research Intern</td>
 <td>🇬🇧 London, England, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/schonfeld/jobs/8400915"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>24d</td>
+<td>25d</td>
 </tr>
 <tr>
 <td><strong>Egis Group</strong></td>
 <td>Intern Aviation Consultant</td>
 <td>🇬🇧 Farnborough, England, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/egisgroup/744000162545779"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>24d</td>
+<td>25d</td>
 </tr>
 <tr>
 <td><strong>SW Group</strong></td>
 <td>Graduate Programme, Private Client Tax - Guildford (Sept 2027) 🎓</td>
 <td>🇬🇧 Guildford, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/swgroup/744000162494329"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>24d</td>
+<td>25d</td>
 </tr>
 <tr>
 <td><strong>Trainline</strong></td>
 <td>Intern Engineer</td>
 <td>🇬🇧 London</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/trainline/b0174860-8a94-4bd3-a307-373eeab586dd"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>25d</td>
+<td>26d</td>
 </tr>
 <tr>
 <td><strong>Fanatics Collectibles</strong></td>
 <td>Summer 2027 Intern - Product Intern</td>
 <td>🇬🇧 London, England, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/fanaticscollectibles/jobs/4510585009"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>25d</td>
-</tr>
-<tr>
-<td><strong>Kanadevia Inova</strong></td>
-<td>Health, Safety &amp; Wellbeing Industrial Placement - Tees Valley</td>
-<td>🇬🇧 Middlesbrough, United Kingdom</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/kanadeviainova/744000162102538"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>26d</td>
 </tr>
 <tr>
@@ -574,564 +581,592 @@
 <td>26d</td>
 </tr>
 <tr>
+<td><strong>Kanadevia Inova</strong></td>
+<td>Health, Safety &amp; Wellbeing Industrial Placement - Tees Valley</td>
+<td>🇬🇧 Middlesbrough, United Kingdom</td>
+<td><div align="center"><a href="https://jobs.smartrecruiters.com/kanadeviainova/744000162102538"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>27d</td>
+</tr>
+<tr>
 <td><strong>FGS Global</strong></td>
 <td>2027 Graduate Programme - United Kingdom 🎓</td>
 <td>🇬🇧 London</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/fgsglobal/jobs/5263082007"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>27d</td>
+<td>28d</td>
 </tr>
 <tr>
 <td><strong>Rubrik Job Board</strong></td>
 <td>Sales Engineering Intern (London), Summer 2027</td>
 <td>🇬🇧 London, England, UK</td>
 <td><div align="center"><a href="https://www.rubrik.com/company/careers/departments/job.8351223?gh_jid=8351223"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>27d</td>
+<td>28d</td>
 </tr>
 <tr>
 <td><strong>Altera</strong></td>
 <td>Internship – FPGA Software Design Engineer</td>
 <td>🇬🇧 Marlow, Buckinghamshire, United Kingdom</td>
 <td><div align="center"><a href="https://altera.wd1.myworkdayjobs.com/Altera/job/Marlow-Buckinghamshire-United-Kingdom/Internship---FPGA-Software-Design-Engineer_R02749"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Altera</strong></td>
 <td>Internship – FPGA Hardware Design Engineer</td>
 <td>🇬🇧 Marlow, Buckinghamshire, United Kingdom</td>
 <td><div align="center"><a href="https://altera.wd1.myworkdayjobs.com/Altera/job/Marlow-Buckinghamshire-United-Kingdom/Internship---FPGA-Hardware-Design-Engineer_R02748"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Altera</strong></td>
 <td>High Level Synthesis (HLS) Compiler Engineer (Intern))</td>
 <td>🇬🇧 Marlow, Buckinghamshire, United Kingdom</td>
 <td><div align="center"><a href="https://altera.wd1.myworkdayjobs.com/Altera/job/Marlow-Buckinghamshire-United-Kingdom/High-Level-Synthesis--HLS--Compiler-Engineer--Intern--_R03313"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Brevanhoward</strong></td>
 <td>2027 Summer Internship Program – QIS, London</td>
 <td>🇬🇧 London</td>
 <td><div align="center"><a href="https://brevanhoward.wd3.myworkdayjobs.com/BH_ExternalCareers/job/London/XMLNAME-2027-Summer-Internship-Program---QIS--London_JR101633"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Brevanhoward</strong></td>
 <td>2027 Summer Internship Program - AI &amp; Quantitative Analyst, London</td>
 <td>🇬🇧 London</td>
 <td><div align="center"><a href="https://brevanhoward.wd3.myworkdayjobs.com/BH_ExternalCareers/job/London/AI---Quantitative-Analyst--London_JR101605"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Brevanhoward</strong></td>
 <td>2027 Summer Internship Program – Trading, London</td>
 <td>🇬🇧 London</td>
 <td><div align="center"><a href="https://brevanhoward.wd3.myworkdayjobs.com/BH_ExternalCareers/job/London/XMLNAME-2027-Summer-Internship-Program---Trading--London_JR101584"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Capstone</strong></td>
 <td>2027 Summer Policy &amp; Investment Internship - PATHWAY London</td>
 <td>🇬🇧 London</td>
 <td><div align="center"><a href="https://capstonedc.wd501.myworkdayjobs.com/Capstone/job/London/XMLNAME-2026-Summer-Policy---Investment-Internship---PATHWAY-London_JR100050"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Econicpartners</strong></td>
 <td>Intern – Summer 2027 – London</td>
 <td>🇬🇧 London</td>
 <td><div align="center"><a href="https://econicpartners.wd501.myworkdayjobs.com/econicpartnerscareers/job/London/Intern---Summer-2027---London_JR1063"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Expedia</strong></td>
 <td>Applied Science Intern - PhD - 2027 - London</td>
 <td>🇬🇧 UK - London</td>
 <td><div align="center"><a href="https://expedia.wd108.myworkdayjobs.com/private/job/UK---London/Applied-Science-Intern---PhD---2027---London_R-110737-2"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Expedia</strong></td>
 <td>Mobile Engineering Intern - 2027 - London</td>
 <td>🇬🇧 UK - London</td>
 <td><div align="center"><a href="https://expedia.wd108.myworkdayjobs.com/private/job/UK---London/Mobile-Engineering-Intern---2027---London_R-110545"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Expedia</strong></td>
 <td>Applied Science Intern - Masters - 2027 - London</td>
 <td>🇬🇧 UK - London</td>
 <td><div align="center"><a href="https://expedia.wd108.myworkdayjobs.com/private/job/UK---London/Applied-Science-Intern---Masters---2027---London_R-110540"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Fortrea</strong></td>
 <td>Strategic Pricing Intern (Leeds, United Kingdom)</td>
 <td>🇬🇧 Leeds</td>
 <td><div align="center"><a href="https://fortrea.wd1.myworkdayjobs.com/Fortrea/job/Leeds/Strategic-Pricing-Intern--Leeds--United-Kingdom-_266583"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Fortrea</strong></td>
 <td>Placement year - Business Development</td>
 <td>🇬🇧 Leeds</td>
 <td><div align="center"><a href="https://fortrea.wd1.myworkdayjobs.com/Fortrea/job/Leeds/Intern---Business-Development_266045"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Fortrea</strong></td>
 <td>Placement year - Contracts team</td>
 <td>🇬🇧 Leeds</td>
 <td><div align="center"><a href="https://fortrea.wd1.myworkdayjobs.com/Fortrea/job/Leeds/Intern---Contracts-team_266090"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Fortrea</strong></td>
 <td>University Student Internship - Pricing team</td>
 <td>🇬🇧 Leeds</td>
 <td><div align="center"><a href="https://fortrea.wd1.myworkdayjobs.com/Fortrea/job/Leeds/Intern---Pricing-team_266035"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Fortrea</strong></td>
 <td>University Student Internship – Global Proposals</td>
 <td>🇬🇧 Leeds</td>
 <td><div align="center"><a href="https://fortrea.wd1.myworkdayjobs.com/Fortrea/job/Leeds/University-Student-Internship---Global-Proposals_266046"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Fticonsulting</strong></td>
 <td>Summer Intern / Competition Practice / London</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/London-United-Kingdom/Summer-Intern---Competition-Practice---London_JR261342"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Fticonsulting</strong></td>
 <td>Intern / Energy Practice / London</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/London-United-Kingdom/Intern---Energy-Practice---London_JR261417"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Gresearch</strong></td>
 <td>Software Engineering Internship</td>
 <td>🇬🇧 London, UK</td>
 <td><div align="center"><a href="https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Software-Engineering-Intern_R3746"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Gresearch</strong></td>
 <td>Machine Learning Engineer Internship</td>
 <td>🇬🇧 London, UK</td>
 <td><div align="center"><a href="https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Machine-Learning-Engineer-Intern_R3773"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Gresearch</strong></td>
 <td>Natural Language Processing Internship</td>
 <td>🇬🇧 London, UK</td>
 <td><div align="center"><a href="https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Natural-Language-Processing-Internship_R3686"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Gresearch</strong></td>
 <td>Quant Research Internship</td>
 <td>🇬🇧 London, UK</td>
 <td><div align="center"><a href="https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Quant-Research-Internship_R3691"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Gresearch</strong></td>
 <td>Machine Learning Research Internship</td>
 <td>🇬🇧 London, UK</td>
 <td><div align="center"><a href="https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Machine-Learning-Research-Internship_R3682"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Gresearch</strong></td>
 <td>Data Science Internship</td>
 <td>🇬🇧 London, UK</td>
 <td><div align="center"><a href="https://gresearch.wd103.myworkdayjobs.com/G-Research/job/London-UK/Data-Science-Internship_R3679"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>NRF</strong></td>
 <td>Business &amp; Legal Operations Graduate Scheme 2027 🎓</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://nrf.wd3.myworkdayjobs.com/Graduates/job/London-United-Kingdom/Business---Legal-Operations-Graduate-Scheme-2027_R-4334"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Popmart</strong></td>
 <td>Office Administration Intern</td>
 <td>🇬🇧 London</td>
 <td><div align="center"><a href="https://popmart.wd102.myworkdayjobs.com/popmart/job/London/Office-Administration-Intern_JR101234"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Tencent</strong></td>
 <td>LLM &amp; Agent Research Intern</td>
 <td>🇬🇧 United Kingdom-London</td>
 <td><div align="center"><a href="https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/United-Kingdom-London/LLM---Agent-Research-Intern_R108285"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Tencent</strong></td>
 <td>Associate Account Representative, Intern</td>
 <td>🇬🇧 United Kingdom-London</td>
 <td><div align="center"><a href="https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/United-Kingdom-London/Associate-Account-Representative--Intern_R107662"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Tencent</strong></td>
 <td>LLM Agent Research Intern</td>
 <td>🇬🇧 United Kingdom-London</td>
 <td><div align="center"><a href="https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/United-Kingdom-London/LLM-Agent-Research-Intern_R108250-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Tencent</strong></td>
 <td>Project Management Intern</td>
 <td>🇬🇧 United Kingdom-London</td>
 <td><div align="center"><a href="https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/United-Kingdom-London/Project-Management-Intern--Gaming_R107659-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Tencent</strong></td>
 <td>Cyber Security Intern</td>
 <td>🇬🇧 United Kingdom-London</td>
 <td><div align="center"><a href="https://tencent.wd1.myworkdayjobs.com/Tencent_Careers/job/United-Kingdom-London/Cyber-Security-Intern_R108126"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Zekelman</strong></td>
 <td>Intern, Automation Engineer</td>
 <td>🇬🇧 Cambridge, OH</td>
 <td><div align="center"><a href="https://zekelman.wd12.myworkdayjobs.com/Careers/job/Cambridge-OH/Intern--Automation-Engineer_JR002792"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Zekelman</strong></td>
 <td>Intern, Finance and Analytics</td>
 <td>🇬🇧 Cambridge, OH</td>
 <td><div align="center"><a href="https://zekelman.wd12.myworkdayjobs.com/Careers/job/Cambridge-OH/Intern--Finance-and-Analytics_JR002784"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Wayve</strong></td>
 <td>Research Scientist Intern - GAIA World Models</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/wayve/a3a5deb2-b7d1-42d4-a5d6-adb3907cfe2a"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33d</td>
+<td>34d</td>
 </tr>
 <tr>
 <td><strong>Addepar</strong></td>
 <td>Data Projects Intern - Summer 2027</td>
 <td>🇬🇧 Edinburgh, UK</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/addepar1/jobs/8935678002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33d</td>
+<td>34d</td>
 </tr>
 <tr>
 <td><strong>Addepar</strong></td>
 <td>Portfolio Data Analyst Intern - Summer 2027</td>
 <td>🇬🇧 Edinburgh, UK</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/addepar1/jobs/8910310002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33d</td>
+<td>34d</td>
 </tr>
 <tr>
 <td><strong>Addepar</strong></td>
 <td>Software Engineering Intern - Summer 2027</td>
 <td>🇬🇧 Edinburgh, UK</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/addepar1/jobs/8927507002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33d</td>
+<td>34d</td>
 </tr>
 <tr>
 <td><strong>Bosch Group</strong></td>
 <td>Undergraduate Placement Year 2027 – HSE Intern</td>
 <td>🇬🇧 Worcester, England, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000160563241"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>34d</td>
+<td>35d</td>
 </tr>
 <tr>
 <td><strong>Reedsy</strong></td>
 <td>Growth Marketing Intern (Discovery) - Remote</td>
 <td>🇬🇧 United Kingdom</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/reedsy/5ae9e48e-1b22-431a-baac-1250b37de581"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>38d</td>
+<td>39d</td>
 </tr>
 <tr>
 <td><strong>Palantir Technologies</strong></td>
 <td>Software Engineer, Internship - Sovereign AI Systems</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.lever.co/palantir/40840cef-bbd7-4557-bb21-cbdcf4be616e"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>38d</td>
+<td>39d</td>
 </tr>
 <tr>
 <td><strong>TTP</strong></td>
 <td>Summer Internship – Chemical Engineering Consultant – 2027</td>
 <td>🇬🇧 Melbourn, England, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/ttp1/744000159824285"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>38d</td>
+<td>39d</td>
+</tr>
+<tr>
+<td><strong>Hasbro</strong></td>
+<td>2027 Summer Internships - Commercial - [LONDON, UK]</td>
+<td>🇬🇧 London, England, United Kingdom</td>
+<td><div align="center"><a href="https://job-boards.greenhouse.io/hasbro/jobs/4479105009"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>40d</td>
+</tr>
+<tr>
+<td><strong>Hasbro</strong></td>
+<td>2027 Summer Internships - Finance - [LONDON, UK]</td>
+<td>🇬🇧 London, England, United Kingdom</td>
+<td><div align="center"><a href="https://job-boards.greenhouse.io/hasbro/jobs/4476505009"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>40d</td>
+</tr>
+<tr>
+<td><strong>Hasbro</strong></td>
+<td>2027 Summer Internships - Marketing - [LONDON, UK]</td>
+<td>🇬🇧 London, England, United Kingdom</td>
+<td><div align="center"><a href="https://job-boards.greenhouse.io/hasbro/jobs/4476558009"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>40d</td>
 </tr>
 <tr>
 <td><strong>Wahed</strong></td>
 <td>Marketing Intern (iWaqf)</td>
 <td>🇬🇧 London</td>
 <td><div align="center"><a href="https://jobs.lever.co/wahed.com/6aaf0b41-98b4-472b-abff-52031e39ee58"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>39d</td>
+<td>40d</td>
 </tr>
 <tr>
 <td><strong>NBCUniversal</strong></td>
 <td>Product Management UX Intern (Hayu)</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/nbcuniversal3/744000159681142"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>39d</td>
+<td>40d</td>
 </tr>
 <tr>
 <td><strong>SW Group</strong></td>
 <td>Graduate Programme, Audit - Tunbridge Wells (Sept 2027) 🎓</td>
 <td>🇬🇧 Tunbridge Wells, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/swgroup/744000159621449"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>39d</td>
+<td>40d</td>
 </tr>
 <tr>
 <td><strong>SW Group</strong></td>
 <td>Internship Programme, Private Client Tax - Salisbury (July 2027)</td>
 <td>🇬🇧 Salisbury, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/swgroup/744000159424644"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>40d</td>
+<td>41d</td>
 </tr>
 <tr>
 <td><strong>Cambridge Consultants</strong></td>
 <td>AI Engineering Internship (2027 start)</td>
 <td>🇬🇧 United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4995820101"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>41d</td>
+<td>42d</td>
 </tr>
 <tr>
 <td><strong>Databricks</strong></td>
 <td>Software Engineer - New Grad (2027 Start) - London 🎓</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://databricks.com/company/careers/open-positions/job?gh_jid=8847747002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>41d</td>
+<td>42d</td>
 </tr>
 <tr>
 <td><strong>Qube Research &amp; Technologies</strong></td>
 <td>2027 - Internship, Business Data Analytics</td>
 <td>🇬🇧 London</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8926633002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>41d</td>
+<td>42d</td>
 </tr>
 <tr>
 <td><strong>Qube Research &amp; Technologies</strong></td>
 <td>2027 - Internship, HR Technology</td>
 <td>🇬🇧 London</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8926642002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>41d</td>
+<td>42d</td>
 </tr>
 <tr>
 <td><strong>Qube Research &amp; Technologies</strong></td>
 <td>2027 - Internship, Surveillance</td>
 <td>🇬🇧 London</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8926644002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>41d</td>
+<td>42d</td>
 </tr>
 <tr>
 <td><strong>Optiver - NeurIPS</strong></td>
 <td>Quantitative Research Internship 2028 – Expression of Interest</td>
 <td>🇬🇧 Amsterdam, North Holland, Netherlands; London, England, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/optiverneurips/jobs/8925004002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>44d</td>
+<td>45d</td>
 </tr>
 <tr>
 <td><strong>Talos</strong></td>
 <td>Software Engineer Intern, Infrastructure</td>
 <td>🇬🇧 London</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/Talos-Trading/f2a0aaa2-af88-4715-9f2d-8f61bd5e2935"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>45d</td>
+<td>46d</td>
 </tr>
 <tr>
 <td><strong>Talos</strong></td>
 <td>Software Engineer Intern, Trading</td>
 <td>🇬🇧 London</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/Talos-Trading/42cad756-c312-4142-a9b7-18ed76f61c5d"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>45d</td>
+<td>46d</td>
 </tr>
 <tr>
 <td><strong>Sierra</strong></td>
 <td>Software Engineer, Agent (New Grad 2027) 🎓</td>
 <td>🇬🇧 London</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/Sierra/d0e78ab0-92ac-4fec-a667-837fa371b1db"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>47d</td>
+<td>48d</td>
 </tr>
 <tr>
 <td><strong>Tudor Group</strong></td>
 <td>Summer Internship 2027</td>
 <td>🇬🇧 NYC; Stamford, Connecticut; London, Singapore</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/tudorgroup/jobs/8103095"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>47d</td>
+<td>48d</td>
 </tr>
 <tr>
 <td><strong>Gram Games</strong></td>
 <td>Production Intern</td>
 <td>🇬🇧 London, UK</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/gramgamescareers/jobs/6231861004"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>52d</td>
+<td>53d</td>
 </tr>
 <tr>
 <td><strong>Zynga</strong></td>
 <td>Production Intern - Gram Games</td>
 <td>🇬🇧 London, UK</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/zyngacareers/jobs/6227960004"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>52d</td>
+<td>53d</td>
 </tr>
 <tr>
 <td><strong>PA Consulting</strong></td>
 <td>2027 Industrial Placement - Consulting (People &amp; Change) - Belfast</td>
 <td>🇬🇧 Belfast, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/paconsulting/744000157086279"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>52d</td>
+<td>53d</td>
 </tr>
 <tr>
 <td><strong>PA Consulting</strong></td>
 <td>2027 Industrial Placement - Consulting (Delivery) - Belfast</td>
 <td>🇬🇧 Belfast, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/paconsulting/744000157052508"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>52d</td>
+<td>53d</td>
 </tr>
 <tr>
 <td><strong>PA Consulting</strong></td>
 <td>2027 Industrial Placement - Consulting (Business Design &amp; Transformation) - Bristol</td>
 <td>🇬🇧 Bristol, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/paconsulting/744000157052178"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>52d</td>
+<td>53d</td>
 </tr>
 <tr>
 <td><strong>QUANTUM MOTION TECHNOLOGIES LIMITED</strong></td>
 <td>Quantum Theory Internship Programme 2027</td>
 <td>🇬🇧 London, UK</td>
 <td><div align="center"><a href="https://quantummotion.jobs.personio.com/job/2853487"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>53d</td>
+<td>54d</td>
 </tr>
 <tr>
 <td><strong>Sierra</strong></td>
 <td>Software Engineer Intern, Agent (London 2027)</td>
 <td>🇬🇧 London</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/Sierra/7af8aa4e-ba84-49ba-bc53-19358f4564ff"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>54d</td>
+<td>55d</td>
 </tr>
 <tr>
 <td><strong>Graphcore</strong></td>
 <td>AI Technology PhD Research Internship</td>
 <td>🇬🇧 Bristol, UK; Cambridge, UK; London, UK</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/graphcore/jobs/8894738002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>54d</td>
+<td>55d</td>
 </tr>
 <tr>
 <td><strong>Graphcore Early Careers</strong></td>
 <td>AI Technology PhD Research Internship</td>
 <td>🇬🇧 Bristol, UK; Cambridge, UK; London, UK</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/graphcore-early-careers/jobs/8901885002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>54d</td>
+<td>55d</td>
 </tr>
 <tr>
 <td><strong>PA Consulting</strong></td>
 <td>2027 Summer Internship - Communication Networks - London</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/paconsulting/744000156558702"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>54d</td>
+<td>55d</td>
 </tr>
 <tr>
 <td><strong>PA Consulting</strong></td>
 <td>2027 Summer Internship - Intellectual Property Analyst - Cambridge</td>
 <td>🇬🇧 Melbourn, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/paconsulting/744000156514630"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>54d</td>
+<td>55d</td>
 </tr>
 <tr>
 <td><strong>Graviton Research Capital LLP</strong></td>
 <td>Quantitative Researcher PhD - 2027 Internship</td>
 <td>🇬🇧 Amsterdam, North Holland, Netherlands; London, England, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/gravitonresearchcapital/jobs/8899671002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>55d</td>
+<td>56d</td>
 </tr>
 <tr>
 <td><strong>Palantir Technologies</strong></td>
 <td>Software Engineer, Internship - Query Engines</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.lever.co/palantir/3e59369e-1392-42f2-8d03-86648e87e963"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>55d</td>
+<td>56d</td>
 </tr>
 <tr>
 <td><strong>Palantir Technologies</strong></td>
 <td>Software Engineer, New Grad - Query Engines 🎓</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.lever.co/palantir/0f7d1e01-1f74-4786-944d-910208d390fa"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>55d</td>
+<td>56d</td>
 </tr>
 <tr>
 <td><strong>Wayve</strong></td>
 <td>Research Scientist Intern - Reward Models &amp; Reinforcement Learning</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/wayve/05c6e89d-7e3f-4674-a0ba-ba3e151441fc"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>59d</td>
+<td>2mo</td>
 </tr>
 <tr>
 <td><strong>A.N. Publishing</strong></td>
 <td>Film Writer-At-Large Journalist (Internship)</td>
 <td>🇬🇧 London, England, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/anpublishing1/744000155657659"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>59d</td>
+<td>2mo</td>
 </tr>
 <tr>
 <td><strong>SAP</strong></td>
 <td>Communications Associate – SAP UK Intern (13 Month Placement)</td>
 <td>🇬🇧 Feltham, England, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000155754760"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>59d</td>
+<td>2mo</td>
 </tr>
 <tr>
 <td><strong>SAP</strong></td>
 <td>Legal Associate - SAP UK Intern (13 Month Placement)</td>
 <td>🇬🇧 Feltham, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000155747669"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>59d</td>
+<td>2mo</td>
 </tr>
 <tr>
 <td><strong>SAP</strong></td>
 <td>Technical Associate - SAP UK Intern (13 Month Placement)</td>
 <td>🇬🇧 Belfast, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000155746249"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>59d</td>
+<td>2mo</td>
 </tr>
 <tr>
 <td><strong>SAP</strong></td>
 <td>Business Associate – SAP UK Intern (13 Month Placement)</td>
 <td>🇬🇧 Feltham, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000155744931"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>59d</td>
+<td>2mo</td>
 </tr>
 <tr>
 <td><strong>SAP</strong></td>
 <td>Business Operations Associate – SAP UK Intern (13 Month Placement)</td>
 <td>🇬🇧 Feltham, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000155745349"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>59d</td>
+<td>2mo</td>
 </tr>
 <tr>
 <td><strong>SAP</strong></td>
 <td>Creative Associate – SAP UK Intern (13 Month Placement)</td>
 <td>🇬🇧 Feltham, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000155743264"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>59d</td>
+<td>2mo</td>
 </tr>
 <tr>
 <td><strong>SAP</strong></td>
 <td>Marketing Associate - SAP UK Intern (13 Month Placement)</td>
 <td>🇬🇧 Feltham, United Kingdom</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000155741209"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>59d</td>
+<td>2mo</td>
 </tr>
 <tr>
 <td><strong>Capstone Investment Advisors</strong></td>
@@ -1208,13 +1243,6 @@
 <td>Software Engineering Internship - Healthcare (2027 start)</td>
 <td>🇬🇧 United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4971704101"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
-<td><strong>Staged</strong></td>
-<td>Private Equity – Global Impact – 2027 Off Cycle Intern</td>
-<td>🇬🇧 London, England, United Kingdom</td>
-<td><div align="center"><a href="https://www.kkr.com/careers/student-careers/student-career-opportunities/post?gh_jid=6213029004"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>2mo</td>
 </tr>
 <tr>
@@ -1428,13 +1456,6 @@
 <td>2mo</td>
 </tr>
 <tr>
-<td><strong>Cambridge Consultants</strong></td>
-<td>RF Engineering Internship, Defence &amp; Security - Summer Placement (2027 start)</td>
-<td>🇬🇧 United Kingdom</td>
-<td><div align="center"><a href="https://job-boards.eu.greenhouse.io/cambridgeconsultantslimited/jobs/4995790101"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
-</tr>
-<tr>
 <td><strong>Callosum</strong></td>
 <td>Expression of Interest - Internships</td>
 <td>🇬🇧 London</td>
@@ -1488,7 +1509,7 @@
 <td>Internships at Hypersonica</td>
 <td>🇬🇧 London</td>
 <td><div align="center"><a href="https://jobs.lever.co/hypersonica-prod/87887653-5a73-44c0-8cdc-7b68ad784a59"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
+<td>3mo</td>
 </tr>
 <tr>
 <td><strong>Fanvue</strong></td>
@@ -1659,10 +1680,24 @@
 <td>3mo</td>
 </tr>
 <tr>
+<td><strong>Marshall Wace Internship Programmes</strong></td>
+<td>Quant Research Intern - London - 2027</td>
+<td>🇬🇧 London</td>
+<td><div align="center"><a href="https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8772688002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>3mo</td>
+</tr>
+<tr>
 <td><strong>Tower Research Capital</strong></td>
 <td>Quantitative Trader/Researcher Graduate Programme 2027 🎓</td>
 <td>🇬🇧 London</td>
 <td><div align="center"><a href="https://www.tower-research.com/open-positions/?gh_jid=8037824"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>3mo</td>
+</tr>
+<tr>
+<td><strong>Stripe</strong></td>
+<td>Software Engineer, Intern</td>
+<td>🇬🇧 London</td>
+<td><div align="center"><a href="https://stripe.com/jobs/search?gh_jid=8130867"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>3mo</td>
 </tr>
 <tr>
@@ -1792,11 +1827,25 @@
 <td>5mo</td>
 </tr>
 <tr>
+<td><strong>Marshall Wace Internship Programmes</strong></td>
+<td>Technology Intern - London - 2027</td>
+<td>🇬🇧 London</td>
+<td><div align="center"><a href="https://job-boards.greenhouse.io/mwinternshipprogram/jobs/8598324002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>5mo</td>
+</tr>
+<tr>
+<td><strong>Trade Republic</strong></td>
+<td>Working Student - Corporate IT &amp; Operations (London/Berlin) 💼</td>
+<td>🇬🇧 Berlin; London</td>
+<td><div align="center"><a href="https://traderepublic.com/en-de/about?jobId=7781222003&gh_jid=7781222003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>5mo</td>
+</tr>
+<tr>
 <td><strong>Outpost Technologies</strong></td>
 <td>Technical Marketing Intern (Analytics, Research &amp; Automation)</td>
 <td>🇬🇧 London</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/outpostnow/6f63d0c8-c332-498f-ac69-08c305f5a9ee"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5mo</td>
+<td>6mo</td>
 </tr>
 <tr>
 <td><strong>Verkada</strong></td>
@@ -1894,35 +1943,35 @@
 <td>Community Intern (Reedsy Learning) - Remote</td>
 <td>🇬🇧 United Kingdom</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/reedsy/06a14334-8cd5-4204-8692-3789ff9bdd44"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>15mo</td>
+<td>16mo</td>
 </tr>
 <tr>
 <td><strong>Reedsy</strong></td>
 <td>Talent Acquisition Intern - Remote Europe</td>
 <td>🇬🇧 United Kingdom</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/reedsy/addb548d-69b5-4d6f-a8fe-e8e7b3453d4f"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>15mo</td>
+<td>16mo</td>
 </tr>
 <tr>
 <td><strong>Reedsy</strong></td>
 <td>Growth Marketing Intern - Remote</td>
 <td>🇬🇧 United Kingdom</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/reedsy/d5782c4c-0f9a-43a1-8666-2331dcfc317c"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>15mo</td>
+<td>16mo</td>
 </tr>
 <tr>
 <td><strong>Reedsy</strong></td>
 <td>Content Marketing Intern - Remote</td>
 <td>🇬🇧 United Kingdom</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/reedsy/5c83076a-45f3-4aab-bc19-841ac0aefb9c"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>15mo</td>
+<td>16mo</td>
 </tr>
 <tr>
 <td><strong>Reedsy</strong></td>
 <td>Customer Happiness Intern - Remote</td>
 <td>🇬🇧 United Kingdom</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/reedsy/de732b71-4806-45b9-9a1f-17fea68949d1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>15mo</td>
+<td>16mo</td>
 </tr>
 <tr>
 <td><strong>Palantir Technologies</strong></td>
@@ -1960,7 +2009,7 @@
 <td>19mo</td>
 </tr>
 <tr>
-<td><strong>United Media</strong></td>
+<td><strong>SetSales</strong></td>
 <td>Graduate Program (MBA Graduate) 🎓</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/6500272003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
@@ -1981,98 +2030,98 @@
 <td>28mo</td>
 </tr>
 <tr>
-<td><strong>United Media</strong></td>
+<td><strong>SetSales</strong></td>
 <td>Business Analyst Internship at CFO Insights</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5924538003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>33mo</td>
 </tr>
 <tr>
-<td><strong>United Media</strong></td>
+<td><strong>SetSales</strong></td>
 <td>Entrepreneur in Residence Internship at CFO Insights</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5924557003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>33mo</td>
 </tr>
 <tr>
-<td><strong>United Media</strong></td>
+<td><strong>SetSales</strong></td>
 <td>Global Business Operations Internship at CFO Insights</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5924587003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>33mo</td>
 </tr>
 <tr>
-<td><strong>United Media</strong></td>
+<td><strong>SetSales</strong></td>
 <td>Global Consulting Internship at CFO Insights</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5934509003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>33mo</td>
 </tr>
 <tr>
-<td><strong>United Media</strong></td>
+<td><strong>SetSales</strong></td>
 <td>Global Internship Program at CFO Insights</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5934522003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>33mo</td>
 </tr>
 <tr>
-<td><strong>United Media</strong></td>
+<td><strong>SetSales</strong></td>
 <td>Management Consulting Internship at CFO Insights</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5924761003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>33mo</td>
 </tr>
 <tr>
-<td><strong>United Media</strong></td>
+<td><strong>SetSales</strong></td>
 <td>Marketing Internship at CFO Insights</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5924777003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>33mo</td>
 </tr>
 <tr>
-<td><strong>United Media</strong></td>
+<td><strong>SetSales</strong></td>
 <td>Project Management Internship at CFO Insights</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5924810003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>33mo</td>
 </tr>
 <tr>
-<td><strong>United Media</strong></td>
+<td><strong>SetSales</strong></td>
 <td>Sales Internship at CFO Insights</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/cfoinsights/jobs/5924829003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>33mo</td>
 </tr>
 <tr>
-<td><strong>United Media</strong></td>
+<td><strong>SetSales</strong></td>
 <td>Business Analyst Internship at HRTechX</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5934462003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>33mo</td>
 </tr>
 <tr>
-<td><strong>United Media</strong></td>
+<td><strong>SetSales</strong></td>
 <td>Entrepreneur in Residence Internship at HRTechX</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5924567003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>33mo</td>
 </tr>
 <tr>
-<td><strong>United Media</strong></td>
+<td><strong>SetSales</strong></td>
 <td>Global Business Operations Internship at HRTechX</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5924588003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>33mo</td>
 </tr>
 <tr>
-<td><strong>United Media</strong></td>
+<td><strong>SetSales</strong></td>
 <td>Global Consulting Internship at HRTechX</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5924619003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>33mo</td>
 </tr>
 <tr>
-<td><strong>United Media</strong></td>
+<td><strong>SetSales</strong></td>
 <td>Global Internship Program at HRTechX</td>
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/hrtechx/jobs/5924740003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
@@ -2174,7 +2223,7 @@
 <td>Design Intern</td>
 <td>🇬🇧 London</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/prophet/jobs/4297897005"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36mo</td>
+<td>37mo</td>
 </tr>
 <tr>
 <td><strong>Squarepoint Capital</strong></td>
@@ -2240,6 +2289,41 @@
 <td>50mo</td>
 </tr>
 <tr>
+<td><strong>Our Group</strong></td>
+<td>Customer Success Internship at FirstMind (UK)</td>
+<td>🇬🇧 London, United Kingdom</td>
+<td><div align="center"><a href="https://job-boards.greenhouse.io/ourgroup/jobs/5382901003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>50mo</td>
+</tr>
+<tr>
+<td><strong>Our Group</strong></td>
+<td>Internship at FirstMind (UK)</td>
+<td>🇬🇧 London, United Kingdom</td>
+<td><div align="center"><a href="https://job-boards.greenhouse.io/ourgroup/jobs/5382923003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>50mo</td>
+</tr>
+<tr>
+<td><strong>Our Group</strong></td>
+<td>Marketing Internship at FirstMind (UK)</td>
+<td>🇬🇧 London, United Kingdom</td>
+<td><div align="center"><a href="https://job-boards.greenhouse.io/ourgroup/jobs/5382953003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>50mo</td>
+</tr>
+<tr>
+<td><strong>Our Group</strong></td>
+<td>Product Internship at FirstMind (UK)</td>
+<td>🇬🇧 London, United Kingdom</td>
+<td><div align="center"><a href="https://job-boards.greenhouse.io/ourgroup/jobs/5382969003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>50mo</td>
+</tr>
+<tr>
+<td><strong>Our Group</strong></td>
+<td>Sales Internship at FirstMind (UK)</td>
+<td>🇬🇧 London, United Kingdom</td>
+<td><div align="center"><a href="https://job-boards.greenhouse.io/ourgroup/jobs/5382982003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>50mo</td>
+</tr>
+<tr>
 <td><strong>FirstMind</strong></td>
 <td>Sales Graduate Programme at FirstMind 🎓</td>
 <td>🇬🇧 London, United Kingdom</td>
@@ -2252,6 +2336,13 @@
 <td>🇬🇧 London, United Kingdom</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/firstmind/jobs/5380178003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>50mo</td>
+</tr>
+<tr>
+<td><strong>Quadrature Capital</strong></td>
+<td>Internships</td>
+<td>🇬🇧 London, New York</td>
+<td><div align="center"><a href="https://job-boards.greenhouse.io/quadraturecapital/jobs/4255974"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>55mo</td>
 </tr>
 <tr>
 <td><strong>Palantir Technologies</strong></td>
@@ -2296,8 +2387,8 @@
 <td>95mo</td>
 </tr>
 <tr>
-<td><strong>United Media</strong></td>
-<td colspan="4">↳ 171 more roles at United Media (newest 15 shown above)</td>
+<td><strong>SetSales</strong></td>
+<td colspan="4">↳ 140 more roles at SetSales (newest 15 shown above)</td>
 </tr>
 <tr>
 <td><strong>NBCUniversal</strong></td>
@@ -2305,7 +2396,7 @@
 </tr>
 <tr>
 <td><strong>Cambridge Consultants</strong></td>
-<td colspan="4">↳ 6 more roles at Cambridge Consultants (newest 15 shown above)</td>
+<td colspan="4">↳ 7 more roles at Cambridge Consultants (newest 15 shown above)</td>
 </tr>
 </tbody>
 </table>
