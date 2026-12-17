@@ -18,126 +18,126 @@
 <td>2027 Intern - Funds (Dublin)</td>
 <td>🇮🇪 Dublin, Ireland</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/krollbondratingagency/jobs/8986063002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>1d</td>
+<td>2d</td>
 </tr>
 <tr>
-<td>🆕 <strong>Krollbondratingagency</strong></td>
+<td><strong>Krollbondratingagency</strong></td>
 <td>2027 Intern - Corporate Assessment (Dublin)</td>
 <td>🇮🇪 Dublin, Ireland</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/krollbondratingagency/jobs/8985179002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2d</td>
+<td>3d</td>
 </tr>
 <tr>
-<td>🆕 <strong>Match Group</strong></td>
+<td><strong>Match Group</strong></td>
 <td>Social Media Marketing Intern - EMEA</td>
 <td>🇮🇪 Dublin, Ireland</td>
 <td><div align="center"><a href="https://jobs.lever.co/matchgroup/babf2275-665c-4a65-9bd6-b096befb9d2a"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2d</td>
+<td>3d</td>
 </tr>
 <tr>
 <td><strong>Krollbondratingagency</strong></td>
 <td>2027 Intern - Corporates / Project Finance &amp; Infrastructure (Dublin)</td>
 <td>🇮🇪 Dublin, Ireland</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/krollbondratingagency/jobs/8972133002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5d</td>
+<td>6d</td>
 </tr>
 <tr>
 <td><strong>Krollbondratingagency</strong></td>
 <td>2027 Intern - Finance (Dublin)</td>
 <td>🇮🇪 Dublin, Ireland</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/krollbondratingagency/jobs/8965530002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5d</td>
+<td>6d</td>
 </tr>
 <tr>
 <td><strong>Krollbondratingagency</strong></td>
 <td>2027 Intern - Financial Institutions (Dublin)</td>
 <td>🇮🇪 Dublin, Ireland</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/krollbondratingagency/jobs/8972138002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5d</td>
+<td>6d</td>
 </tr>
 <tr>
 <td><strong>Lgtcp</strong></td>
 <td>Graduate Programme - Private Market Operations 🎓</td>
 <td>🇮🇪 Dublin, Ireland</td>
 <td><div align="center"><a href="https://lgtcp.wd502.myworkdayjobs.com/lgtcpcurrentvacancies/job/Dublin-Ireland/Graduate-Programme---Private-Market-Operations_JR2040-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
+<td>14d</td>
 </tr>
 <tr>
 <td><strong>Whippy</strong></td>
 <td>Forward Deployed Engineer – Intern</td>
 <td>🇮🇪 Dublin, Ireland</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/whippy/58ae891a-e3d5-41c0-940c-2b3e1ca63435"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>Salesforce</strong></td>
 <td>Commercial Graduate Program - Sales Path - Danish Speaking Market 🎓</td>
 <td>🇮🇪 Ireland - Dublin</td>
 <td><div align="center"><a href="https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Commercial-Graduate-Rotation-Program---Commercial-Path---Danish-Market_JR362645-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>Salesforce</strong></td>
 <td>Commercial Graduate Program - Sales Path - Dutch Speaking Market 🎓</td>
 <td>🇮🇪 Ireland - Dublin</td>
 <td><div align="center"><a href="https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Commercial-Graduate-Rotation-Program---Commercial-Path---BNL-Dutch-Speaking-Market_JR363186-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>Salesforce</strong></td>
 <td>Commercial Graduate Program - Sales Path - Hebrew Market 🎓</td>
 <td>🇮🇪 Ireland - Dublin</td>
 <td><div align="center"><a href="https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/Ireland---Dublin/Commercial-Graduate-Program---Sales-Path---Hebrew-Market_JR363315-2"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>Slrconsulting</strong></td>
 <td>Intern Position - EIA and Water</td>
 <td>🇮🇪 Dublin, Ireland</td>
 <td><div align="center"><a href="https://slrconsulting.wd103.myworkdayjobs.com/SLRCareers/job/Dublin-Ireland/Intern-Position---EIA-and-Water_JR102586"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>Dillon Eustace LLP - Dublin</strong></td>
 <td>Summer Intern</td>
 <td>🇮🇪 Dublin</td>
 <td><div align="center"><a href="https://dilloneustace.jobs.personio.com/job/2883375"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36d</td>
+<td>37d</td>
 </tr>
 <tr>
 <td><strong>SW Group</strong></td>
 <td>Graduate Programme, Accountancy - Cork (Sept 2027) 🎓</td>
 <td>🇮🇪 Cork, Ireland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/swgroup/744000158562930"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>48d</td>
+<td>49d</td>
 </tr>
 <tr>
 <td><strong>SW Group</strong></td>
 <td>Graduate Programme, Audit - Cork (Sept 2027) 🎓</td>
 <td>🇮🇪 Cork, Ireland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/swgroup/744000158564429"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>48d</td>
+<td>49d</td>
 </tr>
 <tr>
 <td><strong>SW Group</strong></td>
 <td>Graduate Programme, Audit - Dublin (Sept 2027) 🎓</td>
 <td>🇮🇪 Dublin, Ireland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/swgroup/744000158564080"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>48d</td>
+<td>49d</td>
 </tr>
 <tr>
 <td><strong>PA Consulting</strong></td>
 <td>2027 Industrial Placement - Industrial Designer - Bray (Ireland)</td>
 <td>🇮🇪 Bray, Ireland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/paconsulting/744000157848021"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>51d</td>
+<td>52d</td>
 </tr>
 <tr>
 <td><strong>MDB General Referrals</strong></td>
 <td>2027 - Summer Software Engineer Intern, Dublin</td>
 <td>🇮🇪 Dublin</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/mdbgeneralreferrals/jobs/8303225"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>54d</td>
+<td>55d</td>
 </tr>
 <tr>
 <td><strong>Pinterest</strong></td>
@@ -158,7 +158,7 @@
 <td>2027 Internship - Software Engineer</td>
 <td>🇮🇪 Dublin, Ireland</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/virtu/jobs/8551566002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4mo</td>
+<td>5mo</td>
 </tr>
 </tbody>
 </table>

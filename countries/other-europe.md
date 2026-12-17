@@ -18,1918 +18,1918 @@
 <td>Taste The Future - Quality Internship (m/f/d)</td>
 <td>🇪🇺 Wroclaw, Poland</td>
 <td><div align="center"><a href="https://mdlz.wd3.myworkdayjobs.com/External/job/Wroclaw-Poland/Taste-The-Future---Quality-Internship--m-f-d-_R-183360-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>0d</td>
+<td>1d</td>
 </tr>
 <tr>
 <td>🆕 <strong>MDLZ</strong></td>
 <td>Taste the Future - Category Planning Intern - Lisbon, Portugal</td>
 <td>🇪🇺 Lisbon, Portugal</td>
 <td><div align="center"><a href="https://mdlz.wd3.myworkdayjobs.com/External/job/Lisbon-Portugal/Taste-the-Future---Category-Planning-Intern---Lisbon--Portugal_R-182381"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>0d</td>
+<td>1d</td>
 </tr>
 <tr>
 <td>🆕 <strong>Doctolib</strong></td>
 <td>Sales Enablement Intern (x/f/m) - Milan</td>
 <td>🇪🇺 Milan</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/doctolib/062257db-d287-47d5-a27a-aa1ccae2dd47"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>1d</td>
+<td>2d</td>
 </tr>
 <tr>
 <td>🆕 <strong>Suvoda</strong></td>
 <td>Customer Care Internship - 2nd Shift - Remote</td>
 <td>🇪🇺 Bucharest, Romania</td>
 <td><div align="center"><a href="https://www.suvoda.com/careers/job-openings?gh_jid=8982768002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>1d</td>
+<td>2d</td>
 </tr>
 <tr>
 <td>🆕 <strong>Aethos</strong></td>
 <td>Kitchen Intern</td>
 <td>🇪🇺 Aethos Milan</td>
 <td><div align="center"><a href="https://jobs.lever.co/aethoshotels/3d522418-ba2a-4c8c-b533-f623254f9c2b"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>1d</td>
+<td>2d</td>
 </tr>
 <tr>
 <td>🆕 <strong>Emma – The Sleep Company</strong></td>
 <td>Growth Strategy Intern</td>
 <td>🇪🇺 Lisbon</td>
 <td><div align="center"><a href="https://jobs.lever.co/emma-sleep/1ca2513d-2c6a-40c1-ae9e-c24358cc7174"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>1d</td>
+<td>2d</td>
 </tr>
 <tr>
 <td>🆕 <strong>AccorHotel</strong></td>
 <td>Guest Relations Intern H/F/X - Septembre 2027</td>
 <td>🇪🇺 Brussels, Brussels, Belgium</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/accorhotel/744000167220679"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>1d</td>
+<td>2d</td>
 </tr>
 <tr>
 <td>🆕 <strong>Bosch Group</strong></td>
 <td>Extracurricular Internship / Learning Services – Course Administration &amp; Event Management (f/m/div.)</td>
 <td>🇪🇺 Lisboa, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000167207569"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>1d</td>
+<td>2d</td>
 </tr>
 <tr>
 <td>🆕 <strong>DO &amp; CO</strong></td>
 <td>Industrial Design Intern</td>
 <td>🇪🇺 Vienna, Vienna, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/doco1/744000167199290"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>1d</td>
+<td>2d</td>
 </tr>
 <tr>
 <td>🆕 <strong>Red Bull</strong></td>
 <td>Internship Project- and Portfoliomanagement</td>
 <td>🇪🇺 Elsbethen, Salzburg, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/redbull/744000167244049"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>1d</td>
+<td>2d</td>
 </tr>
 <tr>
 <td>🆕 <strong>Rhe</strong></td>
 <td>Ocean Export Operations Intern</td>
 <td>🇪🇺 San Bonifacio, Italy</td>
 <td><div align="center"><a href="https://rhe.wd3.myworkdayjobs.com/R1111/job/San-Bonifacio-Italy/Ocean-Export-Operations-Intern_JR128109"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>1d</td>
+<td>2d</td>
 </tr>
 <tr>
-<td>🆕 <strong>Snowflake</strong></td>
+<td><strong>Snowflake</strong></td>
 <td>Applied AI Intern - Warsaw 2027</td>
 <td>🇪🇺 PL-Warsaw-Lixa C</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/snowflake/cffe3bcc-9a6c-41ef-b35c-379be6966fb9"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2d</td>
+<td>3d</td>
 </tr>
 <tr>
-<td>🆕 <strong>Universe</strong></td>
+<td><strong>Universe</strong></td>
 <td>Digital Marketing Internship</td>
 <td>🇪🇺 Warsaw</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/universe/2985e61a-5f61-4123-ab4b-9e759c50997d"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2d</td>
+<td>3d</td>
 </tr>
 <tr>
-<td>🆕 <strong>BESIX</strong></td>
+<td><strong>BESIX</strong></td>
 <td>Internship Technical Office Engineer / Site Superintendent (Belgium)</td>
 <td>🇪🇺 Brussels, Brussels, Belgium</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/besix/744000166966916"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2d</td>
+<td>3d</td>
 </tr>
 <tr>
-<td>🆕 <strong>Bosch Group</strong></td>
+<td><strong>Bosch Group</strong></td>
 <td>Internship Opportunities at Bosch Belgium / Home Comfort</td>
 <td>🇪🇺 Mechelen, Vlaanderen, Belgium</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000166938161"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2d</td>
+<td>3d</td>
 </tr>
 <tr>
-<td>🆕 <strong>Bosch Group</strong></td>
+<td><strong>Bosch Group</strong></td>
 <td>Internship Opportunities at Bosch Belgium / Brussels</td>
 <td>🇪🇺 Bruxelles, Bruxelles, Belgium</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000166911832"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2d</td>
+<td>3d</td>
 </tr>
 <tr>
-<td>🆕 <strong>Bosch Group</strong></td>
+<td><strong>Bosch Group</strong></td>
 <td>Praktikum Internationales Projektmanagement &amp; Industrialisierung (w/m/div.) ab Februar 2027</td>
 <td>🇪🇺 Hallein, Salzburg, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000166880945"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2d</td>
+<td>3d</td>
 </tr>
 <tr>
-<td>🆕 <strong>SAP</strong></td>
+<td><strong>SAP</strong></td>
 <td>SAP iXp Intern - Cash Collections with German (limited, part-time)</td>
 <td>🇪🇺 Prague, Praha 5, Czechia</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000167017054"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2d</td>
+<td>3d</td>
 </tr>
 <tr>
-<td>🆕 <strong>SOCOTEC</strong></td>
+<td><strong>SOCOTEC</strong></td>
 <td>BE - Stagiaire en recrutement</td>
 <td>🇪🇺 Liège, Région Wallonne, Belgium</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/socotec/744000166969349"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2d</td>
+<td>3d</td>
 </tr>
 <tr>
-<td>🆕 <strong>Wabtec</strong></td>
+<td><strong>Wabtec</strong></td>
 <td>Praktikum im Bereich Lagerlogistik (m/w/d)</td>
 <td>🇪🇺 St. Marienkirchen, UA, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/wabtec/3743990017420736"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2d</td>
+<td>3d</td>
 </tr>
 <tr>
-<td>🆕 <strong>Wabtec</strong></td>
+<td><strong>Wabtec</strong></td>
 <td>Praktikum im Bereich Produktion (m/w/d)</td>
 <td>🇪🇺 St. Marienkirchen, UA, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/wabtec/3743990017420396"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2d</td>
+<td>3d</td>
 </tr>
 <tr>
-<td>🆕 <strong>Wabtec</strong></td>
+<td><strong>Wabtec</strong></td>
 <td>Praktikum im Bereich Produktentwicklung (m/w/d)</td>
 <td>🇪🇺 St. Marienkirchen, UA, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/wabtec/3743990017420296"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2d</td>
+<td>3d</td>
 </tr>
 <tr>
 <td><strong>CEG</strong></td>
 <td>MBA Graduate Program - Samlino Group 🎓</td>
 <td>🇪🇺 Lisbon, Portugal</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/ceg/jobs/8233698003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td><strong>CEG</strong></td>
 <td>Technology Graduate Program - Samlino Group 🎓</td>
 <td>🇪🇺 Lisbon, Portugal</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/ceg/jobs/8233691003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td><strong>ComparaJá</strong></td>
 <td>Graduate Program, Finance - ComparaJá 🎓</td>
 <td>🇪🇺 Lisbon, Portugal</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/comparaja/jobs/8233758003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td><strong>ComparaJá</strong></td>
 <td>Graduate Program, Management - ComparaJá 🎓</td>
 <td>🇪🇺 Lisbon, Portugal</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/comparaja/jobs/8233757003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td><strong>ComparaJá</strong></td>
 <td>Graduate Program, Operations - ComparaJá 🎓</td>
 <td>🇪🇺 Lisbon, Portugal</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/comparaja/jobs/8233756003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td><strong>ComparaJá</strong></td>
 <td>Graduate Program, Product - ComparaJá 🎓</td>
 <td>🇪🇺 Lisbon, Portugal</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/comparaja/jobs/8233755003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td><strong>ComparaJá</strong></td>
 <td>MBA Graduate Program - ComparaJa 🎓</td>
 <td>🇪🇺 Lisbon, Portugal</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/comparaja/jobs/8233729003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td><strong>Fticonsulting</strong></td>
 <td>ET 2027 /Intern, Strategic Communications</td>
 <td>🇪🇺 Brussels, Belgium</td>
 <td><div align="center"><a href="https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareersPrivate/job/Brussels-Belgium/ET-2027--Intern--Strategic-Communications_JR260893"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4d</td>
+<td>5d</td>
 </tr>
 <tr>
 <td><strong>GEHC</strong></td>
 <td>Quality Assurance Engineering Intern</td>
 <td>🇪🇺 HUN02-01-Budapest-Vaci Greens C</td>
 <td><div align="center"><a href="https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/HUN02-01-Budapest-Vaci-Greens-C/Quality-Assurance-Engineering-Intern_R4050570-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4d</td>
+<td>5d</td>
 </tr>
 <tr>
 <td><strong>Grayling</strong></td>
 <td>Researcher (Intern)</td>
 <td>🇪🇺 Brussels</td>
 <td><div align="center"><a href="https://grayling.com/job-details/?gh_jid=5075007101"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5d</td>
+<td>6d</td>
 </tr>
 <tr>
 <td><strong>MBIO</strong></td>
 <td>Backend Engineer Internship (f/m/x)</td>
 <td>🇪🇺 Hybrid, Lisboa, Portugal</td>
 <td><div align="center"><a href="https://mbio.recruitee.com/o/backend-engineer-internship-fmx-3"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5d</td>
+<td>6d</td>
 </tr>
 <tr>
 <td><strong>Bosch Group</strong></td>
 <td>Extracurricular Internship: Sustainability Management in Purchasing (f/m/div.)</td>
 <td>🇪🇺 Aveiro, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000166621297"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5d</td>
+<td>6d</td>
 </tr>
 <tr>
 <td><strong>Red Bull</strong></td>
 <td>Internship Portfolio Management Finance</td>
 <td>🇪🇺 Elsbethen, Salzburg, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/redbull/744000166607939"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5d</td>
+<td>6d</td>
 </tr>
 <tr>
 <td><strong>Renesas Electronics</strong></td>
 <td>Intern Validation Engineer</td>
 <td>🇪🇺 Catania, Italy</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/renesaselectronics/744000166642639"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5d</td>
+<td>6d</td>
 </tr>
 <tr>
 <td><strong>MDLZ</strong></td>
 <td>Taste the Future - Junior Planning and Fulfillment Specialist Intern - Capriata D'Orba, Italy</td>
 <td>🇪🇺 Capriata D'Orba, Italy</td>
 <td><div align="center"><a href="https://mdlz.wd3.myworkdayjobs.com/External/job/Capriata-DOrba-Italy/Taste-the-Future---Junior-Planning-and-Fulfillment-Specialist-Intern---Capriata-D-Orba--Italy_R-181757"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5d</td>
+<td>6d</td>
 </tr>
 <tr>
 <td><strong>Pernod Ricard</strong></td>
 <td>Trade Marketing Intern – Off Trade Channel</td>
 <td>🇪🇺 Milan</td>
 <td><div align="center"><a href="https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Milan/Trade-Marketing-Intern---Off-Trade-Channel_JR-055872-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5d</td>
+<td>6d</td>
 </tr>
 <tr>
 <td><strong>Procter &amp; Gamble</strong></td>
 <td>Analytics &amp; Insights Internship - Cat. Protette (L. 68/99)</td>
 <td>🇪🇺 ROME GENERAL OFFICE</td>
 <td><div align="center"><a href="https://pg.wd5.myworkdayjobs.com/1000/job/ROME-GENERAL-OFFICE/Analytics---Insights-Internship---Cat-Protette--L-68-99-_R000164542"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5d</td>
+<td>6d</td>
 </tr>
 <tr>
 <td><strong>Procter &amp; Gamble</strong></td>
 <td>Analytics &amp; Insights Internship</td>
 <td>🇪🇺 ROME GENERAL OFFICE</td>
 <td><div align="center"><a href="https://pg.wd5.myworkdayjobs.com/1000/job/ROME-GENERAL-OFFICE/Analytics---Insights-Internship_R000164536"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5d</td>
+<td>6d</td>
 </tr>
 <tr>
 <td><strong>Procter &amp; Gamble</strong></td>
 <td>Marketing Technologist Internship - Cat. Protette (L. 68/99)</td>
 <td>🇪🇺 ROME GENERAL OFFICE</td>
 <td><div align="center"><a href="https://pg.wd5.myworkdayjobs.com/1000/job/ROME-GENERAL-OFFICE/Marketing-Technologist-Internship---Cat-Protette--L-68-99-_R000164540"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5d</td>
+<td>6d</td>
 </tr>
 <tr>
 <td><strong>Procter &amp; Gamble</strong></td>
 <td>Marketing Technologist Internship</td>
 <td>🇪🇺 ROME GENERAL OFFICE</td>
 <td><div align="center"><a href="https://pg.wd5.myworkdayjobs.com/1000/job/ROME-GENERAL-OFFICE/Marketing-Technologist-Internship_R000164538"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5d</td>
+<td>6d</td>
 </tr>
 <tr>
 <td><strong>Slrconsulting</strong></td>
 <td>Global Growth Internship</td>
 <td>🇪🇺 Belgium</td>
 <td><div align="center"><a href="https://slrconsulting.wd103.myworkdayjobs.com/SLRCareers/job/Belgium/Global-Growth-Internship_JR102920"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5d</td>
+<td>6d</td>
 </tr>
 <tr>
 <td><strong>Asana</strong></td>
 <td>Software Engineer Intern</td>
 <td>🇪🇺 Warsaw</td>
 <td><div align="center"><a href="https://www.asana.com/jobs/apply/8443383?gh_jid=8443383"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>Bybit</strong></td>
 <td>EU Legal Intern</td>
 <td>🇪🇺 Vienna, Austria</td>
 <td><div align="center"><a href="https://job-boards.eu.greenhouse.io/bybit/jobs/5073257101"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>Aethos</strong></td>
 <td>Marketing Intern - Aethos Milan</td>
 <td>🇪🇺 Aethos Milan</td>
 <td><div align="center"><a href="https://jobs.lever.co/aethoshotels/0536e63b-02f8-44fd-bcda-c70d427c15bd"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>Bosch Group</strong></td>
 <td>Praktikum Qualitätsmanagement Abgasnachbehandlung (w/m/div.) ab Februar 2027</td>
 <td>🇪🇺 Hallein, Salzburg, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000166467890"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>Bosch Group</strong></td>
 <td>Sales Support Internship</td>
 <td>🇪🇺 Torino, Piemonte, Italy</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000166448719"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>Bosch Group</strong></td>
 <td>Praktikum Hardware Erprobungsdatenverwaltung (w/m/div.)</td>
 <td>🇪🇺 Wien, Wien, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000166387321"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>Clifford Chance</strong></td>
 <td>Legal Intern / Trainee lawyer – Financial Regulation</td>
 <td>🇪🇺 Luxembourg, Luxembourg</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/cliffordchance/744000166429679"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>Deloitte</strong></td>
 <td>Praktikant:in (all genders) Tax Academy Frühjahr 2027 / Schwerpunkt Rechtswissenschaften</td>
 <td>🇪🇺 Graz, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/deloitteat/744000166391631"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>REWE International Dienstleistungsgesellschaft m.b.H</strong></td>
 <td>Praktikant:in Communication Management / Ja! Natürlich , BILLA Bio, Vegavita</td>
 <td>🇪🇺 Wiener Neudorf, Niederösterreich, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/reweinternationaldienstleistungsgesellschaftmbh/744000166390799"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>Syngenta Group</strong></td>
 <td>Employer Brand Campaigns &amp; Paid Media Intern</td>
 <td>🇪🇺 Budapest, Hungary</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/syngentagroup/744000166446879"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>Wavestone</strong></td>
 <td>EU Account – Business Development Intern (End study internship - 6 months)</td>
 <td>🇪🇺 Leudelange, Esch-sur-Alzette, Luxembourg</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000166416170"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>Wavestone</strong></td>
 <td>Internship Wavestone Luxembourg - Cybersecurity &amp; Artificial Intelligence Consulting</td>
 <td>🇪🇺 Leideleng, Distrikt Luxemburg, Luxembourg</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000166418879"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>GE Vernova Executive</strong></td>
 <td>Reporting Intern</td>
 <td>🇪🇺 Budapest HU 26</td>
 <td><div align="center"><a href="https://gevernova.wd5.myworkdayjobs.com/Only_Confidential_Executive_Recruiting/job/Budapest-HU-26/Reporting-Intern_R5060943-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>Gevernova</strong></td>
 <td>Reporting Intern</td>
 <td>🇪🇺 Budapest HU 26</td>
 <td><div align="center"><a href="https://gevernova.wd5.myworkdayjobs.com/Vernova_ExternalSite/job/Budapest-HU-26/Reporting-Intern_R5060943-2"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>Emma – The Sleep Company</strong></td>
 <td>Production Quality Intern</td>
 <td>🇪🇺 Lisbon</td>
 <td><div align="center"><a href="https://jobs.lever.co/emma-sleep/51d3bb29-da70-4611-84a6-afe1e88d859c"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>7d</td>
+<td>8d</td>
 </tr>
 <tr>
 <td><strong>Zocks</strong></td>
 <td>Receptionist / Office Assistant Intern (fixed-term)</td>
 <td>🇪🇺 Budapest</td>
 <td><div align="center"><a href="https://jobs.lever.co/zocks/36b51275-5d64-4ae8-81b5-dbf85c3099cf"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>7d</td>
+<td>8d</td>
 </tr>
 <tr>
 <td><strong>Anton Paar</strong></td>
 <td>Summer Internship (f/m/x) – Your Opportunity for Summer 2027</td>
 <td>🇪🇺 Graz, Styria, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/antonpaar1/744000166125465"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>7d</td>
+<td>8d</td>
 </tr>
 <tr>
 <td><strong>Bertelsmann</strong></td>
 <td>Internship Treasury Transformation (m/f)</td>
 <td>🇪🇺 Luxembourg, Luxembourg</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/bertelsmann-jobs/744000166207389"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>7d</td>
+<td>8d</td>
 </tr>
 <tr>
 <td><strong>SAP</strong></td>
 <td>SAP iXp Intern - Technical Support Operations Intern</td>
 <td>🇪🇺 Budapest, Hungary</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000166225259"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>7d</td>
+<td>8d</td>
 </tr>
 <tr>
 <td><strong>Bayer</strong></td>
 <td>Legal Support Intern</td>
 <td>🇪🇺 Gdansk, Poland</td>
 <td><div align="center"><a href="https://bayer.wd103.myworkdayjobs.com/Bayer_External_Career_Site/job/Gdansk-Poland/Legal-Support-Intern_JR10002389"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>7d</td>
+<td>8d</td>
 </tr>
 <tr>
 <td><strong>Roche</strong></td>
 <td>Travel &amp; Expense Compliance Intern - Polish speaking</td>
 <td>🇪🇺 Budapest</td>
 <td><div align="center"><a href="https://roche.wd3.myworkdayjobs.com/roche-ext/job/Budapest/Travel---Expense-Compliance-Intern---Polish-speaking_202612-131425-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>7d</td>
+<td>8d</td>
 </tr>
 <tr>
 <td><strong>Unhcr</strong></td>
 <td>Durable Solutions Intern</td>
 <td>🇪🇺 Rome, Italy</td>
 <td><div align="center"><a href="https://unhcr.wd3.myworkdayjobs.com/External/job/Rome-Italy/Durable-Solutions-Intern_JR2670008-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>7d</td>
+<td>8d</td>
 </tr>
 <tr>
 <td><strong>DataCamp</strong></td>
 <td>Social Media Growth Intern (Part-time)</td>
 <td>🇪🇺 Leuven, Belgium</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/datacamp/jobs/8462566"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>8d</td>
+<td>9d</td>
 </tr>
 <tr>
 <td><strong>JYSK</strong></td>
 <td>stagiaire stock</td>
 <td>🇪🇺 saint-georges-sur-meuse, Belgium</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/jysk/744000165922594"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>8d</td>
+<td>9d</td>
 </tr>
 <tr>
 <td><strong>TRIGO</strong></td>
 <td>Automotive Quality Department Intern (Chinese Speaking)</td>
 <td>🇪🇺 Budapest, Hungary</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/trigo/744000165925354"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>8d</td>
+<td>9d</td>
 </tr>
 <tr>
 <td><strong>Sony Music Entertainment Belgium</strong></td>
 <td>Digital Creative intern</td>
 <td>🇪🇺 Brussels</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/sonymusiccareersbelgium/jobs/8937355002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>9d</td>
+<td>10d</td>
 </tr>
 <tr>
 <td><strong>Emma – The Sleep Company</strong></td>
 <td>Production Excellence Intern</td>
 <td>🇪🇺 Lisbon</td>
 <td><div align="center"><a href="https://jobs.lever.co/emma-sleep/5310c9de-b6b3-4159-868f-c9cced81b2ff"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>9d</td>
+<td>10d</td>
 </tr>
 <tr>
 <td><strong>Eurofins</strong></td>
 <td>6-month Internship - Compensation &amp; Benefits</td>
 <td>🇪🇺 Brussels, Brussels, Belgium</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/eurofins/744000165694379"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>9d</td>
+<td>10d</td>
 </tr>
 <tr>
 <td><strong>Red Bull</strong></td>
 <td>Working Student Manufacturing 💼</td>
 <td>🇪🇺 Elsbethen, Salzburg, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/redbull/744000165753497"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>9d</td>
+<td>10d</td>
 </tr>
 <tr>
 <td><strong>Red Bull</strong></td>
 <td>Internship Manufacturing</td>
 <td>🇪🇺 Elsbethen, Salzburg, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/redbull/744000165742979"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>9d</td>
+<td>10d</td>
 </tr>
 <tr>
 <td><strong>SAP</strong></td>
 <td>SAP iXP - Sales Intern (limited contract)</td>
 <td>🇪🇺 Budapest, Hungary</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000165711570"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>9d</td>
+<td>10d</td>
 </tr>
 <tr>
 <td><strong>Keyrock</strong></td>
 <td>Innovation Quant Developer Intern (DeFi/Corporate Development) - Brussels</td>
 <td>🇪🇺 Brussels</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/Keyrock/d2d0a311-b102-4fda-b537-1a8e926b55c7"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
+<td>11d</td>
 </tr>
 <tr>
 <td><strong>Keyrock</strong></td>
 <td>DeFi Quant Trader Intern (Credit) - Brussels</td>
 <td>🇪🇺 Brussels</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/Keyrock/6b46ce15-7e6b-4213-9eb4-41cc64577e24"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
+<td>11d</td>
 </tr>
 <tr>
 <td><strong>Keyrock</strong></td>
 <td>DeFi Quant Research Intern (Digital Assets Market Making) - Brussels</td>
 <td>🇪🇺 Brussels</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/Keyrock/4cae20e0-f315-4ccb-aa8e-df0e87969313"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
+<td>11d</td>
 </tr>
 <tr>
 <td><strong>Keyrock</strong></td>
 <td>Quantitative Analyst Intern (Digital Assets Market Making - HFT) - Brussels</td>
 <td>🇪🇺 Brussels</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/Keyrock/2665c2ed-9131-46d9-9a05-564e7a719d33"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
+<td>11d</td>
 </tr>
 <tr>
 <td><strong>Richemont</strong></td>
 <td>Retail Experience &amp; Admin Praktikum</td>
 <td>🇪🇺 VIENNA</td>
 <td><div align="center"><a href="https://richemont.wd3.myworkdayjobs.com/Richemont/job/VIENNA/Retail-Experience---Admin-Praktikum_JR136633-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
+<td>11d</td>
 </tr>
 <tr>
 <td><strong>Johnson &amp; Johnson</strong></td>
 <td>Summer Intern - AI/ML</td>
 <td>🇪🇺 Prague, Czechia</td>
 <td><div align="center"><a href="https://jj.wd5.myworkdayjobs.com/JJ/job/Prague-Czechia/Summer-Intern---AI-ML_R-114730"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>11d</td>
+<td>12d</td>
 </tr>
 <tr>
 <td><strong>Johnson &amp; Johnson</strong></td>
 <td>Summer Intern - AI/ML</td>
 <td>🇪🇺 Beerse, Antwerp, Belgium</td>
 <td><div align="center"><a href="https://jj.wd5.myworkdayjobs.com/JJ/job/Beerse-Antwerp-Belgium/Summer-Intern---AI-ML_R-114728"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>11d</td>
+<td>12d</td>
 </tr>
 <tr>
 <td><strong>Kenvue</strong></td>
 <td>Technical Operations Intern</td>
 <td>🇪🇺 Europe/Middle East/Africa, Italy, Lazio, Rome</td>
 <td><div align="center"><a href="https://kenvue.wd5.myworkdayjobs.com/kenvue/job/EuropeMiddle-EastAfrica-Italy-Lazio-Rome/Technical-Operations-Intern_2607049656W"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>11d</td>
+<td>12d</td>
 </tr>
 <tr>
 <td><strong>AccorHotel</strong></td>
 <td>Stagiaire Assistant Chef de projets Events (H/F/NB) Conventionné Q1 2027 4 mois minimum</td>
 <td>🇪🇺 Luxembourg, Luxembourg, Luxembourg</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/accorhotel/744000165234881"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>12d</td>
+<td>13d</td>
 </tr>
 <tr>
 <td><strong>Bosch Group</strong></td>
 <td>Training and Marketing Internship</td>
 <td>🇪🇺 Milano, Lombardia, Italy</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000165209579"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>12d</td>
+<td>13d</td>
 </tr>
 <tr>
 <td><strong>Max Mara Fashion Group</strong></td>
 <td>Legal Back Office Specialist - INTERNSHIP</td>
 <td>🇪🇺 Reggio Emilia, Emilia-Romagna, Italy</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/maxmarafashiongroup/744000165192059"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>12d</td>
+<td>13d</td>
 </tr>
 <tr>
 <td><strong>Johnson &amp; Johnson</strong></td>
 <td>Summer Intern - Statistics &amp; Decision Sciences</td>
 <td>🇪🇺 Beerse, Antwerp, Belgium</td>
 <td><div align="center"><a href="https://jj.wd5.myworkdayjobs.com/JJ/job/Beerse-Antwerp-Belgium/Summer-Intern---Statistics---Decision-Sciences_R-114529"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>12d</td>
+<td>13d</td>
 </tr>
 <tr>
 <td><strong>Johnson &amp; Johnson</strong></td>
 <td>Summer Intern - Statistics &amp; Decision Sciences</td>
 <td>🇪🇺 Prague, Czechia</td>
 <td><div align="center"><a href="https://jj.wd5.myworkdayjobs.com/JJ/job/Prague-Czechia/Summer-Intern---Statistics---Decision-Sciences_R-114531-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>12d</td>
+<td>13d</td>
 </tr>
 <tr>
 <td><strong>Richemont</strong></td>
 <td>Stage 02/2027 - Stagiaire Qualité Service Après-Ventes</td>
 <td>🇪🇺 BRUSSELS</td>
 <td><div align="center"><a href="https://richemont.wd3.myworkdayjobs.com/Richemont/job/BRUSSELS/Stage-10-2026---Stagiaire-Qualit-Service-Aprs-Ventes_JR133507"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>12d</td>
+<td>13d</td>
 </tr>
 <tr>
 <td><strong>Richemont</strong></td>
 <td>Stage 01/2027 - Stagiaire Presse</td>
 <td>🇪🇺 BRUSSELS</td>
 <td><div align="center"><a href="https://richemont.wd3.myworkdayjobs.com/Richemont/job/BRUSSELS/Stage-01-2027---Stagiaire-Presse_JR134843"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>12d</td>
+<td>13d</td>
 </tr>
 <tr>
 <td><strong>Whitecase</strong></td>
 <td>Tax Legal Intern – 6-Month Internship (2028)</td>
 <td>🇪🇺 Luxembourg</td>
 <td><div align="center"><a href="https://whitecase.wd1.myworkdayjobs.com/external/job/Luxembourg/Tax-Legal-Intern---6-Month-Internship_JR103429"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>12d</td>
+<td>13d</td>
 </tr>
 <tr>
 <td><strong>Doctolib</strong></td>
 <td>Product Marketing &amp; UX/UI Intern (x/f/m) - Milan</td>
 <td>🇪🇺 Milan</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/doctolib/476f15c8-a4a8-4696-9205-70701e3fa22f"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
+<td>14d</td>
 </tr>
 <tr>
 <td><strong>Doctolib</strong></td>
 <td>Marketplace Operations Intern (x/f/m)</td>
 <td>🇪🇺 Milan</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/doctolib/c2ef8ded-5efb-44d2-b289-3efd69aeee3d"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
+<td>14d</td>
 </tr>
 <tr>
 <td><strong>AccorCorpo</strong></td>
 <td>Go-to-Market Storytelling &amp; Creative Intern (F/M/X)</td>
 <td>🇪🇺 Warsaw, Masovian Voivodeship, Poland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/accorcorpo/744000165101191"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
+<td>14d</td>
 </tr>
 <tr>
 <td><strong>Bosch Group</strong></td>
 <td>Praktikum Digitalisierung von Geschäftsprozessen (w/m/div.) ab Februar 2027</td>
 <td>🇪🇺 Hallein, Salzburg, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164981239"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
+<td>14d</td>
 </tr>
 <tr>
 <td><strong>Delivery Hero</strong></td>
 <td>Intern Sales Top Accounts North Portugal</td>
 <td>🇪🇺 Porto, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/deliveryhero/744000165086369"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
+<td>14d</td>
 </tr>
 <tr>
 <td><strong>Red Bull</strong></td>
 <td>Internship Master Data &amp; Process Development</td>
 <td>🇪🇺 Elsbethen, Salzburg, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/redbull/744000164986525"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
+<td>14d</td>
 </tr>
 <tr>
 <td><strong>SIXT</strong></td>
 <td>Intern Accounts Receivable (m/f/d) - French speaker</td>
 <td>🇪🇺 Lisbon, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000165003939"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
+<td>14d</td>
 </tr>
 <tr>
 <td><strong>TRIGO</strong></td>
 <td>Business Support Intern (Kínai nyelvtudással)</td>
 <td>🇪🇺 Budapest, Hungary</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/trigo/744000165060143"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
+<td>14d</td>
 </tr>
 <tr>
 <td><strong>Bayer</strong></td>
 <td>Product Quality Complaints Intern</td>
 <td>🇪🇺 Gdansk, Poland</td>
 <td><div align="center"><a href="https://bayer.wd103.myworkdayjobs.com/Bayer_External_Career_Site/job/Gdansk-Poland/Product-Quality-Complaints-Intern_JR10001860"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
+<td>14d</td>
 </tr>
 <tr>
 <td><strong>Procter &amp; Gamble</strong></td>
 <td>Innovative Supply Chain Internship</td>
 <td>🇪🇺 ATHENS DC</td>
 <td><div align="center"><a href="https://pg.wd5.myworkdayjobs.com/1000/job/ATHENS-DC/Innovative-Supply-Chain-Internship_R000159680"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
+<td>14d</td>
 </tr>
 <tr>
 <td><strong>Richemont</strong></td>
 <td>Internship 01/2027 - Retail Operations &amp; Logistic Intern</td>
 <td>🇪🇺 BRUSSELS</td>
 <td><div align="center"><a href="https://richemont.wd3.myworkdayjobs.com/broadbean_external/job/BRUSSELS/Internship-01-2027---Retail-Operations---Logistic-Intern_JR136704"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
+<td>14d</td>
 </tr>
 <tr>
 <td><strong>Roche</strong></td>
 <td>Strategic Talent Acquisition Intern - Hungarian speaking, German advantage</td>
 <td>🇪🇺 Budapest</td>
 <td><div align="center"><a href="https://roche.wd3.myworkdayjobs.com/roche-ext/job/Budapest/Strategic-Talent-Acquisition-Intern---Hungarian-speaking--German-advantage_202610-127252-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
+<td>14d</td>
 </tr>
 <tr>
 <td><strong>MioDottore</strong></td>
 <td>Contract Quality Intern</td>
 <td>🇪🇺 Rome</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/miodottore/6b989574-ed66-4839-86dd-be912b9ec150"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>14d</td>
+<td>15d</td>
 </tr>
 <tr>
 <td><strong>Graphcore</strong></td>
 <td>Cloud Software Engineering Intern</td>
 <td>🇪🇺 Gdańsk, Pomeranian Voivodeship, Poland</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/graphcore/jobs/8959826002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>14d</td>
+<td>15d</td>
 </tr>
 <tr>
 <td><strong>Graphcore Early Careers</strong></td>
 <td>Cloud Software Engineering Intern</td>
 <td>🇪🇺 Gdańsk, Pomeranian Voivodeship, Poland</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/graphcore-early-careers/jobs/8959824002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>14d</td>
+<td>15d</td>
 </tr>
 <tr>
 <td><strong>Bosch Group</strong></td>
 <td>Extracurricular Internship: Eletronics Reliability Testing (f/m/div.)</td>
 <td>🇪🇺 Aveiro, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164790809"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>14d</td>
+<td>15d</td>
 </tr>
 <tr>
 <td><strong>Bosch Group</strong></td>
 <td>Praktikum in der technischen Projektleitung (w/m/div.) ab Februar 2027</td>
 <td>🇪🇺 Hallein, Salzburg, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164741149"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>14d</td>
+<td>15d</td>
 </tr>
 <tr>
 <td><strong>Red Bull</strong></td>
 <td>Internship Automation Solutions</td>
 <td>🇪🇺 Elsbethen, Salzburg, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/redbull/744000164796879"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>14d</td>
+<td>15d</td>
 </tr>
 <tr>
 <td><strong>Red Bull</strong></td>
 <td>Internship Transactional Data &amp; Process Development</td>
 <td>🇪🇺 Elsbethen, Salzburg, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/redbull/744000164750379"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>14d</td>
+<td>15d</td>
 </tr>
 <tr>
 <td><strong>Lummustechnology</strong></td>
 <td>Technical Internship</td>
 <td>🇪🇺 Brno - Czech Republic</td>
 <td><div align="center"><a href="https://lummustechnology.wd501.myworkdayjobs.com/LummusTechnology/job/Brno---Czech-Republic/Technical-Internship_JR100321"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>14d</td>
+<td>15d</td>
 </tr>
 <tr>
 <td><strong>Bitpanda</strong></td>
 <td>Intern, Engineering</td>
 <td>🇪🇺 Vienna, Vienna, Austria</td>
 <td><div align="center"><a href="https://job-boards.eu.greenhouse.io/bitpanda/jobs/5055922101"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>15d</td>
+<td>16d</td>
 </tr>
 <tr>
 <td><strong>Bosch Group</strong></td>
 <td>Technical Sales Internship</td>
 <td>🇪🇺 Torino, Piemonte, Italy</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164525060"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>15d</td>
+<td>16d</td>
 </tr>
 <tr>
 <td><strong>Continental</strong></td>
 <td>Praktikant Buchhaltung (m/w/d) - ab 20 Wochenstunden</td>
 <td>🇪🇺 Wiener Neudorf, Niederösterreich, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/continental/744000164537860"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>15d</td>
+<td>16d</td>
 </tr>
 <tr>
 <td><strong>Deloitte</strong></td>
 <td>Audit Internship mit Start im Herbst 2027 / Salzburg</td>
 <td>🇪🇺 Salzburg, Salzburg, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/deloitteat/744000164498964"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>15d</td>
+<td>16d</td>
 </tr>
 <tr>
 <td><strong>Deloitte</strong></td>
 <td>Audit Internship mit Start im Herbst 2027 / Linz</td>
 <td>🇪🇺 Linz, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/deloitteat/744000164499850"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>15d</td>
+<td>16d</td>
 </tr>
 <tr>
 <td><strong>REWE International Dienstleistungsgesellschaft m.b.H</strong></td>
 <td>Praktikant:in - Market Research (Ab Mai 2027)</td>
 <td>🇪🇺 Wiener Neudorf, Niederösterreich, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/reweinternationaldienstleistungsgesellschaftmbh/744000164523279"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>15d</td>
+<td>16d</td>
 </tr>
 <tr>
 <td><strong>Richemont</strong></td>
 <td>Internship 01/2027 - Global Client Experience</td>
 <td>🇪🇺 BRUSSELS</td>
 <td><div align="center"><a href="https://richemont.wd3.myworkdayjobs.com/broadbean_external/job/BRUSSELS/Internship-01-2027---Global-Client-Experience_JR131800"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>15d</td>
+<td>16d</td>
 </tr>
 <tr>
 <td><strong>Richemont</strong></td>
 <td>Internship 01/2027 - Retail Marketing &amp; Events Intern</td>
 <td>🇪🇺 BRUSSELS</td>
 <td><div align="center"><a href="https://richemont.wd3.myworkdayjobs.com/broadbean_external/job/BRUSSELS/Internship-01-2027---Retail-Marketing---Events-Intern_JR136360-2"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>15d</td>
+<td>16d</td>
 </tr>
 <tr>
 <td><strong>Bosch Group</strong></td>
 <td>Extracurricular Internship: Embedded Data Engineer Intern – AI &amp; Computer Vision (f/m/div.)</td>
 <td>🇪🇺 Ovar, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164291879"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>16d</td>
+<td>17d</td>
 </tr>
 <tr>
 <td><strong>Bosch Group</strong></td>
 <td>Extracurricular Internship: Embedded Firmware Support &amp; GUI Developer (f/m/div.)</td>
 <td>🇪🇺 Ovar, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164239489"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>16d</td>
+<td>17d</td>
 </tr>
 <tr>
 <td><strong>Wavestone</strong></td>
 <td>Cybersecurity - Consultant Internship from 3 to 6 months</td>
 <td>🇪🇺 Brussels, Brussels Hoofdstedelijk Gewest, Belgium</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/wavestone1/744000164296350"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>16d</td>
+<td>17d</td>
 </tr>
 <tr>
 <td><strong>Richemont</strong></td>
 <td>Stage 01/2027 - Stagiaire Planning Industrialisation</td>
 <td>🇪🇺 BRUSSELS</td>
 <td><div align="center"><a href="https://richemont.wd3.myworkdayjobs.com/Richemont/job/BRUSSELS/Stage-01-2027---Stagiaire-Planning-Industrialisation_JR136516"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>16d</td>
+<td>17d</td>
 </tr>
 <tr>
 <td><strong>GEHC</strong></td>
 <td>Tender and Quote Intern</td>
 <td>🇪🇺 ITA01-01-Milan-Via Privata Galeno, 36</td>
 <td><div align="center"><a href="https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/ITA01-01-Milan-Via-Privata-Galeno-36/Tender-and-Quote-Intern_R4048759-2"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>18d</td>
+<td>19d</td>
 </tr>
 <tr>
 <td><strong>GEHC</strong></td>
 <td>WHXR Modality Sales Support Intern</td>
 <td>🇪🇺 ITA01-01-Milan-Via Privata Galeno, 36</td>
 <td><div align="center"><a href="https://gehc.wd5.myworkdayjobs.com/GEHC_ExternalSite/job/ITA01-01-Milan-Via-Privata-Galeno-36/WHXR-Modality-Sales-Support-Intern_R4047832-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>18d</td>
+<td>19d</td>
 </tr>
 <tr>
 <td><strong>Sanofi</strong></td>
 <td>Pension Advisory Intern – Investment Controlling and Risk Management</td>
 <td>🇪🇺 Brussels</td>
 <td><div align="center"><a href="https://sanofi.wd3.myworkdayjobs.com/SanofiCareers/job/Brussels/Pension-Advisory-Intern---Investment-Controlling-and-Risk-Management_R2880892"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>18d</td>
+<td>19d</td>
 </tr>
 <tr>
 <td><strong>Alpha Financial Markets Consulting - Early Careers</strong></td>
 <td>Intern Consultant - Luxembourg</td>
 <td>🇪🇺 Luxembourg</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/alphafmcrolesearlycareers/jobs/8964203002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>19d</td>
+<td>20d</td>
 </tr>
 <tr>
 <td><strong>Heritage Holdings</strong></td>
 <td>HR &amp; Talent Acquisition Intern</td>
 <td>🇪🇺 Milan</td>
 <td><div align="center"><a href="https://job-boards.eu.greenhouse.io/heritageholdings/jobs/5052691101"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>19d</td>
+<td>20d</td>
 </tr>
 <tr>
 <td><strong>Veepee</strong></td>
 <td>Sales Analyst &amp; Support - KUA - Internship H/F/X</td>
 <td>🇪🇺 Milan</td>
 <td><div align="center"><a href="https://jobs.lever.co/veepee/05fec099-decc-41b7-a24a-2b6f6b1138ca"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>19d</td>
+<td>20d</td>
 </tr>
 <tr>
 <td><strong>Delivery Hero</strong></td>
 <td>Strategy &amp; Project Management Intern</td>
 <td>🇪🇺 Budapest, Hungary</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/deliveryhero/744000164023431"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>19d</td>
+<td>20d</td>
 </tr>
 <tr>
 <td><strong>Red Bull</strong></td>
 <td>Internship AI Product</td>
 <td>🇪🇺 Elsbethen, Salzburg, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/redbull/744000164026999"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>19d</td>
+<td>20d</td>
 </tr>
 <tr>
 <td><strong>SAP</strong></td>
 <td>SAP iXp Intern - IT End-User Support Associate (limited full-time)</td>
 <td>🇪🇺 Prague, Czechia</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000164058979"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>19d</td>
+<td>20d</td>
 </tr>
 <tr>
 <td><strong>SAP</strong></td>
 <td>SAP iXp Intern - Recruiting Associate (Tech TD) (limited full-time)</td>
 <td>🇪🇺 Prague, Czechia</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000164019039"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>19d</td>
+<td>20d</td>
 </tr>
 <tr>
 <td><strong>Meshy LLC</strong></td>
 <td>Marketing Intern, Europe (B2B Events &amp; Growth)</td>
 <td>🇪🇺 Europe</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/meshy/06b8383e-4715-4947-b3f2-a52efeac80e0"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>20d</td>
+<td>21d</td>
 </tr>
 <tr>
 <td><strong>Satispay</strong></td>
 <td>People Experience &amp; Development Intern</td>
 <td>🇪🇺 Milan, Italy</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/satispay/dfa1807b-5dd2-47c1-a83c-8316c2082e29"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>20d</td>
+<td>21d</td>
 </tr>
 <tr>
 <td><strong>Formlabs</strong></td>
 <td>Technical Support Specialist Intern - French speaking</td>
 <td>🇪🇺 Budapest, Hungary</td>
 <td><div align="center"><a href="https://careers.formlabs.com/job/8419363/apply/?gh_jid=8419363"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>20d</td>
+<td>21d</td>
 </tr>
 <tr>
 <td><strong>Formlabs</strong></td>
 <td>Technical Support Specialist Intern - German speaking</td>
 <td>🇪🇺 Budapest, Hungary</td>
 <td><div align="center"><a href="https://careers.formlabs.com/job/8419362/apply/?gh_jid=8419362"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>20d</td>
+<td>21d</td>
 </tr>
 <tr>
 <td><strong>Formlabs</strong></td>
 <td>Technical Support Specialist Intern - Italian speaking</td>
 <td>🇪🇺 Budapest, Hungary</td>
 <td><div align="center"><a href="https://careers.formlabs.com/job/8419345/apply/?gh_jid=8419345"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>20d</td>
+<td>21d</td>
 </tr>
 <tr>
 <td><strong>Max Mara Fashion Group</strong></td>
 <td>Digital Marketing Specialist - Internship</td>
 <td>🇪🇺 Reggio Emilia, Emilia-Romagna, Italy</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/maxmarafashiongroup/744000163824044"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>20d</td>
+<td>21d</td>
 </tr>
 <tr>
 <td><strong>SOCOTEC</strong></td>
 <td>BE - Stagiaire Ingénieur civil - Perspective d’engagement / Stagiair Burgerlijk Ingenieur - Met uitzicht op een vaste aanwerving</td>
 <td>🇪🇺 Kraainem, Vlaanderen, Belgium</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/socotec/744000163821929"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>20d</td>
+<td>21d</td>
 </tr>
 <tr>
 <td><strong>NVIDIA</strong></td>
 <td>Image and Data Processing Libraries Intern</td>
 <td>🇪🇺 Poland, Warsaw</td>
 <td><div align="center"><a href="https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Poland-Warsaw/Image-and-Data-Processing-Libraries-Intern_JR2026517"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>20d</td>
+<td>21d</td>
 </tr>
 <tr>
 <td><strong>Whitecase</strong></td>
 <td>Legal Intern, EIPAF, Warsaw</td>
 <td>🇪🇺 Warsaw</td>
 <td><div align="center"><a href="https://whitecase.wd1.myworkdayjobs.com/external/job/Warsaw/Legal-Intern--EIPAF--Warsaw_JR103620"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>20d</td>
+<td>21d</td>
 </tr>
 <tr>
 <td><strong>Doctolib</strong></td>
 <td>Marketing Operations Intern (x/f/m) - Milan</td>
 <td>🇪🇺 Milan</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/doctolib/d846276a-ecc7-4376-a7db-3c1d914ea485"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>21d</td>
+<td>22d</td>
 </tr>
 <tr>
 <td><strong>Formlabs</strong></td>
 <td>Software Engineer Intern (Full stack)</td>
 <td>🇪🇺 Budapest, Hungary</td>
 <td><div align="center"><a href="https://careers.formlabs.com/job/8416639/apply/?gh_jid=8416639"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>21d</td>
+<td>22d</td>
 </tr>
 <tr>
 <td><strong>Aethos</strong></td>
 <td>Accounting Intern</td>
 <td>🇪🇺 Aethos Milan</td>
 <td><div align="center"><a href="https://jobs.lever.co/aethoshotels/a5887aae-a6bc-4916-b8d0-fd2ddb59204c"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>21d</td>
+<td>22d</td>
 </tr>
 <tr>
 <td><strong>SwissBorg</strong></td>
 <td>Accounts Payable Intern</td>
 <td>🇪🇺 Remote - Europe Timezone</td>
 <td><div align="center"><a href="https://jobs.lever.co/swissborg/f88636e3-467e-4ea3-b16b-8179017e51bc"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>21d</td>
+<td>22d</td>
 </tr>
 <tr>
 <td><strong>Liechtensteinische Landesverwaltung</strong></td>
 <td>Praktikant Botschaft/Mission Brüssel (m/w/d)</td>
 <td>🇪🇺 Brussels, Brussels, Belgium</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/liechtensteinischelandesverwaltung/744000163682358"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>21d</td>
+<td>22d</td>
 </tr>
 <tr>
 <td><strong>MDLZ</strong></td>
 <td>Taste the Future - R&amp;D Internship (f/m/x)</td>
 <td>🇪🇺 Wroclaw, Poland</td>
 <td><div align="center"><a href="https://mdlz.wd3.myworkdayjobs.com/External/job/Wroclaw-Poland/Taste-the-Future---R-D-Internship--f-m-x-_R-182829-2"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>21d</td>
+<td>22d</td>
 </tr>
 <tr>
 <td><strong>Lexroom</strong></td>
 <td>Graduate Program Sales / Italian Market (Rome) 🎓</td>
 <td>🇪🇺 Rome</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/lexroom/1f664784-3ff0-49c8-b113-3d32a400e8fa"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>22d</td>
+<td>23d</td>
 </tr>
 <tr>
 <td><strong>Aumovio</strong></td>
 <td>Road Infrastructure Annotation Intern (3D) - Fixed-term until February 2027</td>
 <td>🇪🇺 Budapest, Hungary</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/aumovio/744000163440095"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>22d</td>
+<td>23d</td>
 </tr>
 <tr>
 <td><strong>Red Bull</strong></td>
 <td>Internship Global Music Marketing</td>
 <td>🇪🇺 Fuschl, Salzburg, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/redbull/744000163390684"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>22d</td>
+<td>23d</td>
 </tr>
 <tr>
 <td><strong>Red Bull</strong></td>
 <td>Consumer Collecting Intern</td>
 <td>🇪🇺 Warsaw, Masovian Voivodeship, Poland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/redbull/744000163437880"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>22d</td>
+<td>23d</td>
 </tr>
 <tr>
 <td><strong>REXEL</strong></td>
 <td>Stagiaire / Alternant Dessinateur Industriel - AutoCAD</td>
 <td>🇪🇺 Tournai, Région Wallonne, Belgium</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/rexel1/744000163461720"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>22d</td>
+<td>23d</td>
 </tr>
 <tr>
 <td><strong>Bounce</strong></td>
 <td>Partnerships, Sales Internship</td>
 <td>🇪🇺 Lisbon</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/Bounce/e964c39c-6006-4941-a139-22370ca945ab"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>23d</td>
+<td>24d</td>
 </tr>
 <tr>
 <td><strong>SAP</strong></td>
 <td>Talent Discovery Internship (6 months contract)</td>
 <td>🇪🇺 Bucharest, Bucharest, Romania</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000163204214"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>23d</td>
+<td>24d</td>
 </tr>
 <tr>
 <td><strong>TRIGO</strong></td>
 <td>Business Support Intern (Chinese Speaking)</td>
 <td>🇪🇺 Budapest, Hungary</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/trigo/744000163248726"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>23d</td>
+<td>24d</td>
 </tr>
 <tr>
 <td><strong>Procter &amp; Gamble</strong></td>
 <td>R&amp;D Internship – Scientist</td>
 <td>🇪🇺 Brussels</td>
 <td><div align="center"><a href="https://pg.wd5.myworkdayjobs.com/1000/job/Brussels/R-D-Internship---Scientist_R000159360"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>25d</td>
+<td>26d</td>
 </tr>
 <tr>
 <td><strong>Procter &amp; Gamble</strong></td>
 <td>Supply Chain Internship</td>
 <td>🇪🇺 Brussels</td>
 <td><div align="center"><a href="https://pg.wd5.myworkdayjobs.com/1000/job/Brussels/Supply-Chain-Internship_R000155031"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>25d</td>
+<td>26d</td>
 </tr>
 <tr>
 <td><strong>Continental</strong></td>
 <td>Trade Marketing Internship</td>
 <td>🇪🇺 Milano, Lombardia, Italy</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/continental/744000162676164"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>26d</td>
+<td>27d</td>
 </tr>
 <tr>
 <td><strong>MDLZ</strong></td>
 <td>Taste the Future - RGM Intern - Milan, Italy</td>
 <td>🇪🇺 Milan, Italy</td>
 <td><div align="center"><a href="https://mdlz.wd3.myworkdayjobs.com/External/job/Milan-Italy/Taste-the-Future---RGM-Intern---Milan--Italy_R-181526"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>26d</td>
+<td>27d</td>
 </tr>
 <tr>
 <td><strong>MBIO</strong></td>
 <td>Intern - People Operations Partner (f/m/x)</td>
 <td>🇪🇺 Hybrid, Lisboa, Portugal</td>
 <td><div align="center"><a href="https://mbio.recruitee.com/o/intern-people-operations-partner-fmx"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>27d</td>
+<td>28d</td>
 </tr>
 <tr>
 <td><strong>Clifford Chance</strong></td>
 <td>Legal Intern in Antitrust</td>
 <td>🇪🇺 Warsaw, Poland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/cliffordchance/744000162560250"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>27d</td>
+<td>28d</td>
 </tr>
 <tr>
 <td><strong>Continental</strong></td>
 <td>Product and Training Internship</td>
 <td>🇪🇺 Milano, Lombardia, Italy</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/continental/744000162460270"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>27d</td>
+<td>28d</td>
 </tr>
 <tr>
 <td><strong>Eurofins</strong></td>
 <td>6-month internship - Junior Project Coordinator - Talent Management &amp; Analytics</td>
 <td>🇪🇺 Brussels, Brussels, Belgium</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/eurofins/744000162483354"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>27d</td>
+<td>28d</td>
 </tr>
 <tr>
 <td><strong>Max Mara Fashion Group</strong></td>
 <td>Communication Specialist - Internship</td>
 <td>🇪🇺 Reggio Emilia, Emilia-Romagna, Italy</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/maxmarafashiongroup/744000162512999"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>27d</td>
+<td>28d</td>
 </tr>
 <tr>
 <td><strong>Red Bull</strong></td>
 <td>On Premise Marketing Intern</td>
 <td>🇪🇺 Lisbon, Lisbon, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/redbull/744000162557199"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>27d</td>
+<td>28d</td>
 </tr>
 <tr>
 <td><strong>Red Bull</strong></td>
 <td>Internship Process Mining</td>
 <td>🇪🇺 Elsbethen, Salzburg, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/redbull/744000162456909"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>27d</td>
+<td>28d</td>
 </tr>
 <tr>
 <td><strong>Renesas Electronics</strong></td>
 <td>Working Student: Technical Product Management (f/m/d) Inductive Position Sensing (15h/week) 💼</td>
 <td>🇪🇺 Graz, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/renesaselectronics/744000162480896"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>27d</td>
+<td>28d</td>
 </tr>
 <tr>
 <td><strong>REWE International Dienstleistungsgesellschaft m.b.H</strong></td>
 <td>Praktikant:in Inhouse Consulting</td>
 <td>🇪🇺 Wiener Neudorf, Niederösterreich, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/reweinternationaldienstleistungsgesellschaftmbh/744000162505349"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>27d</td>
+<td>28d</td>
 </tr>
 <tr>
 <td><strong>SAP</strong></td>
 <td>SAP iXp Intern - Customer Service and Support (ABAP Frontend Area)</td>
 <td>🇪🇺 Budapest, Budapest, Hungary</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000162460564"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>27d</td>
+<td>28d</td>
 </tr>
 <tr>
 <td><strong>Whitecase</strong></td>
 <td>Commercial Litigation Legal Intern</td>
 <td>🇪🇺 Luxembourg</td>
 <td><div align="center"><a href="https://whitecase.wd1.myworkdayjobs.com/external/job/Luxembourg/Commercial-Litigation-Legal-Intern---6-Month-Internship_JR103431"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>27d</td>
+<td>28d</td>
 </tr>
 <tr>
 <td><strong>Sia</strong></td>
 <td>HR Internship</td>
 <td>🇪🇺 Brussels, Belgium</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sia/744000162270340"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>28d</td>
+<td>29d</td>
 </tr>
 <tr>
 <td><strong>Sika AG</strong></td>
 <td>Digital Marketing Internship</td>
 <td>🇪🇺 Peschiera Borromeo, Lombardy, Italy</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sikaag/744000162299934"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>28d</td>
+<td>29d</td>
 </tr>
 <tr>
 <td><strong>Veepee</strong></td>
 <td>E-Merchandiser - Internship</td>
 <td>🇪🇺 Milan</td>
 <td><div align="center"><a href="https://jobs.lever.co/veepee/b6c86376-e132-47ad-be2c-c5ebcd435e32"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>29d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>blau direkt GmbH</strong></td>
 <td>HR Generalist Intern</td>
 <td>🇪🇺 Remote (Poland)</td>
 <td><div align="center"><a href="https://blaudirekt.jobs.personio.de/job/2893841"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>29d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Clifford Chance</strong></td>
 <td>Legal Intern in Real Estate</td>
 <td>🇪🇺 Warsaw, Poland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/cliffordchance/744000162082419"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>29d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Deloitte</strong></td>
 <td>Audit Internship mit Start im Herbst 2027</td>
 <td>🇪🇺 Vienna, Vienna, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/deloitteat/744000162108155"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>29d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Max Mara Fashion Group</strong></td>
 <td>Social Media Specialist - Internship</td>
 <td>🇪🇺 Reggio Emilia, Emilia-Romagna, Italy</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/maxmarafashiongroup/744000162107879"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>29d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Red Bull</strong></td>
 <td>Praktikum Marketing Controlling</td>
 <td>🇪🇺 Fuschl, Salzburg, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/redbull/744000162007519"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>29d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Red Bull</strong></td>
 <td>Internship Marketing Controlling</td>
 <td>🇪🇺 Fuschl, Salzburg, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/redbull/744000162007339"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>29d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Fticonsulting</strong></td>
 <td>Intern / Healthcare and Life Sciences, Strategic Communications, Belgium</td>
 <td>🇪🇺 Brussels, Belgium</td>
 <td><div align="center"><a href="https://fticonsulting.wd108.myworkdayjobs.com/FTIConsultingCareers/job/Brussels-Belgium/ET-2027--Intern--Strategic-Communications_JR260898"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>29d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>GSK</strong></td>
 <td>Internship: Supply Chain Coordination, Belgium – 2026</td>
 <td>🇪🇺 Belgium-Wavre</td>
 <td><div align="center"><a href="https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Belgium-Wavre/Internship--Supply-Chain-Coordination--Belgium---2026_451392"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>29d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Richemont</strong></td>
 <td>JANVIER 2027 - Stagiaire Communication Digitale</td>
 <td>🇪🇺 BRUSSELS</td>
 <td><div align="center"><a href="https://richemont.wd3.myworkdayjobs.com/Richemont/job/BRUSSELS/Stagiaire-Communication-Digitale_JR131126"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>29d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Yougov</strong></td>
 <td>Advance Solution Team Intern</td>
 <td>🇪🇺 Milano, Italy</td>
 <td><div align="center"><a href="https://yougov.wd103.myworkdayjobs.com/LinkedIn/job/Milano-Italy/Advanced-Solution-team---Intern_JR1126-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>29d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Aumovio</strong></td>
 <td>Praktikant im Bereich Commercial &amp; Special Vehicles (m/w/d)</td>
 <td>🇪🇺 Wien, Wien, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/aumovio/744000161800179"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>Avery Dennison</strong></td>
 <td>Ingénieur Production / Opérations – Graduate Program (H/F) 🎓</td>
 <td>🇪🇺 Soignies, Région Wallonne, Belgium</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/averydennison/744000161780376"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>Clifford Chance</strong></td>
 <td>Finance Intern</td>
 <td>🇪🇺 Milan, Italy</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/cliffordchance/744000161817989"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>SAP</strong></td>
 <td>EMEA Recruitment Admin Intern</td>
 <td>🇪🇺 Porto Salvo, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000161777343"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>AMBARELLA</strong></td>
 <td>Algorithm Engineer intern</td>
 <td>🇪🇺 Italy Parma</td>
 <td><div align="center"><a href="https://ambarella.wd108.myworkdayjobs.com/Ambarella/job/Italy-Parma/Algorithm-Engineer-intern_JR100084"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>Econicpartners</strong></td>
 <td>Intern – Summer 2027 – Brussels</td>
 <td>🇪🇺 Brussels</td>
 <td><div align="center"><a href="https://econicpartners.wd501.myworkdayjobs.com/econicpartnerscareers/job/Brussels/Intern---Summer-2027---Brussels_JR1061"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>Econicpartners</strong></td>
 <td>Intern – Summer 2027 – Milan</td>
 <td>🇪🇺 Milan</td>
 <td><div align="center"><a href="https://econicpartners.wd501.myworkdayjobs.com/econicpartnerscareers/job/Milan/Intern---Summer-2027---Milan_JR1060"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>Employeeownedbrands</strong></td>
 <td>Engineering Intern</td>
 <td>🇪🇺 New Lisbon, WI</td>
 <td><div align="center"><a href="https://employeeownedbrands.wd501.myworkdayjobs.com/Leer_New_Lisbon_Operations/job/New-Lisbon-WI/Engineering-Intern_R0004900"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>Expanscience</strong></td>
 <td>Stagiaire Chef de Produits</td>
 <td>🇪🇺 Brussels, Belgium</td>
 <td><div align="center"><a href="https://expanscience.wd3.myworkdayjobs.com/Expanscience_Careers/job/Brussels-Belgium/Stagiaire-Chef-de-Produits_JR100130"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>FactSet</strong></td>
 <td>Client Solutions Internship - Milan, Feb 2027</td>
 <td>🇪🇺 Milan, ITA</td>
 <td><div align="center"><a href="https://factset.wd108.myworkdayjobs.com/FactSetCareers/job/Milan-ITA/Client-Solutions-Internship---Milan--Feb-2026_R33503"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>Fticonsulting</strong></td>
 <td>Intern / Competition Practice / Milan</td>
 <td>🇪🇺 Milan, Italy</td>
 <td><div align="center"><a href="https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Milan-Italy/Intern---Competition-Practice---Milan_JR261355"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>Fticonsulting</strong></td>
 <td>Intern / Competition Practice / Brussels</td>
 <td>🇪🇺 Brussels, Belgium</td>
 <td><div align="center"><a href="https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Brussels-Belgium/Intern---Competition-Practice---Brussels_JR261310"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>GE Vernova Executive</strong></td>
 <td>Manufacturing Internship</td>
 <td>🇪🇺 Bucharest</td>
 <td><div align="center"><a href="https://gevernova.wd5.myworkdayjobs.com/Only_Confidential_Executive_Recruiting/job/Bucharest/Manufacturing-Internship_R5036796-3"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>GSK</strong></td>
 <td>Internship : Vaccines Distribution Planning, Belgium – 2027</td>
 <td>🇪🇺 Belgium-Wavre</td>
 <td><div align="center"><a href="https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Belgium-Wavre/Internship---Vaccines-Distribution-Planning--Belgium---2027_451301"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>GSK</strong></td>
 <td>Chemical Engineering (MSAT) Graduate Programme, Italy, 2027 🎓</td>
 <td>🇪🇺 Italy - Rosia</td>
 <td><div align="center"><a href="https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Italy---Rosia/Chemical-Engineering--MSAT--Graduate-Programme--Italy--2027_448604"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>GSK</strong></td>
 <td>Internship: Lab Systems &amp; Automation Intern, IT, 2026</td>
 <td>🇪🇺 Italy - Siena</td>
 <td><div align="center"><a href="https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Italy---Siena/Internship--Lab-Systems---Automation-Intern--IT--2026_441206"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>GSK</strong></td>
 <td>Internship: Cold Chain and Distribution Project Coordinator, Vaccines Supply Chain, Belgium - 2026</td>
 <td>🇪🇺 Belgium-Wavre</td>
 <td><div align="center"><a href="https://gsk.wd5.myworkdayjobs.com/GSKCareers/job/Belgium-Wavre/Internship--Cold-Chain-and-Distribution-Project-Coordinator--Vaccines-Supply-Chain--Belgium---2026_433310"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>Johnson &amp; Johnson</strong></td>
 <td>Oncology Clinical Scientist Summer Intern</td>
 <td>🇪🇺 Beerse, Antwerp, Belgium</td>
 <td><div align="center"><a href="https://jj.wd5.myworkdayjobs.com/JJ/job/Beerse-Antwerp-Belgium/Oncology-Clinical-Scientist-Intern_R-108956"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>Johnson &amp; Johnson</strong></td>
 <td>Internship - Integrated Data Analytics and Reporting</td>
 <td>🇪🇺 Beerse, Antwerp, Belgium</td>
 <td><div align="center"><a href="https://jj.wd5.myworkdayjobs.com/JJ/job/Beerse-Antwerp-Belgium/Internship---Integrated-Data-Analytics-and-Reporting_R-109909"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>MDLZ</strong></td>
 <td>Taste The Future – Business Development Internship (m/f/x)</td>
 <td>🇪🇺 Skarbimierz, Poland</td>
 <td><div align="center"><a href="https://mdlz.wd3.myworkdayjobs.com/External/job/Skarbimierz-Poland/Taste-The-Future---Business-Development-Internship--m-f-x-_R-180562-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>MDLZ</strong></td>
 <td>Taste The Future - Marketing Internship (m/f/x)</td>
 <td>🇪🇺 Bucharest, Romania</td>
 <td><div align="center"><a href="https://mdlz.wd3.myworkdayjobs.com/External/job/Bucharest-Romania/Taste-The-Future---Marketing-Internship--m-f-x-_R-181773-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>MDLZ</strong></td>
 <td>Finance Intern (M/F/X) - 6 months Internship - Mechelen (near Brussels) - March 2027</td>
 <td>🇪🇺 Mechelen, Belgium</td>
 <td><div align="center"><a href="https://mdlz.wd3.myworkdayjobs.com/External/job/Mechelen-Belgium/Finance-Intern--M-F-X----6-months-Internship---Mechelen--near-Brussels----March-2027_R-180553"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>MDLZ</strong></td>
 <td>Taste The Future Mondelez Internship (LU,Oreo,Milka...) Business Insights &amp; Sales Systems (M/F/X) - 6 months - Mechelen, Belgium - January 2027</td>
 <td>🇪🇺 Mechelen, Belgium</td>
 <td><div align="center"><a href="https://mdlz.wd3.myworkdayjobs.com/External/job/Mechelen-Belgium/Taste-The-Future-Mondelez-Internship--LU-Oreo-Milka--Business-Insights---Sales-Systems--M-F-X----6-months---Mechelen--Belgium---January-2027_R-177149"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>Pernod Ricard</strong></td>
 <td>Logistics contributor intern</td>
 <td>🇪🇺 Brussels</td>
 <td><div align="center"><a href="https://pernodricard.wd3.myworkdayjobs.com/pernod-ricard/job/Brussels/Logistics-contributor-intern_JR-055453"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>Procter &amp; Gamble</strong></td>
 <td>Data Engineer Internship (m/f/x)</td>
 <td>🇪🇺 LISBON GENERAL OFFICE</td>
 <td><div align="center"><a href="https://pg.wd5.myworkdayjobs.com/1000/job/LISBON-GENERAL-OFFICE/Data-Engineer-Internship--m-f-x-_R000161204"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>Rhe</strong></td>
 <td>Solution Design Intern</td>
 <td>🇪🇺 Błonie, Poland</td>
 <td><div align="center"><a href="https://rhe.wd3.myworkdayjobs.com/R1111/job/Bonie-Poland/Solution-Design-Intern_JR125935"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>Richemont</strong></td>
 <td>Didactics &amp; Students Support Intern</td>
 <td>🇪🇺 MILAN</td>
 <td><div align="center"><a href="https://richemont.wd3.myworkdayjobs.com/broadbean_external/job/MILAN/Didactics---Students-Support-Intern_JR134066"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>Roche</strong></td>
 <td>Business Finance &amp; Insights Intern</td>
 <td>🇪🇺 Warsaw</td>
 <td><div align="center"><a href="https://roche.wd3.myworkdayjobs.com/roche-ext/job/Warsaw/Business-Finance---Insights-Intern_202611-128138-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>Simmons &amp;amp; Simmons</strong></td>
 <td>Marketing &amp; Business Development Intern</td>
 <td>🇪🇺 Luxembourg</td>
 <td><div align="center"><a href="https://simmonssimmons.wd3.myworkdayjobs.com/SimmonsSimmonsExternal/job/Luxembourg/Marketing---Business-Development-Intern_JR102342"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>Simmons &amp;amp; Simmons</strong></td>
 <td>Internship Opportunity – Join Our Team – January 2027</td>
 <td>🇪🇺 Luxembourg</td>
 <td><div align="center"><a href="https://simmonssimmons.wd3.myworkdayjobs.com/SimmonsSimmonsExternal/job/Luxembourg/Internship-Opportunity---Join-Our-Team---January-2027_JR101818"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>Teamsystem</strong></td>
 <td>FutureShaper - Graduate Program 🎓</td>
 <td>🇪🇺 Italy, Milano</td>
 <td><div align="center"><a href="https://teamsystem.wd103.myworkdayjobs.com/TeamSystem/job/Italy-Milano/FutureShaper---Graduate-Program_JR0000000636"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>Viatris</strong></td>
 <td>Commercial Excellence Support -Internship 6 months</td>
 <td>🇪🇺 Milan, Lombardy, Italy</td>
 <td><div align="center"><a href="https://viatris.wd5.myworkdayjobs.com/External/job/Milan-Lombardy-Italy/Commercial-Excellence-Support--Internship-6-months_R5675006"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>Whitecase</strong></td>
 <td>Debt Finance Legal Intern – 6-Month Internship</td>
 <td>🇪🇺 Luxembourg</td>
 <td><div align="center"><a href="https://whitecase.wd1.myworkdayjobs.com/external/job/Luxembourg/Debt-Finance-Legal-Intern---6-Month-Internship_JR103426"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>Whitecase</strong></td>
 <td>Investment Funds Legal Intern – 6-Month Internship</td>
 <td>🇪🇺 Luxembourg</td>
 <td><div align="center"><a href="https://whitecase.wd1.myworkdayjobs.com/external/job/Luxembourg/Investment-Funds-Legal-Intern---6-Month-Internship_JR103428"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>Whitecase</strong></td>
 <td>M&amp;A-PE Legal Intern – 6-Month Internship</td>
 <td>🇪🇺 Luxembourg</td>
 <td><div align="center"><a href="https://whitecase.wd1.myworkdayjobs.com/external/job/Luxembourg/M-A-PE-Legal-Intern---6-Month-Internship_JR103427"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>Whitecase</strong></td>
 <td>Legal Internship - Italy (January - April 2027)</td>
 <td>🇪🇺 Milan</td>
 <td><div align="center"><a href="https://whitecase.wd1.myworkdayjobs.com/external/job/Milan/Legal-Internship---Italy--January---April-2027-_JR103302"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>Yougov</strong></td>
 <td>Article Master - Intern</td>
 <td>🇪🇺 Milano, Italy</td>
 <td><div align="center"><a href="https://yougov.wd103.myworkdayjobs.com/LinkedIn/job/Milano-Italy/Article-Master---Intern_JR1129-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>NielsenIQ</strong></td>
 <td>NIQ Early Career Program: Data and Client Operations Intern (German and English)</td>
 <td>🇪🇺 Warsaw, Gdanski Business Center II, Inflancka 4B and 4C Street Buildin</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/nielseniq/744000161496269"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33d</td>
+<td>34d</td>
 </tr>
 <tr>
 <td><strong>ZURU</strong></td>
 <td>Sales Specialist - Internship</td>
 <td>🇪🇺 Warsaw / Poland</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/zuru/d7377f51-0e71-4dad-aef0-45f186da8fab"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>34d</td>
+<td>35d</td>
 </tr>
 <tr>
 <td><strong>WPP Media</strong></td>
 <td>Intern, Media Operations Analysis, Italy</td>
 <td>🇪🇺 Milan, Italy</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/wppmedia/jobs/5480137008"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>34d</td>
+<td>35d</td>
 </tr>
 <tr>
 <td><strong>Enpal</strong></td>
 <td>Partnership Development Intern</td>
 <td>🇪🇺 Milan</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/enpal/e08c0610-9580-43dc-94d9-dccb8582d4c7"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35d</td>
+<td>36d</td>
 </tr>
 <tr>
 <td><strong>Snowflake</strong></td>
 <td>Software Engineering Intern – Developer Platform (Warsaw, Summer 2027)</td>
 <td>🇪🇺 PL-Warsaw-Lixa C</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/snowflake/a1d72623-8c75-41ce-8980-760ffcbc050c"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35d</td>
+<td>36d</td>
 </tr>
 <tr>
 <td><strong>Snowflake</strong></td>
 <td>Software Engineering Intern – Data Ingestion &amp; Platform Infrastructure (Warsaw, Summer 2027)</td>
 <td>🇪🇺 PL-Warsaw-Lixa C</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/snowflake/aada80b0-a940-4441-89c0-08d929db38a7"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35d</td>
+<td>36d</td>
 </tr>
 <tr>
 <td><strong>Airbnb</strong></td>
 <td>Sales Development Intern, Services, Italy</td>
 <td>🇪🇺 Milan, Italy</td>
 <td><div align="center"><a href="https://careers.airbnb.com/positions/8372095?gh_jid=8372095"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35d</td>
+<td>36d</td>
 </tr>
 <tr>
 <td><strong>Roland Berger</strong></td>
 <td>Intern</td>
 <td>🇪🇺 Milan, Italy</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/rolandberger/744000161040784"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35d</td>
+<td>36d</td>
 </tr>
 <tr>
 <td><strong>SAP</strong></td>
 <td>SAP iXp Intern - Customer Support (Escalation Team)</td>
 <td>🇪🇺 Budapest, Hungary</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000161100319"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35d</td>
+<td>36d</td>
 </tr>
 <tr>
 <td><strong>Wundermanthompson</strong></td>
 <td>Junior Account Intern_Curricular Internship</td>
 <td>🇪🇺 Rome, Italy</td>
 <td><div align="center"><a href="https://www.vml.com/careers/job/8936030002?gh_jid=8936030002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36d</td>
+<td>37d</td>
 </tr>
 <tr>
 <td><strong>Avery Dennison</strong></td>
 <td>Graduate Program - Operations / Manufacturing 🎓</td>
 <td>🇪🇺 Turnhout, Vlaanderen, Belgium</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/averydennison/744000160884551"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36d</td>
+<td>37d</td>
 </tr>
 <tr>
 <td><strong>SAP</strong></td>
 <td>SAP iXp Intern CPIT – Corporate Functions &amp; Analytics (limited part-time)</td>
 <td>🇪🇺 Prague, Czechia</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000160973590"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36d</td>
+<td>37d</td>
 </tr>
 <tr>
 <td><strong>SAP</strong></td>
 <td>SAP iXp Intern - Technical Support</td>
 <td>🇪🇺 Budapest, Hungary</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000160974349"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36d</td>
+<td>37d</td>
 </tr>
 <tr>
 <td><strong>SQLI</strong></td>
 <td>Software Testing &amp; QA Internship</td>
 <td>🇪🇺 Diepenbeek, Vlaanderen, Belgium</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sqli1/744000160904189"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36d</td>
+<td>37d</td>
 </tr>
 <tr>
 <td><strong>SQLI</strong></td>
 <td>DevOps &amp; Cloud Engineering Internship</td>
 <td>🇪🇺 Diepenbeek, Vlaanderen, Belgium</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sqli1/744000160901719"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36d</td>
+<td>37d</td>
 </tr>
 <tr>
 <td><strong>Match Group</strong></td>
 <td>Data Science Internship</td>
 <td>🇪🇺 Ghent, Belgium</td>
 <td><div align="center"><a href="https://jobs.lever.co/matchgroup/72a9642b-a289-4c49-bc9b-53880c1dc870"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>40d</td>
+<td>41d</td>
 </tr>
 <tr>
 <td><strong>Keenfinity</strong></td>
 <td>Finance Process Excellence Internship (m./f./div.)</td>
 <td>🇪🇺 ovar, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/keenfinity/744000160199042"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>40d</td>
+<td>41d</td>
 </tr>
 <tr>
 <td><strong>ATP architekten ingenieure</strong></td>
 <td>Ferial-Praktikum (m/w/d) Intergrale Planung - Sommer 2027</td>
 <td>🇪🇺 Wien, Wien, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/atparchitekteningenieure/744000159822564"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>41d</td>
+<td>42d</td>
 </tr>
 <tr>
 <td><strong>SAP</strong></td>
 <td>SAP IXp Intern - Solution Support Engineer - Analytics</td>
 <td>🇪🇺 Budapest, Budapest, Hungary</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000159990859"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>41d</td>
+<td>42d</td>
 </tr>
 <tr>
 <td><strong>Natixis in Portugal</strong></td>
 <td>Support Functions Intern / Natixis Trainee Program 2027 S1</td>
 <td>🇪🇺 Lisbon, Lisbon, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/natixisinportugal/744000159699259"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>42d</td>
+<td>43d</td>
 </tr>
 <tr>
 <td><strong>Natixis in Portugal</strong></td>
 <td>IT Intern / Natixis Trainee Program 2027 S1</td>
 <td>🇪🇺 Lisbon, Lisbon, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/natixisinportugal/744000159699229"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>42d</td>
+<td>43d</td>
 </tr>
 <tr>
 <td><strong>Natixis in Portugal</strong></td>
 <td>Banking Intern / Natixis Trainee Program 2027 S1</td>
 <td>🇪🇺 Lisbon, Lisbon, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/natixisinportugal/744000159699077"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>42d</td>
+<td>43d</td>
 </tr>
 <tr>
 <td><strong>Natixis in Portugal</strong></td>
 <td>Support Functions Intern / Natixis Trainee Program 2027 S1</td>
 <td>🇪🇺 Porto, Porto, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/natixisinportugal/744000159699129"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>42d</td>
+<td>43d</td>
 </tr>
 <tr>
 <td><strong>Natixis in Portugal</strong></td>
 <td>IT Intern / Natixis Trainee Program 2027 S1</td>
 <td>🇪🇺 Porto, Porto, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/natixisinportugal/744000159699089"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>42d</td>
+<td>43d</td>
 </tr>
 <tr>
 <td><strong>Natixis in Portugal</strong></td>
 <td>Banking Intern / Natixis Trainee Program 2027 S1</td>
 <td>🇪🇺 Porto, Porto, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/natixisinportugal/744000159699079"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>42d</td>
+<td>43d</td>
 </tr>
 <tr>
 <td><strong>Red Bull</strong></td>
 <td>Internship Video Editing</td>
 <td>🇪🇺 Wals-Siezenheim, Salzburg, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/redbull/744000159581229"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>42d</td>
+<td>43d</td>
 </tr>
 <tr>
 <td><strong>SAP</strong></td>
 <td>SAP iXp Intern – Tech Recruitment (limited contract)</td>
 <td>🇪🇺 Budapest, Hungary</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000159389405"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>43d</td>
+<td>44d</td>
 </tr>
 <tr>
 <td><strong>NielsenIQ</strong></td>
 <td>NIQ Early Career Program: Data and Client Operations Intern (French and English)</td>
 <td>🇪🇺 Warsaw, Gdanski Business Center II, Inflancka 4B and 4C Street Buildin</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/nielseniq/744000159096295"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>44d</td>
+<td>45d</td>
 </tr>
 <tr>
 <td><strong>NielsenIQ</strong></td>
 <td>NIQ Early Career Program: Data and Client Operations Intern (Italian and English)</td>
 <td>🇪🇺 Warsaw, Gdanski Business Center II, Inflancka 4B and 4C Street Buildin</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/nielseniq/744000159096729"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>44d</td>
+<td>45d</td>
 </tr>
 <tr>
 <td><strong>NielsenIQ</strong></td>
 <td>NIQ Early Career Program: Data and Client Operations Intern (Spanish and English)</td>
 <td>🇪🇺 Warsaw, Gdanski Business Center II, Inflancka 4B and 4C Street Buildin</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/nielseniq/744000159095560"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>44d</td>
+<td>45d</td>
 </tr>
 <tr>
 <td><strong>Inetum</strong></td>
 <td>Telecommunications &amp; Cybersecurity Operations / Internship Program</td>
 <td>🇪🇺 Açores, Aveiro District, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/inetum2/744000158797217"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>47d</td>
+<td>48d</td>
 </tr>
 <tr>
 <td><strong>Roland Berger</strong></td>
 <td>Roland Berger x uniforce I Consulting Intern Wien (all genders) - bewirb dich jetzt bis zum 15. Januar 2027</td>
 <td>🇪🇺 Vienna, Vienna, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/rolandberger/744000158468646"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>48d</td>
+<td>49d</td>
 </tr>
 <tr>
 <td><strong>Match Group</strong></td>
 <td>Product Design Internship</td>
 <td>🇪🇺 Ghent, Belgium</td>
 <td><div align="center"><a href="https://jobs.lever.co/matchgroup/de73e4f5-36d3-4b32-9474-e063aa5f585d"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>49d</td>
+<td>50d</td>
 </tr>
 <tr>
 <td><strong>Match Group</strong></td>
 <td>Product Internship</td>
 <td>🇪🇺 Ghent, Belgium</td>
 <td><div align="center"><a href="https://jobs.lever.co/matchgroup/ea935282-60f4-4fbf-a955-32002ccc74e1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>49d</td>
+<td>50d</td>
 </tr>
 <tr>
 <td><strong>Roland Berger</strong></td>
 <td>Consulting Intern (all genders)</td>
 <td>🇪🇺 Brussels, Belgium</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/rolandberger/744000158322974"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>49d</td>
+<td>50d</td>
 </tr>
 <tr>
 <td><strong>Lexroom</strong></td>
 <td>Legal and Privacy Intern</td>
 <td>🇪🇺 Milan</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/lexroom/cbd99602-92a4-4280-bacd-653c71be40e5"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>50d</td>
+<td>51d</td>
 </tr>
 <tr>
 <td><strong>Roland Berger</strong></td>
 <td>Roland Berger x Icons I Consulting Intern Wien (all genders) - bewirb dich jetzt bis zum 15. Januar 2027</td>
 <td>🇪🇺 Vienna, Vienna, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/rolandberger/744000158034543"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>50d</td>
+<td>51d</td>
 </tr>
 <tr>
 <td><strong>JACOBS DOUWE EGBERTS</strong></td>
 <td>Internship/stage Digital Marketing (DTC)</td>
 <td>🇪🇺 Brussels, Brussels, Belgium</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/jacobsdouweegberts/744000157810868"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>51d</td>
+<td>52d</td>
 </tr>
 <tr>
 <td><strong>Max Mara Fashion Group</strong></td>
 <td>Graphic Designer - Intern</td>
 <td>🇪🇺 Reggio Emilia, Emilia-Romagna, Italy</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/maxmarafashiongroup/744000157791240"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>51d</td>
+<td>52d</td>
 </tr>
 <tr>
 <td><strong>Roland Berger</strong></td>
 <td>Consulting Intern Wien (all genders) - bewirb dich jetzt bis zum 15. Januar 2027</td>
 <td>🇪🇺 Vienna, Vienna, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/rolandberger/744000157836769"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>51d</td>
+<td>52d</td>
 </tr>
 <tr>
 <td><strong>Eurofins</strong></td>
 <td>Internship / Working Student Opportunity – Controlling Support (20–30 Hours per Week) 💼</td>
 <td>🇪🇺 Katowice, Silesian Voivodeship, Poland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/eurofins/744000157129498"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>55d</td>
+<td>56d</td>
 </tr>
 <tr>
 <td><strong>Radisson Hotel Group</strong></td>
 <td>Meeting &amp; Events Planner Intern</td>
 <td>🇪🇺 Bruxelles, Bruxelles, Belgium</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/rhg/744000157066959"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>55d</td>
+<td>56d</td>
 </tr>
 <tr>
 <td><strong>SAP</strong></td>
 <td>SAP iXp Intern Concur – ABM and AI Specialist</td>
 <td>🇪🇺 Prague, Czechia</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000157043870"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>55d</td>
+<td>56d</td>
 </tr>
 <tr>
 <td><strong>Clifford Chance</strong></td>
 <td>Legal Intern in Disputes</td>
 <td>🇪🇺 Warsaw, Poland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/cliffordchance/744000156778509"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>56d</td>
+<td>57d</td>
 </tr>
 <tr>
 <td><strong>Deloitte</strong></td>
 <td>Praktikant:in (all genders) Tax Academy Frühjahr 2027 / ab 20 Stunden</td>
 <td>🇪🇺 Salzburg, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/deloitteat/744000156799999"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>56d</td>
+<td>57d</td>
 </tr>
 <tr>
 <td><strong>Deloitte</strong></td>
 <td>Praktikant:in (all genders) Tax Academy Frühjahr 2027 / ab 20 Stunden</td>
 <td>🇪🇺 Steyr, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/deloitteat/744000156796596"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>56d</td>
+<td>57d</td>
 </tr>
 <tr>
 <td><strong>Deloitte</strong></td>
 <td>Praktikant:in (all genders) Tax Academy Frühjahr 2027 / ab 20 Stunden</td>
 <td>🇪🇺 Linz, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/deloitteat/744000156795019"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>56d</td>
+<td>57d</td>
 </tr>
 <tr>
 <td><strong>Deloitte</strong></td>
 <td>Praktikant:in (all genders) Tax Academy Frühjahr 2027 / ab 20 Stunden</td>
 <td>🇪🇺 St. Valentin, Austria</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/deloitteat/744000156791890"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>56d</td>
+<td>57d</td>
 </tr>
 <tr>
 <td><strong>Renesas Electronics</strong></td>
 <td>Intern Layout Analog Design</td>
 <td>🇪🇺 Catania, Italy</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/renesaselectronics/744000156808359"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>56d</td>
+<td>57d</td>
 </tr>
 <tr>
 <td><strong>Alan</strong></td>
 <td>Insurance graduate program 🇧🇪 🎓</td>
 <td>🇪🇺 Anywhere in Belgium</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/alan/d6503250-7e22-45da-bad7-b4c80d8e3401"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>57d</td>
+<td>58d</td>
 </tr>
 <tr>
 <td><strong>Enpal</strong></td>
 <td>Sales Operations &amp; Pricing Intern</td>
 <td>🇪🇺 Milan</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/enpal/ac25e91c-5050-4f43-ac73-e2da942b1df0"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>57d</td>
+<td>58d</td>
 </tr>
 <tr>
 <td><strong>AbbVie</strong></td>
 <td>Engineering Intern (6 months internship)</td>
 <td>🇪🇺 Campoverde, Lazio, Italy</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/abbvie/3743990016282473"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>57d</td>
+<td>58d</td>
 </tr>
 <tr>
 <td><strong>Delivery Hero</strong></td>
 <td>Specialties intern</td>
 <td>🇪🇺 Milano, Italy</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/deliveryhero/744000156490889"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>57d</td>
+<td>58d</td>
 </tr>
 <tr>
 <td><strong>Irca Group</strong></td>
 <td>Demand Planning Analyst Intern</td>
 <td>🇪🇺 Gallarate, Italy</td>
 <td><div align="center"><a href="https://jobs.lever.co/ircagroup/878d99d8-4767-4448-b8ae-627c78a331e9"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>58d</td>
+<td>59d</td>
 </tr>
 <tr>
 <td><strong>WeLearn</strong></td>
@@ -2062,7 +2062,7 @@
 <td>Internship / stage Customer Service / Supply Chain</td>
 <td>🇪🇺 Brussels, Belgium</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/jacobsdouweegberts/744000150311390"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
+<td>3mo</td>
 </tr>
 <tr>
 <td><strong>Radisson Hotel Group</strong></td>
@@ -2475,7 +2475,7 @@
 <td>AI Engineering Intern</td>
 <td>🇪🇺 Europe</td>
 <td><div align="center"><a href="https://jobs.lever.co/quantco-/da68e273-8f7e-47a7-a7d6-bf658a52561b"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>14mo</td>
+<td>15mo</td>
 </tr>
 <tr>
 <td><strong>Burson</strong></td>
