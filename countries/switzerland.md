@@ -1,6 +1,6 @@
 # 🇨🇭 Switzerland: all open internships 2027
 
-117 roles, newest first. [Back to the list](../README.md) · [Get the ones that fit your CV by email](https://jobdrop.email/?src=github-country)
+118 roles, newest first. [Back to the list](../README.md) · [Get the ones that fit your CV by email](https://jobdrop.email/?src=github-country)
 
 <table>
 <thead>
@@ -14,10 +14,10 @@
 </thead>
 <tbody>
 <tr>
-<td>🆕 <strong>Roche</strong></td>
-<td>Internship in Software Engineering (in Basel for 9-12 months)</td>
-<td>🇨🇭 Basel</td>
-<td><div align="center"><a href="https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Software-Engineering-Intern---12-Months_202612-131429"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>🆕 <strong>Helenoftroy</strong></td>
+<td>Regulatory Intern</td>
+<td>🇨🇭 Switzerland - Lausanne</td>
+<td><div align="center"><a href="https://helenoftroy.wd503.myworkdayjobs.com/Main_HoT/job/Switzerland---Lausanne/Regulatory-Intern_R0006319"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>1d</td>
 </tr>
 <tr>
@@ -28,388 +28,381 @@
 <td>1d</td>
 </tr>
 <tr>
-<td>🆕 <strong>Adaptyv</strong></td>
-<td>Business Operations (Intern / Working Student) 💼</td>
-<td>🇨🇭 Lausanne</td>
-<td><div align="center"><a href="https://jobs.ashbyhq.com/adaptyv/b0644880-ba6d-4a92-bdb1-372926d0f637"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>🆕 <strong>Climeworks</strong></td>
+<td>Intern in Data and AI Products (80-100%)</td>
+<td>🇨🇭 Zurich, Zürich, Switzerland</td>
+<td><div align="center"><a href="https://climeworks.recruitee.com/o/intern-in-data-and-ai-products-80-100"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>2d</td>
 </tr>
 <tr>
-<td>🆕 <strong>Harmattan AI</strong></td>
-<td>Machine Learning Engineer Intern - Computer Vision</td>
-<td>🇨🇭 Lausanne</td>
-<td><div align="center"><a href="https://jobs.ashbyhq.com/harmattan-ai/8050180e-047d-4b10-af6f-d4a33d8ba21f"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>🆕 <strong>Climeworks</strong></td>
+<td>Procurement Intern (80-100%)</td>
+<td>🇨🇭 Zurich, Zürich, Switzerland</td>
+<td><div align="center"><a href="https://climeworks.recruitee.com/o/procurement-intern-80-100"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>2d</td>
 </tr>
 <tr>
-<td>🆕 <strong>Harmattan AI</strong></td>
-<td>Research Engineer Intern - ISR Coverage</td>
-<td>🇨🇭 Lausanne</td>
-<td><div align="center"><a href="https://jobs.ashbyhq.com/harmattan-ai/a8d15c0f-c3b2-41ef-a370-353000e67c1a"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2d</td>
-</tr>
-<tr>
-<td>🆕 <strong>Harmattan AI</strong></td>
-<td>Research Engineer Intern - Swarm Mission Planning</td>
-<td>🇨🇭 Lausanne</td>
-<td><div align="center"><a href="https://jobs.ashbyhq.com/harmattan-ai/da59ca32-d682-4797-9f55-97e772b1cb4b"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2d</td>
-</tr>
-<tr>
-<td>🆕 <strong>Johnson &amp; Johnson</strong></td>
-<td>Intern MST</td>
-<td>🇨🇭 Schaffhausen, Switzerland</td>
-<td><div align="center"><a href="https://jj.wd5.myworkdayjobs.com/JJ/job/Schaffhausen-Switzerland/Intern-MST_R-116210-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>🆕 <strong>SYNTEGON</strong></td>
+<td>Praktikum - Global Knowledge Management (m/w/d)</td>
+<td>🇨🇭 Beringen, Switzerland</td>
+<td><div align="center"><a href="https://jobs.smartrecruiters.com/syntegon/744000167428009"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>2d</td>
 </tr>
 <tr>
 <td>🆕 <strong>Roche</strong></td>
+<td>Internship in Software Engineering (in Basel for 9-12 months)</td>
+<td>🇨🇭 Basel</td>
+<td><div align="center"><a href="https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Software-Engineering-Intern---12-Months_202612-131429"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>2d</td>
+</tr>
+<tr>
+<td><strong>Adaptyv</strong></td>
+<td>Business Operations (Intern / Working Student) 💼</td>
+<td>🇨🇭 Lausanne</td>
+<td><div align="center"><a href="https://jobs.ashbyhq.com/adaptyv/b0644880-ba6d-4a92-bdb1-372926d0f637"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>3d</td>
+</tr>
+<tr>
+<td><strong>Harmattan AI</strong></td>
+<td>Machine Learning Engineer Intern - Computer Vision</td>
+<td>🇨🇭 Lausanne</td>
+<td><div align="center"><a href="https://jobs.ashbyhq.com/harmattan-ai/8050180e-047d-4b10-af6f-d4a33d8ba21f"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>3d</td>
+</tr>
+<tr>
+<td><strong>Harmattan AI</strong></td>
+<td>Research Engineer Intern - ISR Coverage</td>
+<td>🇨🇭 Lausanne</td>
+<td><div align="center"><a href="https://jobs.ashbyhq.com/harmattan-ai/a8d15c0f-c3b2-41ef-a370-353000e67c1a"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>3d</td>
+</tr>
+<tr>
+<td><strong>Harmattan AI</strong></td>
+<td>Research Engineer Intern - Swarm Mission Planning</td>
+<td>🇨🇭 Lausanne</td>
+<td><div align="center"><a href="https://jobs.ashbyhq.com/harmattan-ai/da59ca32-d682-4797-9f55-97e772b1cb4b"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>3d</td>
+</tr>
+<tr>
+<td><strong>Johnson &amp; Johnson</strong></td>
+<td>Intern MST</td>
+<td>🇨🇭 Schaffhausen, Switzerland</td>
+<td><div align="center"><a href="https://jj.wd5.myworkdayjobs.com/JJ/job/Schaffhausen-Switzerland/Intern-MST_R-116210-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>3d</td>
+</tr>
+<tr>
+<td><strong>Roche</strong></td>
 <td>AI Clinical Trial Simulation Internship (6 months as of March 2027 in Basel)</td>
 <td>🇨🇭 Basel</td>
 <td><div align="center"><a href="https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/AI-Patient-Simulation-Internship--6-months-as-of-March-2027-in-Basel-_202611-130671"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2d</td>
+<td>3d</td>
 </tr>
 <tr>
 <td><strong>Climeworks</strong></td>
 <td>Intern in Carbon dioxide removals (CDR) verification (80-100%)</td>
 <td>🇨🇭 Zurich, Zürich, Switzerland</td>
 <td><div align="center"><a href="https://climeworks.recruitee.com/o/intern-in-carbon-dioxide-removals-cdr-verification-80-100"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td><strong>Bayer</strong></td>
 <td>Internship Sales Analytics (m/f/d)</td>
 <td>🇨🇭 Zürich, Switzerland</td>
 <td><div align="center"><a href="https://bayer.wd103.myworkdayjobs.com/Bayer_External_Career_Site/job/Zrich-Switzerland/Internship-Sales-Analytics--m-f-d-_JR10002443"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5d</td>
+<td>6d</td>
 </tr>
 <tr>
 <td><strong>Richemont</strong></td>
 <td>Stagiaire Assistant(e) Architecture Institutionnelle</td>
 <td>🇨🇭 GENEVA</td>
 <td><div align="center"><a href="https://richemont.wd3.myworkdayjobs.com/broadbean_external/job/GENEVA/Stagiaire-Assistante-Design-Innovation_JR134195-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5d</td>
+<td>6d</td>
 </tr>
 <tr>
 <td><strong>Roche</strong></td>
 <td>Intern – Patient Access &amp; Digital Operations (6 months, Basel)</td>
 <td>🇨🇭 Basel</td>
 <td><div align="center"><a href="https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Intern---Patient-Access---Digital-Operations--6-months--Basel-_202612-131435"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>Takeda</strong></td>
 <td>End-to-End Logistics Network Business Analyst Internship (80%-100%)</td>
 <td>🇨🇭 Zurich, Switzerland</td>
 <td><div align="center"><a href="https://takeda.wd502.myworkdayjobs.com/External/job/Zurich-Switzerland/End-to-End-Logistics-Network-Business-Analyst-Internship--80--100--_R0195862-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>Nexthink</strong></td>
 <td>Reception &amp; Workplace Experience Intern (Current students or FreshGrads only)</td>
 <td>🇨🇭 Lausanne, VD, Switzerland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/nexthink/744000166222695"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>8d</td>
+<td>9d</td>
 </tr>
 <tr>
 <td><strong>Swiss Medical Network</strong></td>
 <td>Praktikant/in Marketing &amp; Kommunikation</td>
 <td>🇨🇭 Zürich, ZH, Switzerland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/swissmedicalnetwork1/744000166232168"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>8d</td>
+<td>9d</td>
 </tr>
 <tr>
 <td><strong>Harmattan AI</strong></td>
 <td>Geospatial Mapping Engineer Intern</td>
 <td>🇨🇭 Lausanne</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/harmattan-ai/852d79f5-6e0c-40bc-85ca-ee8471ba77ce"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>9d</td>
+<td>10d</td>
 </tr>
 <tr>
 <td><strong>Swiss Medical Network</strong></td>
 <td>Praktikantin/Praktikant für Pflegezentrum (Einsatz 6-12 Monate) - Pflegezentrum</td>
 <td>🇨🇭 Zofingen, AG, Switzerland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/swissmedicalnetwork1/744000166013340"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>9d</td>
+<td>10d</td>
 </tr>
 <tr>
 <td><strong>Roche</strong></td>
 <td>Praktikum bei Basel Manufacturing Unit Monoclonal Antibody (MAB) im Bereich Asset Care  (für 12 Monate in Basel)</td>
 <td>🇨🇭 Basel</td>
 <td><div align="center"><a href="https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/Praktikum-bei-Basel-Manufacturing-Unit-Monoclonal-Antibody--MAB--im-Bereich-Asset-Care---fr-12-Monate-in-Basel-_202612-131093"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>9d</td>
+<td>10d</td>
 </tr>
 <tr>
 <td><strong>Veralto</strong></td>
 <td>Intern R&amp;D</td>
 <td>🇨🇭 Geneva, Switzerland</td>
 <td><div align="center"><a href="https://veralto.wd1.myworkdayjobs.com/HachJobs/job/Geneva-Switzerland/Intern-R-D_R10270043"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>9d</td>
+<td>10d</td>
 </tr>
 <tr>
 <td><strong>AccorHotel</strong></td>
 <td>Stagiaire en service F&amp;B (F/H/X) Montreux Jazz Café, Terrasse du Petit Palais, Funky Claude’s Bar – Printemps 2027</td>
 <td>🇨🇭 Montreux, VD, Switzerland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/accorhotel/744000165733919"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>Intuitive</strong></td>
-<td>Internship - Finance &amp; Sales Operations - 6 months - (Internship Convention Required)</td>
-<td>🇨🇭 Aubonne, SWITZERLAND, Switzerland</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/intuitive/744000165733896"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
+<td>11d</td>
 </tr>
 <tr>
 <td><strong>Johnson &amp; Johnson</strong></td>
 <td>Summer Intern - AI/ML</td>
 <td>🇨🇭 Allschwil, Basel-Country, Switzerland</td>
 <td><div align="center"><a href="https://jj.wd5.myworkdayjobs.com/JJ/job/Allschwil-Basel-Country-Switzerland/Summer-Intern---AI-ML_R-114729"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>12d</td>
+<td>13d</td>
 </tr>
 <tr>
 <td><strong>Johnson &amp; Johnson</strong></td>
 <td>Summer Intern - Statistics &amp; Decision Sciences</td>
 <td>🇨🇭 Allschwil, Basel-Country, Switzerland</td>
 <td><div align="center"><a href="https://jj.wd5.myworkdayjobs.com/JJ/job/Allschwil-Basel-Country-Switzerland/Summer-Intern---Statistics---Decision-Sciences_R-114530"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
+<td>14d</td>
 </tr>
 <tr>
 <td><strong>AFRY</strong></td>
 <td>Praktikant:in Wasser &amp; Abwasser 80-100% - Zürich</td>
 <td>🇨🇭 Zürich, ZH, Switzerland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/afry/744000165076290"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>14d</td>
+<td>15d</td>
 </tr>
 <tr>
 <td><strong>Biotechne</strong></td>
 <td>R&amp;D Mechanical Engineering Intern</td>
 <td>🇨🇭 Tolochenaz, Switzerland</td>
 <td><div align="center"><a href="https://biotechne.wd5.myworkdayjobs.com/Biotechne/job/Tolochenaz-Switzerland/R-D-Mechanical-Engineering-Intern_JR102288"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>14d</td>
+<td>15d</td>
 </tr>
 <tr>
 <td><strong>Biotechne</strong></td>
 <td>Software Engineering Intern</td>
 <td>🇨🇭 Tolochenaz, Switzerland</td>
 <td><div align="center"><a href="https://biotechne.wd5.myworkdayjobs.com/Biotechne/job/Tolochenaz-Switzerland/Software-Engineering-Intern_JR102294"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>14d</td>
+<td>15d</td>
 </tr>
 <tr>
 <td><strong>NVIDIA</strong></td>
 <td>Research Scientist Intern - 2027</td>
 <td>🇨🇭 Switzerland, Zurich</td>
 <td><div align="center"><a href="https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/Switzerland-Zurich/Research-Scientist-Intern---2027_JR2030742"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>14d</td>
+<td>15d</td>
 </tr>
 <tr>
 <td><strong>Richemont</strong></td>
 <td>Boutique Assistant Intern</td>
 <td>🇨🇭 GENEVA</td>
 <td><div align="center"><a href="https://richemont.wd3.myworkdayjobs.com/broadbean_external/job/GENEVA/Boutique-Assistant-Intern_JR136490"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>14d</td>
+<td>15d</td>
 </tr>
 <tr>
 <td><strong>Richemont</strong></td>
 <td>Talent Intern</td>
 <td>🇨🇭 GENEVA</td>
 <td><div align="center"><a href="https://richemont.wd3.myworkdayjobs.com/broadbean_external/job/GENEVA/Talent-Intern_JR136426"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>14d</td>
+<td>15d</td>
 </tr>
 <tr>
 <td><strong>StepStone Group</strong></td>
 <td>2027 Product Management and Investor Relations Intern</td>
 <td>🇨🇭 Zurich</td>
 <td><div align="center"><a href="https://www.stepstonegroup.com/current-opportunities/?gh_jid=8438276"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>15d</td>
+<td>16d</td>
 </tr>
 <tr>
 <td><strong>Charles River Associates</strong></td>
 <td>Intern/Strategy Consulting (Life Sciences practice) - Summer 2027</td>
 <td>🇨🇭 Zurich, Switzerland</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/charlesriverassociates/jobs/8416829"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>16d</td>
+<td>17d</td>
 </tr>
 <tr>
 <td><strong>Fastned</strong></td>
 <td>Praktikant / Werkstudent Expansion Management (m/w/d) - 6 Monate 💼</td>
 <td>🇨🇭 Zürich, Zürich, Switzerland</td>
 <td><div align="center"><a href="https://fastned.recruitee.com/o/praktikant-werkstudent-expansion-management-mwd-6-monate"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>16d</td>
-</tr>
-<tr>
-<td><strong>Roche</strong></td>
-<td>RiSM Praktikum für Studierende der Pharmazie, Pharmazeutischen Wissenschaften oder Pharmazeutischen Technologie (Basel, 6 Monate, ab November 2027)</td>
-<td>🇨🇭 Basel</td>
-<td><div align="center"><a href="https://roche.wd3.myworkdayjobs.com/roche-ext/job/Basel/RiSM-Internship-for-students-in-Pharmacy--Pharmaceutical-Science-or-Pharmaceutical-Technology--Basel--6-months-_202607-119575"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>16d</td>
+<td>17d</td>
 </tr>
 <tr>
 <td><strong>Swissquote</strong></td>
 <td>Brand Marketing Intern</td>
 <td>🇨🇭 Gland, VD, Switzerland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/swissquote/744000164319224"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>17d</td>
+<td>18d</td>
 </tr>
 <tr>
 <td><strong>Harmattan AI</strong></td>
 <td>Flight Control Intern - Stabilizing Unstable Aircraft</td>
 <td>🇨🇭 Lausanne</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/harmattan-ai/f775e0cd-c055-453a-af8f-8bf7a6cbb6ca"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>20d</td>
+<td>21d</td>
 </tr>
 <tr>
 <td><strong>Harmattan AI</strong></td>
 <td>Terrain Following and Collision Avoidance Intern</td>
 <td>🇨🇭 Lausanne</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/harmattan-ai/19f037a0-a880-47be-8bc2-1e5fb2d637b4"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>20d</td>
+<td>21d</td>
 </tr>
 <tr>
 <td><strong>Harmattan AI</strong></td>
 <td>Drone System Validation Engineer Intern</td>
 <td>🇨🇭 Lausanne</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/harmattan-ai/facb5764-6287-4f20-beb9-1faf4acd4178"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>20d</td>
+<td>21d</td>
 </tr>
 <tr>
 <td><strong>Alpha Financial Markets Consulting - Early Careers</strong></td>
 <td>Intern Consultant - Zurich</td>
 <td>🇨🇭 Zurich</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/alphafmcrolesearlycareers/jobs/8964115002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>20d</td>
+<td>21d</td>
 </tr>
 <tr>
 <td><strong>Harmattan AI</strong></td>
 <td>Inertial Navigation Engineer Intern</td>
 <td>🇨🇭 Lausanne</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/harmattan-ai/e1341aa3-00bb-4c76-8f6a-6c20ec489c57"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>21d</td>
+<td>22d</td>
 </tr>
 <tr>
 <td><strong>Harmattan AI</strong></td>
 <td>GNC Engineer Intern - Robust RL</td>
 <td>🇨🇭 Lausanne</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/harmattan-ai/d6df2892-5045-47e6-ae96-851f5e613e5c"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>21d</td>
+<td>22d</td>
 </tr>
 <tr>
 <td><strong>Alpha Financial Markets Consulting - Early Careers</strong></td>
 <td>Intern Consultant - Geneva</td>
 <td>🇨🇭 Geneva</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/alphafmcrolesearlycareers/jobs/8963622002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>21d</td>
+<td>22d</td>
 </tr>
 <tr>
 <td><strong>Ardentis</strong></td>
 <td>Stagiaire Marketing digital et Communication</td>
 <td>🇨🇭 Puidoux, VD, Switzerland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/ardentis1/744000163860439"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>21d</td>
+<td>22d</td>
 </tr>
 <tr>
 <td><strong>Swiss Medical Network</strong></td>
 <td>Stagiaire F&amp;B restauration</td>
 <td>🇨🇭 Lausanne, VD, Switzerland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/swissmedicalnetwork1/744000163870500"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>21d</td>
+<td>22d</td>
 </tr>
 <tr>
 <td><strong>Swiss Medical Network</strong></td>
 <td>Stagiaire service aux patients - guest relation</td>
 <td>🇨🇭 Lausanne, VD, Switzerland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/swissmedicalnetwork1/744000163870689"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>21d</td>
+<td>22d</td>
 </tr>
 <tr>
 <td><strong>Johnson &amp; Johnson</strong></td>
 <td>Intern Marketing Surgery</td>
 <td>🇨🇭 Zug, Switzerland</td>
 <td><div align="center"><a href="https://jj.wd5.myworkdayjobs.com/JJ/job/Zug-Switzerland/Intern-Marketing-Surgery_R-113090-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>21d</td>
+<td>22d</td>
 </tr>
 <tr>
 <td><strong>Liechtensteinische Landesverwaltung</strong></td>
 <td>Praktikant Botschaft Bern 40% (m/w/d)</td>
 <td>🇨🇭 Bern, BE, Switzerland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/liechtensteinischelandesverwaltung/744000163697978"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>22d</td>
+<td>23d</td>
 </tr>
 <tr>
 <td><strong>Relais &amp; Châteaux</strong></td>
 <td>Praktikum Service (m/w)</td>
 <td>🇨🇭 Adelboden, BE, Switzerland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/relaischateaux/744000163414048"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>23d</td>
+<td>24d</td>
 </tr>
 <tr>
 <td><strong>Relais &amp; Châteaux</strong></td>
 <td>Praktikum Front Office (m/w)</td>
 <td>🇨🇭 Adelboden, BE, Switzerland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/relaischateaux/744000163412872"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>23d</td>
+<td>24d</td>
 </tr>
 <tr>
 <td><strong>Harmattan AI</strong></td>
 <td>Mechatronics Engineer Intern - Automated UAV Calibration</td>
 <td>🇨🇭 Lausanne</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/harmattan-ai/e797faf2-88d4-48ff-8a8d-917b50ed207e"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>24d</td>
+<td>25d</td>
 </tr>
 <tr>
 <td><strong>Bayer</strong></td>
 <td>Marketing Intern Nutrition (m/f/d) - 80-100% - 12 month</td>
 <td>🇨🇭 Zürich, Switzerland</td>
 <td><div align="center"><a href="https://bayer.wd103.myworkdayjobs.com/Bayer_External_Career_Site/job/Zrich-Switzerland/Marketing-Intern-Nutrition--m-f-d----80-100----12-month_JR10001136"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>26d</td>
+<td>27d</td>
 </tr>
 <tr>
 <td><strong>Sika AG</strong></td>
 <td>Praktikum Anwendungstechnik</td>
 <td>🇨🇭 Zürich, ZH, Switzerland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sikaag/744000162482659"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>28d</td>
-</tr>
-<tr>
-<td><strong>Sika AG</strong></td>
-<td>Praktikant als Sachbearbeiter Verkaufsinnendienst (w/m/d)</td>
-<td>🇨🇭 Sarnen, OW, Switzerland</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/sikaag/744000162465399"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>28d</td>
+<td>29d</td>
 </tr>
 <tr>
 <td><strong>Harmattan AI</strong></td>
 <td>Mechatronics Engineer Intern- Sensor Integration and Test</td>
 <td>🇨🇭 Lausanne</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/harmattan-ai/d7fcdbdc-6977-42b0-aa1d-0c2b518c8fcd"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>29d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Harmattan AI</strong></td>
 <td>FPGA Engineer Intern</td>
 <td>🇨🇭 Lausanne</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/harmattan-ai/7e07eb82-d1e7-4258-b0d6-7371b26f5923"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>Sereact</strong></td>
 <td>Internship Teleoperation &amp; Data Labeling - Switzerland</td>
 <td>🇨🇭 St. Gallen, Switzerland</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/sereact/6c550454-1365-4ac1-ab63-db2281806b61"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
-</tr>
-<tr>
-<td><strong>SwissBorg</strong></td>
-<td>Cybersecurity Intern</td>
-<td>🇨🇭 Lausanne</td>
-<td><div align="center"><a href="https://jobs.lever.co/swissborg/00a8d5ba-8822-46d9-9581-c7a387c925bb"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>31d</td>
-</tr>
-<tr>
-<td><strong>Swissquote</strong></td>
-<td>Digital Designer Intern</td>
-<td>🇨🇭 Gland, VD, Switzerland</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/swissquote/744000161750331"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>31d</td>
 </tr>
 <tr>
@@ -497,193 +490,207 @@
 <td>31d</td>
 </tr>
 <tr>
+<td><strong>SwissBorg</strong></td>
+<td>Cybersecurity Intern</td>
+<td>🇨🇭 Lausanne</td>
+<td><div align="center"><a href="https://jobs.lever.co/swissborg/00a8d5ba-8822-46d9-9581-c7a387c925bb"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>32d</td>
+</tr>
+<tr>
+<td><strong>Swissquote</strong></td>
+<td>Digital Designer Intern</td>
+<td>🇨🇭 Gland, VD, Switzerland</td>
+<td><div align="center"><a href="https://jobs.smartrecruiters.com/swissquote/744000161750331"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>32d</td>
+</tr>
+<tr>
 <td><strong>CERN</strong></td>
 <td>Short Term Internship 2027 - LEGAL</td>
 <td>🇨🇭 Geneva, GE, Switzerland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/cern/744000161308760"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35d</td>
+<td>36d</td>
 </tr>
 <tr>
 <td><strong>Drees &amp; Sommer SE</strong></td>
 <td>Praktikum (w/m/d) Baumanagement / Bauleitung 80-100% in Chur</td>
 <td>🇨🇭 Zürich, ZH, Switzerland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000161240819"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35d</td>
+<td>36d</td>
 </tr>
 <tr>
 <td><strong>Swissquote</strong></td>
 <td>Client Service Representative Intern</td>
 <td>🇨🇭 Dübendorf, ZH, Switzerland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/swissquote/744000161230837"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35d</td>
+<td>36d</td>
 </tr>
 <tr>
 <td><strong>StepStone Group</strong></td>
 <td>2027 Private Debt Evergreen Solutions Intern</td>
 <td>🇨🇭 Zurich</td>
 <td><div align="center"><a href="https://www.stepstonegroup.com/current-opportunities/?gh_jid=8354259"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>43d</td>
+<td>44d</td>
 </tr>
 <tr>
 <td><strong>CERN</strong></td>
 <td>Short Term Internship 2027 - Logistics &amp; Transport</td>
 <td>🇨🇭 Geneva, GE, Switzerland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/cern/744000159640320"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>43d</td>
+<td>44d</td>
 </tr>
 <tr>
 <td><strong>CERN</strong></td>
 <td>Short Term Internship 2027 - Human Resources</td>
 <td>🇨🇭 Geneva, GE, Switzerland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/cern/744000159638100"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>43d</td>
+<td>44d</td>
 </tr>
 <tr>
 <td><strong>CERN</strong></td>
 <td>Short Term Internship 2027 - Finance, Control &amp; Audit</td>
 <td>🇨🇭 Geneva, GE, Switzerland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/cern/744000159636711"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>43d</td>
+<td>44d</td>
 </tr>
 <tr>
 <td><strong>CERN</strong></td>
 <td>Short Term Internship 2027 - Facilities &amp; Infrastructure Management</td>
 <td>🇨🇭 Geneva, GE, Switzerland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/cern/744000159636901"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>43d</td>
+<td>44d</td>
 </tr>
 <tr>
 <td><strong>CERN</strong></td>
 <td>Short Term Internship 2027 - Communication &amp; Stakeholder Engagement</td>
 <td>🇨🇭 Geneva, GE, Switzerland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/cern/744000159636610"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>43d</td>
+<td>44d</td>
 </tr>
 <tr>
 <td><strong>CERN</strong></td>
 <td>Short Term Internship 2027 - Administration</td>
 <td>🇨🇭 Geneva, GE, Switzerland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/cern/744000159634601"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>43d</td>
+<td>44d</td>
 </tr>
 <tr>
 <td><strong>CERN</strong></td>
 <td>Short Term Internship 2027 - Mechanical Engineering</td>
 <td>🇨🇭 Geneva, GE, Switzerland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/cern/744000159635099"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>43d</td>
+<td>44d</td>
 </tr>
 <tr>
 <td><strong>CERN</strong></td>
 <td>Short Term Internship 2027 - Information Technologies</td>
 <td>🇨🇭 Geneva, GE, Switzerland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/cern/744000159634239"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>43d</td>
+<td>44d</td>
 </tr>
 <tr>
 <td><strong>CERN</strong></td>
 <td>Short Term Internship 2027 - Health, Safety, Environment &amp; Sustainability</td>
 <td>🇨🇭 Geneva, GE, Switzerland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/cern/744000159633159"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>43d</td>
+<td>44d</td>
 </tr>
 <tr>
 <td><strong>CERN</strong></td>
 <td>Short Term Internship 2027 - Electronics Engineering</td>
 <td>🇨🇭 Geneva, GE, Switzerland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/cern/744000159632039"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>43d</td>
+<td>44d</td>
 </tr>
 <tr>
 <td><strong>CERN</strong></td>
 <td>Short Term Internship 2027 - Electrical Engineering</td>
 <td>🇨🇭 Geneva, GE, Switzerland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/cern/744000159628364"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>43d</td>
+<td>44d</td>
 </tr>
 <tr>
 <td><strong>CERN</strong></td>
 <td>Short Term Internship 2027 - Data Science, AI &amp; Analytics</td>
 <td>🇨🇭 Geneva, GE, Switzerland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/cern/744000159629244"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>43d</td>
+<td>44d</td>
 </tr>
 <tr>
 <td><strong>CERN</strong></td>
 <td>Short Term Internship 2027 - Civil Engineering</td>
 <td>🇨🇭 Geneva, GE, Switzerland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/cern/744000159628329"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>43d</td>
+<td>44d</td>
 </tr>
 <tr>
 <td><strong>CERN</strong></td>
 <td>Short Term Internship 2027 - Chemical, Materials &amp; Process Engineering</td>
 <td>🇨🇭 Geneva, GE, Switzerland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/cern/744000159627309"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>43d</td>
+<td>44d</td>
 </tr>
 <tr>
 <td><strong>Drees &amp; Sommer SE</strong></td>
 <td>Praktikum (w/m/d) Baumanagement / Bauleitung 80-100%</td>
 <td>🇨🇭 Zürich, ZH, Switzerland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000159566561"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>43d</td>
+<td>44d</td>
 </tr>
 <tr>
 <td><strong>Auterion</strong></td>
 <td>Flight Control Intern</td>
 <td>🇨🇭 Zurich, Switzerland</td>
 <td><div align="center"><a href="https://auterion.com/company/careers-open-position/8928210002?gh_jid=8928210002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>44d</td>
+<td>45d</td>
 </tr>
 <tr>
 <td><strong>StepStone Group</strong></td>
 <td>2027 Private Debt Product Management Intern</td>
 <td>🇨🇭 Zurich</td>
 <td><div align="center"><a href="https://www.stepstonegroup.com/current-opportunities/?gh_jid=8350072"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>44d</td>
+<td>45d</td>
 </tr>
 <tr>
 <td><strong>Oviva</strong></td>
 <td>ZMB Praktikum/Des. Ernährungsberater*in BSc (a)</td>
 <td>🇨🇭 Zürich</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/oviva/c16c2d9b-4c23-41b2-bb32-d737e0cc4c6c"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>45d</td>
+<td>46d</td>
 </tr>
 <tr>
 <td><strong>Wingtra AG</strong></td>
 <td>Working Student - Business and Office Administrator (40-50%) 💼</td>
 <td>🇨🇭 Zürich</td>
 <td><div align="center"><a href="https://jobs.lever.co/wingtra-2/7348da72-13f9-461e-8f24-140d2134cf93"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>51d</td>
+<td>52d</td>
 </tr>
 <tr>
 <td><strong>Skydio</strong></td>
 <td>Autonomy Engineer Intern, Simulation &amp; Robotics, 2027 (Zurich)</td>
 <td>🇨🇭 Zurich, Switzerland</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/skydio/05f020b1-9023-49c5-bac4-42dbd8552d3a"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>52d</td>
+<td>53d</td>
 </tr>
 <tr>
 <td><strong>Skydio</strong></td>
 <td>Autonomy Engineer Intern, Reinforcement Learning, 2027 (Zurich)</td>
 <td>🇨🇭 Zurich, Switzerland</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/skydio/bdf927bf-8ec0-4bf4-9145-8211db836b6a"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>52d</td>
+<td>53d</td>
 </tr>
 <tr>
 <td><strong>Adaptyv</strong></td>
 <td>Intern, Molecular Biology</td>
 <td>🇨🇭 Lausanne</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/adaptyv/9bfcccdb-8d60-4766-9600-295e0440349d"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>59d</td>
+<td>2mo</td>
 </tr>
 <tr>
 <td><strong>Adaptyv</strong></td>
 <td>Lab Automation Internship</td>
 <td>🇨🇭 Lausanne</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/adaptyv/d490ee05-1c8f-464f-978a-f67467ed3f4e"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>59d</td>
+<td>2mo</td>
 </tr>
 <tr>
 <td><strong>Roland Berger</strong></td>
@@ -728,24 +735,17 @@
 <td>2mo</td>
 </tr>
 <tr>
-<td><strong>RAI</strong></td>
-<td>Autonomous Agent Engineering Intern</td>
-<td>🇨🇭 Zurich</td>
-<td><div align="center"><a href="https://jobs.lever.co/rai/dff73976-3e91-4897-af10-8d2433c63204"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td><strong>Indie Campers</strong></td>
+<td>Tourism &amp; Operations Internship</td>
+<td>🇨🇭 Zürich, Zürich, Switzerland</td>
+<td><div align="center"><a href="https://job-boards.greenhouse.io/indiecampers/jobs/8759649002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>3mo</td>
 </tr>
 <tr>
-<td><strong>RAI</strong></td>
-<td>Sensor Calibration &amp; Integration Intern</td>
-<td>🇨🇭 Zurich</td>
-<td><div align="center"><a href="https://jobs.lever.co/rai/7add1b9b-aa30-4d93-8cef-2c0a57e6d11f"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3mo</td>
-</tr>
-<tr>
-<td><strong>RAI</strong></td>
-<td>Internship - Software Engineering</td>
-<td>🇨🇭 Zurich</td>
-<td><div align="center"><a href="https://jobs.lever.co/rai/46c744a8-2817-4453-8b3b-20b6d0ea1ed9"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td><strong>Indie Campers</strong></td>
+<td>Tourism &amp; Operations Internship</td>
+<td>🇨🇭 Geneva, Geneva, Switzerland</td>
+<td><div align="center"><a href="https://job-boards.greenhouse.io/indiecampers/jobs/8806095002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>3mo</td>
 </tr>
 <tr>
@@ -777,6 +777,20 @@
 <td>5mo</td>
 </tr>
 <tr>
+<td><strong>Oryctérope Transalpin</strong></td>
+<td>Quant Developer Intern</td>
+<td>🇨🇭 Martigny, Valais, Switzerland</td>
+<td><div align="center"><a href="https://job-boards.greenhouse.io/orycteropetransalpin/jobs/5151561007?gh_jid=5151561007"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>6mo</td>
+</tr>
+<tr>
+<td><strong>Oryctérope Transalpin</strong></td>
+<td>Trading Associate Intern</td>
+<td>🇨🇭 Martigny, Valais, Switzerland</td>
+<td><div align="center"><a href="https://job-boards.greenhouse.io/orycteropetransalpin/jobs/5151582007?gh_jid=5151582007"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>6mo</td>
+</tr>
+<tr>
 <td><strong>Dialectic</strong></td>
 <td>Blockchain Developer Intern</td>
 <td>🇨🇭 Zug, Switzerland</td>
@@ -789,13 +803,6 @@
 <td>🇨🇭 Zürich, ZH, Switzerland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sikaag/744000112661567"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>9mo</td>
-</tr>
-<tr>
-<td><strong>RAI</strong></td>
-<td>Internship</td>
-<td>🇨🇭 Zurich</td>
-<td><div align="center"><a href="https://jobs.lever.co/rai/c121ffe1-e462-4902-a32f-d4f4aec02bc0"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>23mo</td>
 </tr>
 <tr>
 <td><strong>Consileon Frankfurt GmbH</strong></td>
