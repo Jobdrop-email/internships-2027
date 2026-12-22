@@ -1,6 +1,6 @@
 # 🇪🇸 Spain: all open internships 2027
 
-126 roles, newest first. [Back to the list](../README.md) · [Get the ones that fit your CV by email](https://jobdrop.email/?src=github-country)
+132 roles, newest first. [Back to the list](../README.md) · [Get the ones that fit your CV by email](https://jobdrop.email/?src=github-country)
 
 <table>
 <thead>
@@ -14,87 +14,115 @@
 </thead>
 <tbody>
 <tr>
-<td>🆕 <strong>Agilent</strong></td>
+<td>🆕 <strong>Thunes</strong></td>
+<td>Customer Marketing Intern (Global)</td>
+<td>🇪🇸 Barcelona, Barcelona, Spain; Singapore, Central, Singapore</td>
+<td><div align="center"><a href="https://www.thunes.com/jobs/8206270003?gh_jid=8206270003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td>🆕 <strong>Johnson &amp; Johnson</strong></td>
+<td>Internship Business Finance</td>
+<td>🇪🇸 Madrid, Spain</td>
+<td><div align="center"><a href="https://jj.wd5.myworkdayjobs.com/JJ/job/Madrid-Spain/Internship-Business-Finance_R-103997"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>0d</td>
+</tr>
+<tr>
+<td>🆕 <strong>Delivery Hero</strong></td>
+<td>Brand Ads Data Analyst Intern Spain</td>
+<td>🇪🇸 Madrid, Spain</td>
+<td><div align="center"><a href="https://jobs.smartrecruiters.com/deliveryhero/744000168270379"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td>🆕 <strong>Delivery Hero</strong></td>
+<td>Impact and Sustainability Intern</td>
+<td>🇪🇸 Barcelona, Spain</td>
+<td><div align="center"><a href="https://jobs.smartrecruiters.com/deliveryhero/744000168197254"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td>🆕 <strong>VusionGroup SA</strong></td>
+<td>Solution Engineer (Intern)</td>
+<td>🇪🇸 Alcobendas, MD, Spain</td>
+<td><div align="center"><a href="https://jobs.smartrecruiters.com/vusiongroupsa/744000168213263"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td>🆕 <strong>Street Child</strong></td>
+<td>Swiss Fundraising Intern</td>
+<td>🇪🇸 Barcelona, Catalonia, Spain</td>
+<td><div align="center"><a href="https://apply.workable.com/j/C3C30D7CEE"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>1d</td>
+</tr>
+<tr>
+<td><strong>Agilent</strong></td>
 <td>EMEA BioPharma &amp; Life Sciences Technical Marketing Intern (12-month internship, July 2027)</td>
 <td>🇪🇸 Spain-Barcelona</td>
 <td><div align="center"><a href="https://agilent.wd5.myworkdayjobs.com/Agilent_Student_Careers/job/Spain-Barcelona/EMEA-BioPharma---Life-Sciences-Technical-Marketing-Intern--12-month-internship--July-2027-_4041465"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2d</td>
+<td>3d</td>
 </tr>
 <tr>
-<td>🆕 <strong>Agilent</strong></td>
+<td><strong>Agilent</strong></td>
 <td>EMEA Applied Markets Technical Marketing Intern (Engineering / Energy &amp; Materials, 12-month internship, May 2027)</td>
 <td>🇪🇸 Spain-Barcelona</td>
 <td><div align="center"><a href="https://agilent.wd5.myworkdayjobs.com/Agilent_Student_Careers/job/Spain-Barcelona/EMEA-Applied-Markets-Technical-Marketing-Intern--Engineering---Energy---Materials--12-month-internship--May-2027-_4041468"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2d</td>
+<td>3d</td>
 </tr>
 <tr>
-<td>🆕 <strong>Agilent</strong></td>
+<td><strong>Agilent</strong></td>
 <td>EMEA Marketing Operations &amp; Process Internship (12-month internship, June 2027)</td>
 <td>🇪🇸 Spain-Barcelona</td>
 <td><div align="center"><a href="https://agilent.wd5.myworkdayjobs.com/Agilent_Student_Careers/job/Spain-Barcelona/EMEA-Marketing-Operations---Process-Internship--12-month-internship--June-2027-_4041461"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2d</td>
+<td>3d</td>
 </tr>
 <tr>
-<td>🆕 <strong>Agilent</strong></td>
+<td><strong>Agilent</strong></td>
 <td>EMEA Marketing Communications &amp; Content Intern (12-month internship, July 2027)</td>
 <td>🇪🇸 Spain-Barcelona</td>
 <td><div align="center"><a href="https://agilent.wd5.myworkdayjobs.com/Agilent_Student_Careers/job/Spain-Barcelona/EMEA-Marketing-Communications---Content-Intern--12-month-internship-_4041459"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2d</td>
+<td>3d</td>
 </tr>
 <tr>
-<td>🆕 <strong>GE Vernova Executive</strong></td>
+<td><strong>GE Vernova Executive</strong></td>
 <td>Cost Modeling Intern</td>
 <td>🇪🇸 Madrid</td>
 <td><div align="center"><a href="https://gevernova.wd5.myworkdayjobs.com/Only_Confidential_Executive_Recruiting/job/Madrid/Cost-Modeling-Intern_R5062173-3"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2d</td>
+<td>3d</td>
 </tr>
 <tr>
-<td>🆕 <strong>GE Vernova Executive</strong></td>
+<td><strong>GE Vernova Executive</strong></td>
 <td>Alarm Persistence and Recovery Architecture Internship</td>
 <td>🇪🇸 Barcelona</td>
 <td><div align="center"><a href="https://gevernova.wd5.myworkdayjobs.com/Only_Confidential_Executive_Recruiting/job/Barcelona/Alarm-Persistence-and-Recovery-Architecture-Internship_R5062074-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2d</td>
+<td>3d</td>
 </tr>
 <tr>
-<td>🆕 <strong>GE Vernova Executive</strong></td>
+<td><strong>GE Vernova Executive</strong></td>
 <td>Redefinition of Parameter Architecture for Controls Internship</td>
 <td>🇪🇸 Barcelona</td>
 <td><div align="center"><a href="https://gevernova.wd5.myworkdayjobs.com/Only_Confidential_Executive_Recruiting/job/Barcelona/Redefinition-of-Parameter-Architecture-for-Controls-Internship_R5062079-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2d</td>
+<td>3d</td>
 </tr>
 <tr>
 <td><strong>Applus IDIADA</strong></td>
 <td>Internship- Passive Safety Quality</td>
 <td>🇪🇸 Tarragona, CT, Spain</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/applusidiada1/744000167840884"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3d</td>
-</tr>
-<tr>
-<td><strong>MDLZ</strong></td>
-<td>Taste the Future - Process Engineer Intern - Montornes, Spain</td>
-<td>🇪🇸 Montornes, Spain</td>
-<td><div align="center"><a href="https://mdlz.wd3.myworkdayjobs.com/External/job/Montornes-Spain/Taste-the-Future---Process-Engineer-Intern---Montornes--Spain_R-180345"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td><strong>Rojo Integrations</strong></td>
 <td>Marketing Intern – Performance Marketeer</td>
 <td>🇪🇸 Barcelona, Spain (Hybrid)</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/rojointegrations/286cad85-42a5-4766-ac9d-05c840f895e1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4d</td>
+<td>5d</td>
 </tr>
 <tr>
 <td><strong>Drees &amp; Sommer SE</strong></td>
 <td>INTERNSHIP - Human Resources</td>
 <td>🇪🇸 Málaga, AN, Spain</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000167657904"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>4d</td>
-</tr>
-<tr>
-<td><strong>Celonis</strong></td>
-<td>Talent Acquisition Coordinator Graduated Internship (12 months)</td>
-<td>🇪🇸 Madrid, Spain</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/celonis/jobs/8221058003?gh_jid=8221058003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>5d</td>
 </tr>
 <tr>
@@ -102,20 +130,13 @@
 <td>Go-To-Market Operations &amp; Enablement Intern</td>
 <td>🇪🇸 Barcelona, Barcelona, Spain</td>
 <td><div align="center"><a href="https://www.thunes.com/jobs/8235618003?gh_jid=8235618003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5d</td>
+<td>6d</td>
 </tr>
 <tr>
 <td><strong>Syngenta Group</strong></td>
 <td>Breeding Internship</td>
 <td>🇪🇸 Murcia, Spain</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/syngentagroup/744000167465210"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5d</td>
-</tr>
-<tr>
-<td><strong>Geotab</strong></td>
-<td>Solutions Engineering Intern - Madrid</td>
-<td>🇪🇸 Madrid, Spain - Spain</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/geotab/jobs/5462482008"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>6d</td>
 </tr>
 <tr>
@@ -123,167 +144,153 @@
 <td>SAP iXp Intern - Sales Development Associate (SDA), German - speaking, Barcelona</td>
 <td>🇪🇸 Barcelona, Spain</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000167224098"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>GE Vernova Executive</strong></td>
 <td>Customer Fulfilment Intern</td>
 <td>🇪🇸 Madrid</td>
 <td><div align="center"><a href="https://gevernova.wd5.myworkdayjobs.com/Only_Confidential_Executive_Recruiting/job/Madrid/Customer-Fulfilment-Intern_R5061443"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>Publicit Global</strong></td>
 <td>Sales Development Representative Intern, UK market</td>
 <td>🇪🇸 Barcelona</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/publicit/625d006d-312e-4a59-816f-27ffbe1caad5"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>7d</td>
+<td>8d</td>
 </tr>
 <tr>
 <td><strong>Publicit Global</strong></td>
 <td>Sales Development Representative Intern</td>
 <td>🇪🇸 Barcelona</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/publicit/46fde2a9-69e5-4ec7-907a-6687e86a8042"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>7d</td>
-</tr>
-<tr>
-<td><strong>Celonis</strong></td>
-<td>Graduated Internship Global Customer Transformation (12 months)</td>
-<td>🇪🇸 Madrid, Spain</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/celonis/jobs/8209193003?gh_jid=8209193003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>7d</td>
+<td>8d</td>
 </tr>
 <tr>
 <td><strong>Holidu</strong></td>
 <td>Intern SDR Spain (part-time) - (all genders)</td>
 <td>🇪🇸 Madrid</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/Holidu/f5714029-87d6-4e20-b042-c74c174874ee"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
+<td>11d</td>
 </tr>
 <tr>
 <td><strong>Holidu</strong></td>
 <td>Intern Sales Development Representative Spain (all genders)</td>
 <td>🇪🇸 Madrid</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/Holidu/47777807-2482-4939-8108-ce435864d8d1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
-</tr>
-<tr>
-<td><strong>Celonis</strong></td>
-<td>Intern Online Training Translation (Spanish &amp; French speaking)</td>
-<td>🇪🇸 Madrid, Spain</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/celonis/jobs/8209111003?gh_jid=8209111003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
+<td>11d</td>
 </tr>
 <tr>
 <td><strong>SpotLab</strong></td>
 <td>Biomedical Engineer Internship</td>
 <td>🇪🇸 Madrid, Comunidad de Madrid, Spain</td>
 <td><div align="center"><a href="https://spotlab.recruitee.com/o/biomedical-engineer-internship"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>11d</td>
+<td>12d</td>
 </tr>
 <tr>
 <td><strong>AccorHotel</strong></td>
 <td>Food &amp; Beverage Internship</td>
 <td>🇪🇸 Barcelona, BARCELONA, Spain</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/accorhotel/744000166414329"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>11d</td>
+<td>12d</td>
 </tr>
 <tr>
 <td><strong>AccorHotel</strong></td>
 <td>Kitchen Internship</td>
 <td>🇪🇸 Barcelona, BARCELONA, Spain</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/accorhotel/744000166413460"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>11d</td>
+<td>12d</td>
 </tr>
 <tr>
 <td><strong>AccorHotel</strong></td>
 <td>Reservation Internship</td>
 <td>🇪🇸 Barcelona, BARCELONA, Spain</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/accorhotel/744000166413780"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>11d</td>
+<td>12d</td>
 </tr>
 <tr>
 <td><strong>AccorHotel</strong></td>
 <td>Sales Internship</td>
 <td>🇪🇸 Barcelona, CT, Spain</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/accorhotel/744000166413839"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>11d</td>
+<td>12d</td>
 </tr>
 <tr>
 <td><strong>AccorHotel</strong></td>
 <td>Finance Internship</td>
 <td>🇪🇸 Barcelona, CT, Spain</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/accorhotel/744000166413599"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>11d</td>
+<td>12d</td>
 </tr>
 <tr>
 <td><strong>AccorHotel</strong></td>
 <td>Front Office Internship</td>
 <td>🇪🇸 Barcelona, CT, Spain</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/accorhotel/744000166410825"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>11d</td>
+<td>12d</td>
+</tr>
+<tr>
+<td><strong>Kantox</strong></td>
+<td>Marketing Intern - Design &amp; Communication</td>
+<td>🇪🇸 Barcelona, Spain</td>
+<td><div align="center"><a href="https://apply.workable.com/j/8FB79FD392"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>12d</td>
 </tr>
 <tr>
 <td><strong>The Social Hub</strong></td>
 <td>Summer Sales Intern</td>
 <td>🇪🇸 ES-Barcelona</td>
 <td><div align="center"><a href="https://job-boards.eu.greenhouse.io/thesocialhub/jobs/5073254101"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>12d</td>
+<td>13d</td>
 </tr>
 <tr>
 <td><strong>MET Group</strong></td>
 <td>Legal Intern</td>
 <td>🇪🇸 Madrid, MD, Spain</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/metgroup/744000166208379"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>12d</td>
+<td>13d</td>
 </tr>
 <tr>
 <td><strong>Aimplas</strong></td>
 <td>Quality &amp; Continuous Improvement Intern (Prácticas Fromativas)</td>
 <td>🇪🇸 Valencia</td>
 <td><div align="center"><a href="https://aimplas.jobs.personio.com/job/2926335"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
+<td>14d</td>
 </tr>
 <tr>
 <td><strong>Louvre Hotels Group</strong></td>
 <td>Procurement Internship</td>
 <td>🇪🇸 Madrid, MD, Spain</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/louvrehotelsgroup/744000165994852"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
+<td>14d</td>
 </tr>
 <tr>
 <td><strong>Fticonsulting</strong></td>
 <td>Intern / Competition Practice / Madrid</td>
 <td>🇪🇸 Madrid, Spain</td>
 <td><div align="center"><a href="https://fticonsulting.wd108.myworkdayjobs.com/CompassLexeconCareers/job/Madrid-Spain/Intern---Competition-Practice---Madrid_JR261344"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
+<td>14d</td>
 </tr>
 <tr>
 <td><strong>Thunes</strong></td>
 <td>Pricing Intern</td>
 <td>🇪🇸 Barcelona, Barcelona, Spain</td>
 <td><div align="center"><a href="https://www.thunes.com/jobs/8216967003?gh_jid=8216967003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>17d</td>
+<td>18d</td>
 </tr>
 <tr>
 <td><strong>Fever</strong></td>
 <td>M&amp;A Integration Intern</td>
 <td>🇪🇸 Madrid</td>
 <td><div align="center"><a href="https://job-boards.eu.greenhouse.io/feverup/jobs/4761548101"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>18d</td>
+<td>19d</td>
 </tr>
 <tr>
 <td><strong>Drees &amp; Sommer SE</strong></td>
 <td>INTERNSHIP – Digital Portfolio Management</td>
 <td>🇪🇸 Málaga, AN, Spain</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/dreessommerse/744000164997901"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>18d</td>
-</tr>
-<tr>
-<td><strong>Celonis</strong></td>
-<td>Intern AI &amp; Management Consulting (Agentic Customer Journey)</td>
-<td>🇪🇸 Madrid, Spain</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/celonis/jobs/8222490003?gh_jid=8222490003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>19d</td>
 </tr>
 <tr>
@@ -291,111 +298,118 @@
 <td>Member Operations Intern</td>
 <td>🇪🇸 ES-Barcelona</td>
 <td><div align="center"><a href="https://job-boards.eu.greenhouse.io/thesocialhub/jobs/5056828101"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>19d</td>
+<td>20d</td>
 </tr>
 <tr>
 <td><strong>Applus IDIADA</strong></td>
 <td>Internship - Cybersecurity</td>
 <td>🇪🇸 Tarragona, CT, Spain</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/applusidiada1/744000164590089"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>20d</td>
-</tr>
-<tr>
-<td><strong>Applus IDIADA</strong></td>
-<td>Internship - Automotive Regulatory &amp; Compliance</td>
-<td>🇪🇸 Tarragona, Catalunya, Spain</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/applusidiada1/744000164542089"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>20d</td>
+<td>21d</td>
 </tr>
 <tr>
 <td><strong>IN-VR</strong></td>
 <td>Commercial and Account Management Intern (Remote)</td>
 <td>🇪🇸 Barcelona, CT, Spain</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/in-vr/744000164633679"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>20d</td>
+<td>21d</td>
 </tr>
 <tr>
 <td><strong>SAP</strong></td>
 <td>SAP iXp Internship - Digital Demand Associate (DDA), Barcelona</td>
 <td>🇪🇸 Barcelona, Spain</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000164524148"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>20d</td>
+<td>21d</td>
 </tr>
 <tr>
 <td><strong>SAP</strong></td>
 <td>SAP iXp Intern - Sales Development Associate (SDA), French-speaking, Barcelona</td>
 <td>🇪🇸 Barcelona, Spain</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000164514460"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>20d</td>
+<td>21d</td>
 </tr>
 <tr>
 <td><strong>SAP</strong></td>
 <td>SAP iXp Intern - Sales Development Associate (SDA), Italian-speaking, Barcelona</td>
 <td>🇪🇸 Barcelona, Spain</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000164514969"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>20d</td>
+<td>21d</td>
 </tr>
 <tr>
 <td><strong>SAP</strong></td>
 <td>SAP iXp Intern - Sales Development Associate (SDA), Dutch/Flemish-speaking, Barcelona</td>
 <td>🇪🇸 Barcelona, Spain</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000164514899"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>20d</td>
+<td>21d</td>
 </tr>
 <tr>
 <td><strong>SAP</strong></td>
 <td>SAP iXp Intern - Sales Development Associate (SDA), Swedish-speaking, Barcelona</td>
 <td>🇪🇸 Barcelona, Spain</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000164514819"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>20d</td>
+<td>21d</td>
 </tr>
 <tr>
 <td><strong>SAP</strong></td>
 <td>SAP iXp Intern - Sales Development Associate (SDA), Norwegian-speaking, Barcelona</td>
 <td>🇪🇸 Barcelona, Spain</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000164512800"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>20d</td>
+<td>21d</td>
 </tr>
 <tr>
 <td><strong>SAP</strong></td>
 <td>SAP iXp Intern - Sales Development Associate (SDA), Finnish-speaking, Barcelona</td>
 <td>🇪🇸 Barcelona, Spain</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000164514699"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>20d</td>
+<td>21d</td>
 </tr>
 <tr>
 <td><strong>SAP</strong></td>
 <td>SAP iXp Intern - Sales Development Associate (SDA), Danish-speaking, Barcelona</td>
 <td>🇪🇸 Barcelona, Spain</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000164514649"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>20d</td>
+<td>21d</td>
 </tr>
 <tr>
 <td><strong>SAP</strong></td>
 <td>SAP iXp Intern - Sales Development Associate (SDA), English-speaking (UKI), Barcelona</td>
 <td>🇪🇸 Barcelona, Spain</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000164514259"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>20d</td>
+<td>21d</td>
+</tr>
+<tr>
+<td><strong>Titan OS</strong></td>
+<td>Data Intern</td>
+<td>🇪🇸 Barcelona, Catalonia, Spain</td>
+<td><div align="center"><a href="https://apply.workable.com/j/05F9C93C24"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>21d</td>
+</tr>
+<tr>
+<td><strong>Idoven</strong></td>
+<td>Social Media &amp; Marketing Intern</td>
+<td>🇪🇸 Madrid, Community of Madrid, Spain</td>
+<td><div align="center"><a href="https://apply.workable.com/j/2D65DA5734"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>21d</td>
 </tr>
 <tr>
 <td><strong>Esri</strong></td>
 <td>R&amp;D Internship – Developer Technology</td>
 <td>🇪🇸 Barcelona, ES</td>
 <td><div align="center"><a href="https://www.esri.com/careers/5298905007?gh_jid=5298905007"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>21d</td>
+<td>22d</td>
 </tr>
 <tr>
-<td><strong>Celonis</strong></td>
-<td>Intern AI Solutions &amp; Value Engineering (Agentic Customer Journey)</td>
-<td>🇪🇸 Madrid, Spain</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/celonis/jobs/8213877003?gh_jid=8213877003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>24d</td>
+<td><strong>Titan OS</strong></td>
+<td>Finance Intern</td>
+<td>🇪🇸 Barcelona, Catalonia, Spain</td>
+<td><div align="center"><a href="https://apply.workable.com/j/5F3ADEEA4B"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>25d</td>
 </tr>
 <tr>
-<td><strong>Celonis</strong></td>
-<td>Intern Demo Experience &amp; Applied AI</td>
-<td>🇪🇸 Madrid, Spain</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/celonis/jobs/8208057003?gh_jid=8208057003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td><strong>Titan OS</strong></td>
+<td>Product Intern</td>
+<td>🇪🇸 Barcelona, Catalonia, Spain</td>
+<td><div align="center"><a href="https://apply.workable.com/j/2B39B2CCE7"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>25d</td>
 </tr>
 <tr>
@@ -403,42 +417,49 @@
 <td>Taste the Future - IL6S Logistic Engineer Intern - Granollers, Spain</td>
 <td>🇪🇸 Granollers (Barcelona), Spain</td>
 <td><div align="center"><a href="https://mdlz.wd3.myworkdayjobs.com/External/job/Granollers-Barcelona-Spain/Taste-the-Future---IL6S-Logistic-Engineer-Intern---Granollers--Spain_R-181781"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>25d</td>
+<td>26d</td>
 </tr>
 <tr>
 <td><strong>The Social Hub</strong></td>
 <td>Management Assistant Intern</td>
 <td>🇪🇸 ES-Barcelona</td>
 <td><div align="center"><a href="https://job-boards.eu.greenhouse.io/thesocialhub/jobs/5048009101"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>26d</td>
+<td>27d</td>
+</tr>
+<tr>
+<td><strong>Titan OS</strong></td>
+<td>QA Automation Intern</td>
+<td>🇪🇸 Barcelona, Catalonia, Spain</td>
+<td><div align="center"><a href="https://apply.workable.com/j/F25417E305"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>27d</td>
 </tr>
 <tr>
 <td><strong>Spcareers</strong></td>
 <td>AI Artist Intern (UI)</td>
 <td>🇪🇸 Barcelona, Spain</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/spcareers/jobs/6270180004"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>27d</td>
+<td>28d</td>
 </tr>
 <tr>
 <td><strong>Zynga</strong></td>
 <td>AI Artist Intern (UI) - Socialpoint</td>
 <td>🇪🇸 Barcelona, Spain</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/zyngacareers/jobs/6269988004"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>27d</td>
+<td>28d</td>
 </tr>
 <tr>
 <td><strong>MET Group</strong></td>
 <td>AI &amp; Automation Intern</td>
 <td>🇪🇸 Madrid, MD, Spain</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/metgroup/744000163424459"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>27d</td>
+<td>28d</td>
 </tr>
 <tr>
 <td><strong>Lexroom</strong></td>
 <td>Graduate Program Sales / Italian Market (Barcelona) 🎓</td>
 <td>🇪🇸 Barcelona</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/lexroom/f37696d8-3f85-451f-a9c6-bbf6e1030c04"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>28d</td>
+<td>29d</td>
 </tr>
 <tr>
 <td><strong>Agilent</strong></td>
@@ -539,109 +560,151 @@
 <td>30d</td>
 </tr>
 <tr>
+<td><strong>Join the PUMA Team!</strong></td>
+<td>Accountant Intern</td>
+<td>🇪🇸 Barcelona Office</td>
+<td><div align="center"><a href="https://puma.wd502.myworkdayjobs.com/Jobs_at_Puma/job/Barcelona-Office/Accountant-Intern_R43918"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>30d</td>
+</tr>
+<tr>
 <td><strong>Delivery Hero</strong></td>
 <td>Intern Regions Spain</td>
 <td>🇪🇸 Las Palmas de Gran Canaria, CN, Spain</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/deliveryhero/744000162726645"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>31d</td>
+<td>32d</td>
 </tr>
 <tr>
 <td><strong>IN-VR</strong></td>
 <td>Commercial and Account Management Intern (Remote)</td>
 <td>🇪🇸 Valencia, Carabobo, Venezuela</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/in-vr/744000162791144"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>31d</td>
+<td>32d</td>
 </tr>
 <tr>
 <td><strong>Securitize</strong></td>
 <td>Product Intern</td>
 <td>🇪🇸 Madrid, Spain</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/securitize/jobs/4514629009"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
+<td>33d</td>
 </tr>
 <tr>
 <td><strong>SAP</strong></td>
 <td>Finance Intern – CFO Office</td>
 <td>🇪🇸 Madrid, Spain</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000162546019"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>32d</td>
+<td>33d</td>
 </tr>
 <tr>
 <td><strong>Delivery Hero</strong></td>
 <td>Category Management Intern</td>
 <td>🇪🇸 Madrid, Spain</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/deliveryhero/744000162312919"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>33d</td>
+<td>34d</td>
 </tr>
 <tr>
 <td><strong>Nexthink</strong></td>
 <td>Credit Management &amp; Cash Collection (Intern)</td>
 <td>🇪🇸 Madrid, MD, Spain</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/nexthink/744000162081131"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>34d</td>
+<td>35d</td>
 </tr>
 <tr>
-<td><strong>Indie Campers</strong></td>
-<td>Tourism &amp; Operations Internship - Erasmus+</td>
-<td>🇪🇸 Alicante, Alicante, Spain; Barcelona, Barcelona, Spain; Bilbao, Bizkai</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/indiecampers/jobs/8944748002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35d</td>
+<td><strong>Belmond</strong></td>
+<td>Spa Receptionist and Quality Intern - La Residencia, a Belmond Hotel (Mallorca)</td>
+<td>🇪🇸 Deià, Balearic Islands, Spain</td>
+<td><div align="center"><a href="https://apply.workable.com/j/E396F4FF33"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>36d</td>
 </tr>
 <tr>
 <td><strong>The Social Hub</strong></td>
 <td>F&amp;B Intern (Part-Time)</td>
 <td>🇪🇸 ES-Barcelona</td>
 <td><div align="center"><a href="https://job-boards.eu.greenhouse.io/thesocialhub/jobs/5036385101"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36d</td>
+<td>37d</td>
+</tr>
+<tr>
+<td><strong>Titan OS</strong></td>
+<td>Legal Intern</td>
+<td>🇪🇸 Barcelona, Catalonia, Spain</td>
+<td><div align="center"><a href="https://apply.workable.com/j/581A336670"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>39d</td>
+</tr>
+<tr>
+<td><strong>Belmond</strong></td>
+<td>Receptionist Intern - La Residencia, a Belmond Hotel (Mallorca)</td>
+<td>🇪🇸 Deià, Balearic Islands, Spain</td>
+<td><div align="center"><a href="https://apply.workable.com/j/2454985F27"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>42d</td>
+</tr>
+<tr>
+<td><strong>Belmond</strong></td>
+<td>F&amp;B Service Intern - La Residencia, a Belmond Hotel (Mallorca)</td>
+<td>🇪🇸 Deià, Balearic Islands, Spain</td>
+<td><div align="center"><a href="https://apply.workable.com/j/C95E311563"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>42d</td>
+</tr>
+<tr>
+<td><strong>Belmond</strong></td>
+<td>F&amp;B Office Intern - La Residencia, a Belmond Hotel (Mallorca)</td>
+<td>🇪🇸 Deià, Balearic Islands, Spain</td>
+<td><div align="center"><a href="https://apply.workable.com/j/706B2018F5"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>42d</td>
+</tr>
+<tr>
+<td><strong>Belmond</strong></td>
+<td>Executive Intern - La Residencia, a Belmond Hotel (Mallorca)</td>
+<td>🇪🇸 Deià, Balearic Islands, Spain</td>
+<td><div align="center"><a href="https://apply.workable.com/j/AAEF1AEC09"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>42d</td>
+</tr>
+<tr>
+<td><strong>Belmond</strong></td>
+<td>Public Relations Intern - La Residencia, a Belmond Hotel (Mallorca)</td>
+<td>🇪🇸 Deià, Balearic Islands, Spain</td>
+<td><div align="center"><a href="https://apply.workable.com/j/7D97C1360F"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>42d</td>
 </tr>
 <tr>
 <td><strong>Delivery Hero</strong></td>
 <td>Intern Account Management Integrations Global</td>
 <td>🇪🇸 Barcelona, Spain</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/deliveryhero/744000160184049"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>45d</td>
+<td>46d</td>
 </tr>
 <tr>
 <td><strong>The Cocktail</strong></td>
 <td>Strategy Consultant (Graduate Program) 🎓</td>
 <td>🇪🇸 Madrid, Spain</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/vml-the-cocktail/jobs/8929773002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>47d</td>
+<td>48d</td>
 </tr>
 <tr>
 <td><strong>Applus IDIADA</strong></td>
 <td>Internship Program Universities (March 2027) - Applus+ IDIADA</td>
 <td>🇪🇸 Santa Oliva, TARRAGONA, Spain</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/applusidiada1/744000159621554"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>47d</td>
+<td>48d</td>
 </tr>
 <tr>
 <td><strong>Nexthink</strong></td>
 <td>Software Engineer (Intern)</td>
 <td>🇪🇸 Madrid, MD, Spain</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/nexthink/744000159632929"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>47d</td>
+<td>48d</td>
 </tr>
 <tr>
-<td><strong>Nexthink</strong></td>
-<td>Java Software Engineer (Intern)</td>
-<td>🇪🇸 Madrid, MD, Spain</td>
-<td><div align="center"><a href="https://jobs.smartrecruiters.com/nexthink/744000159392102"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>48d</td>
+<td><strong>Ukio</strong></td>
+<td>B2C Sales Intern - Barcelona</td>
+<td>🇪🇸 Barcelona, Catalonia, Spain</td>
+<td><div align="center"><a href="https://apply.workable.com/j/FFBE7BDACB"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>50d</td>
 </tr>
 <tr>
 <td><strong>The Social Hub</strong></td>
 <td>Retail Intern</td>
 <td>🇪🇸 ES-Barcelona</td>
 <td><div align="center"><a href="https://job-boards.eu.greenhouse.io/thesocialhub/jobs/5019065101"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>54d</td>
-</tr>
-<tr>
-<td><strong>Bitpanda</strong></td>
-<td>Intern, Data Engineering</td>
-<td>🇪🇸 Barcelona, Spain</td>
-<td><div align="center"><a href="https://job-boards.eu.greenhouse.io/bitpanda/jobs/4999438101"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2mo</td>
+<td>55d</td>
 </tr>
 <tr>
 <td><strong>Lexroom</strong></td>
@@ -679,69 +742,6 @@
 <td>2mo</td>
 </tr>
 <tr>
-<td><strong>Indie Campers</strong></td>
-<td>Tourism &amp; Operations Internship</td>
-<td>🇪🇸 Málaga, Málaga, Spain</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/indiecampers/jobs/8801544002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3mo</td>
-</tr>
-<tr>
-<td><strong>Indie Campers</strong></td>
-<td>Tourism &amp; Operations Internship</td>
-<td>🇪🇸 Coruña, Las Palmas, Spain</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/indiecampers/jobs/8801540002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3mo</td>
-</tr>
-<tr>
-<td><strong>Indie Campers</strong></td>
-<td>Tourism &amp; Operations Internship</td>
-<td>🇪🇸 Alicante, Alicante, Spain</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/indiecampers/jobs/8801510002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3mo</td>
-</tr>
-<tr>
-<td><strong>Indie Campers</strong></td>
-<td>Tourism &amp; Operations Internship</td>
-<td>🇪🇸 Santa Cruz de Tenerife, Santa Cruz de Tenerife, Spain</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/indiecampers/jobs/8801497002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3mo</td>
-</tr>
-<tr>
-<td><strong>Indie Campers</strong></td>
-<td>Tourism &amp; Operations Internship</td>
-<td>🇪🇸 Valencia, Spain</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/indiecampers/jobs/8801488002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3mo</td>
-</tr>
-<tr>
-<td><strong>Indie Campers</strong></td>
-<td>Tourism &amp; Operations Internship</td>
-<td>🇪🇸 Sevilla, Spain</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/indiecampers/jobs/8801469002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3mo</td>
-</tr>
-<tr>
-<td><strong>Indie Campers</strong></td>
-<td>Tourism &amp; Operations Internship</td>
-<td>🇪🇸 Madrid, Spain</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/indiecampers/jobs/8801339002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3mo</td>
-</tr>
-<tr>
-<td><strong>Indie Campers</strong></td>
-<td>Tourism &amp; Operations Internship</td>
-<td>🇪🇸 Bilbao, Bizkaia, Spain</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/indiecampers/jobs/8801183002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3mo</td>
-</tr>
-<tr>
-<td><strong>Indie Campers</strong></td>
-<td>Tourism &amp; Operations Internship</td>
-<td>🇪🇸 Barcelona, Barcelona, Spain</td>
-<td><div align="center"><a href="https://job-boards.greenhouse.io/indiecampers/jobs/8801106002"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3mo</td>
-</tr>
-<tr>
 <td><strong>Delivery Hero</strong></td>
 <td>Intern Demand Planning Global HQ</td>
 <td>🇪🇸 Barcelona, Spain</td>
@@ -753,6 +753,13 @@
 <td>Growth Graduate Program 🎓</td>
 <td>🇪🇸 Madrid</td>
 <td><div align="center"><a href="https://job-boards.eu.greenhouse.io/feverup/jobs/4975290101"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>3mo</td>
+</tr>
+<tr>
+<td><strong>Datadog</strong></td>
+<td>Software Engineering Intern</td>
+<td>🇪🇸 Madrid, Spain</td>
+<td><div align="center"><a href="https://careers.datadoghq.com/detail/8114161/?gh_jid=8114161"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>3mo</td>
 </tr>
 <tr>
@@ -791,6 +798,20 @@
 <td>3mo</td>
 </tr>
 <tr>
+<td><strong>Guess Europe Sagl</strong></td>
+<td>Personal RR.HH en prácticas / HR Intern</td>
+<td>🇪🇸 Barcelona, Catalonia, Spain</td>
+<td><div align="center"><a href="https://apply.workable.com/j/1A3ABA23C1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>3mo</td>
+</tr>
+<tr>
+<td><strong>Interbrand</strong></td>
+<td>BECA CURRICULAR_ CLIENT SERVICES INTERN</td>
+<td>🇪🇸 Madrid</td>
+<td><div align="center"><a href="https://job-boards.greenhouse.io/interbrand/jobs/8113923"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>4mo</td>
+</tr>
+<tr>
 <td><strong>TGS</strong></td>
 <td>Video Editing &amp; Production Internship</td>
 <td>🇪🇸 Barcelona, Catalunya [Cataluña], Spain</td>
@@ -803,20 +824,6 @@
 <td>🇪🇸 Madrid Office</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/aircallioinc/jobs/4317624009"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>5mo</td>
-</tr>
-<tr>
-<td><strong>COCUNAT SL</strong></td>
-<td>PR &amp; Communications Intern</td>
-<td>🇪🇸 Headquarter - Barcelona</td>
-<td><div align="center"><a href="https://cocunat.jobs.personio.com/job/2692960"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>5mo</td>
-</tr>
-<tr>
-<td><strong>Foresea Technologies</strong></td>
-<td>Operations Internship (Full Time) - Spain (Barcelona)</td>
-<td>🇪🇸 Barcelona</td>
-<td><div align="center"><a href="https://jobs.lever.co/foresea-technologies/6b4a08df-6085-47b9-8ee7-2a91e5a06766"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6mo</td>
 </tr>
 <tr>
 <td><strong>TGS</strong></td>
@@ -854,6 +861,13 @@
 <td>10mo</td>
 </tr>
 <tr>
+<td><strong>Street Child</strong></td>
+<td>French Communication Intern</td>
+<td>🇪🇸 Barcelona, Catalonia, Spain</td>
+<td><div align="center"><a href="https://apply.workable.com/j/14F998F035"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>10mo</td>
+</tr>
+<tr>
 <td><strong>Larian Studios</strong></td>
 <td>Gameplay Programmer Internship</td>
 <td>🇪🇸 Barcelona</td>
@@ -861,11 +875,32 @@
 <td>10mo</td>
 </tr>
 <tr>
+<td><strong>Interbrand</strong></td>
+<td>Intern- Analyst</td>
+<td>🇪🇸 Madrid</td>
+<td><div align="center"><a href="https://job-boards.greenhouse.io/interbrand/jobs/6646532"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>22mo</td>
+</tr>
+<tr>
 <td><strong>SpotLab</strong></td>
 <td>Artificial Intelligence Research Internship</td>
 <td>🇪🇸 Madrid, Comunidad de Madrid, Spain</td>
 <td><div align="center"><a href="https://spotlab.recruitee.com/o/artificial-intelligence-research-internship"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>22mo</td>
+</tr>
+<tr>
+<td><strong>Street Child</strong></td>
+<td>Italian Fundraising Intern</td>
+<td>🇪🇸 Barcelona, Catalonia, Spain</td>
+<td><div align="center"><a href="https://apply.workable.com/j/6128ED51F6"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>31mo</td>
+</tr>
+<tr>
+<td><strong>Street Child</strong></td>
+<td>French Fundraising Intern</td>
+<td>🇪🇸 Barcelona, Catalonia, Spain</td>
+<td><div align="center"><a href="https://apply.workable.com/j/D0398D3259"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>31mo</td>
 </tr>
 <tr>
 <td><strong>THE ENTOURAGE GROUP</strong></td>
@@ -880,6 +915,13 @@
 <td>🇪🇸 Barcelona, Catalunya [Cataluña], Spain</td>
 <td><div align="center"><a href="https://careers.the-entouragegroup.com/o/mr-porter-barcelona-school-internship"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
 <td>35mo</td>
+</tr>
+<tr>
+<td><strong>Street Child</strong></td>
+<td>Spanish Fundraising Intern - expenses paid</td>
+<td>🇪🇸 Barcelona, Catalonia, Spain</td>
+<td><div align="center"><a href="https://apply.workable.com/j/FC62434174"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
+<td>36mo</td>
 </tr>
 <tr>
 <td><strong>Aimplas</strong></td>
