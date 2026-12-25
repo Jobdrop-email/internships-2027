@@ -18,329 +18,329 @@
 <td>Digital Marketing Intern</td>
 <td>🇸🇪 Copenhagen (HQ), Denmark</td>
 <td><div align="center"><a href="https://unhcr.wd3.myworkdayjobs.com/External/job/Copenhagen-HQ-Denmark/Digital-Marketing-Intern_JR2668946-1"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>0d</td>
+<td>1d</td>
 </tr>
 <tr>
 <td>🆕 <strong>Mapbox</strong></td>
 <td>Software Engineering Intern (Summer 2027), Mapbox</td>
 <td>🇸🇪 Mapbox Helsinki</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/Mapbox/38ee5806-3e37-44b8-8824-9eba0cb284cf"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>1d</td>
+<td>2d</td>
 </tr>
 <tr>
-<td>🆕 <strong>Bifrost Defence</strong></td>
+<td><strong>Bifrost Defence</strong></td>
 <td>Autonomous Vessel Engineer - Working Student Marine Alpha 💼</td>
 <td>🇸🇪 Karlskrona, Sweden</td>
 <td><div align="center"><a href="https://join.com/companies/bifrostdefencecom/17003437-autonomous-vessel-engineer-working-student-marine-alpha"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>2d</td>
+<td>3d</td>
 </tr>
 <tr>
 <td><strong>Bosch Group</strong></td>
 <td>AI-Native Software Engineering Intern</td>
 <td>🇸🇪 Tranås, Jönköpings län, Sweden</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000168250950"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td><strong>Bosch Group</strong></td>
 <td>Working Student at Bosch Sales Mobility Aftermarket 💼</td>
 <td>🇸🇪 Solna, Stockholms län, Sweden</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000168226240"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td><strong>Statkraft</strong></td>
 <td>Summer Internship 2027 – ‘New Renewables Cost of Energy’ team</td>
 <td>🇸🇪 Oslo, Oslo County, Norway</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/statkraft1/744000168175919"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td><strong>Statkraft</strong></td>
 <td>Summer Internship 2027 – AI-Based Fault Detection in Wind Turbines</td>
 <td>🇸🇪 Oslo, Oslo County, Norway</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/statkraft1/744000168175689"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td><strong>Statkraft</strong></td>
 <td>Summer Internship 2027 - Asset Management, Statkraft Region Nord</td>
 <td>🇸🇪 Glomfjord, Nordland, Norway</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/statkraft1/744000168175099"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td><strong>Statkraft</strong></td>
 <td>Summer Internship 2027 – Technology &amp; Process / Develop &amp; Construct</td>
 <td>🇸🇪 Oslo, Oslo County, Norway</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/statkraft1/744000168174470"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td><strong>Statkraft</strong></td>
 <td>Summer Internship 2027 – Develop &amp; Construct / Data &amp; Performance</td>
 <td>🇸🇪 Oslo, Oslo County, Norway</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/statkraft1/744000168174304"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td><strong>Statkraft</strong></td>
 <td>Summer Internship 2027 – Data-Driven Wind Turbine Health Assessment</td>
 <td>🇸🇪 Oslo, Oslo County, Norway</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/statkraft1/744000168174609"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td><strong>Statkraft</strong></td>
 <td>Summer Internship 2027 - Teknisk avdeling vind, Region Midt</td>
 <td>🇸🇪 Åfjord, Norway</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/statkraft1/744000168174299"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td><strong>Statkraft</strong></td>
 <td>Summer Internship 2027 – Project Information Governance</td>
 <td>🇸🇪 Oslo, Oslo County, Norway</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/statkraft1/744000168173194"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td><strong>Statkraft</strong></td>
 <td>Summer Internship 2027 – TTC Civil and Dam Safety</td>
 <td>🇸🇪 Oslo, Oslo County, Norway</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/statkraft1/744000168174149"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td><strong>Securitas</strong></td>
 <td>Intern utlysning: Klar for å ta ledelsen? Vi søker områdeleder til Oslo områdekontroll!</td>
 <td>🇸🇪 Oslo, Oslo, Norway</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/securitas/744000167840868"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>Goldman Sachs</strong></td>
 <td>2027 / EMEA / Stockholm / FICC &amp; Equities (Sales &amp; Trading) / Seasonal/OffCycle Internship (August / September)</td>
 <td>🇸🇪 Stockholm, Sweden</td>
 <td><div align="center"><a href="https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/190416"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>6d</td>
+<td>7d</td>
 </tr>
 <tr>
 <td><strong>SAP</strong></td>
 <td>SAP iXp Sales Intern - Sales and Communications Assistant</td>
 <td>🇸🇪 Copenhagen, Denmark</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000167668682"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>7d</td>
+<td>8d</td>
 </tr>
 <tr>
 <td><strong>Securitas</strong></td>
 <td>Intern utlysning / Områdeleder til Mobile Stavanger</td>
 <td>🇸🇪 Stavanger, Rogaland, Norway</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/securitas/744000167666048"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>7d</td>
+<td>8d</td>
 </tr>
 <tr>
 <td><strong>Securitas</strong></td>
 <td>Vaktleder til Mongstad Raffineri (Intern utlysning)</td>
 <td>🇸🇪 Bergen, Vestland, Norway</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/securitas/744000167652264"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>7d</td>
+<td>8d</td>
 </tr>
 <tr>
 <td><strong>Texas Instruments</strong></td>
 <td>Technical Sales Engineering Intern</td>
 <td>🇸🇪 Helsinki, Finland</td>
 <td><div align="center"><a href="https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25014044"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>7d</td>
+<td>8d</td>
 </tr>
 <tr>
 <td><strong>Texas Instruments</strong></td>
 <td>Field Applications Engineer Intern</td>
 <td>🇸🇪 Helsinki, Finland</td>
 <td><div align="center"><a href="https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25014045"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>7d</td>
+<td>8d</td>
 </tr>
 <tr>
 <td><strong>Texas Instruments</strong></td>
 <td>Technical Sales Engineering Intern</td>
 <td>🇸🇪 Sweden</td>
 <td><div align="center"><a href="https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020421"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>7d</td>
+<td>8d</td>
 </tr>
 <tr>
 <td><strong>Nokia</strong></td>
 <td>PhD Student Intern, Bell Labs</td>
 <td>🇸🇪 Finland</td>
 <td><div align="center"><a href="https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/42713"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>7d</td>
+<td>8d</td>
 </tr>
 <tr>
 <td><strong>Truecaller</strong></td>
 <td>Employer Branding &amp; Talent Acquisition Intern</td>
 <td>🇸🇪 Sweden</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/truecaller/jobs/8494841"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>8d</td>
+<td>9d</td>
 </tr>
 <tr>
 <td><strong>Wolt - English</strong></td>
 <td>Software Engineering Summer Internship 2027 (Helsinki)</td>
 <td>🇸🇪 Helsinki, Finland</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/wolt/jobs/8414461"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>8d</td>
+<td>9d</td>
 </tr>
 <tr>
 <td><strong>SAP</strong></td>
 <td>SAP iXp Intern - Solution Advisor</td>
 <td>🇸🇪 Espoo, Finland</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sapitbusinesssysteme/744000167408142"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>8d</td>
+<td>9d</td>
 </tr>
 <tr>
 <td><strong>Ericsson</strong></td>
 <td>Summer Internship 2027 Borås Business and Operations</td>
 <td>🇸🇪 Sweden</td>
 <td><div align="center"><a href="https://career2.successfactors.eu/career?company=Ericsson&career_job_req_id=796455&career_ns=job_listing"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>8d</td>
+<td>9d</td>
 </tr>
 <tr>
 <td><strong>CEG</strong></td>
 <td>Graduate Program, Management (Danish-speaking) - Samlino Group 🎓</td>
 <td>🇸🇪 Copenhagen, Denmark; Lisbon, Portugal</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/ceg/jobs/8233780003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>11d</td>
+<td>12d</td>
 </tr>
 <tr>
 <td><strong>Bosch Group</strong></td>
 <td>Internship in Project Purchasing Engineer</td>
 <td>🇸🇪 Tranås, Jönköpings län, Sweden</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000166245605"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>15d</td>
+<td>16d</td>
 </tr>
 <tr>
 <td><strong>Devoteam</strong></td>
 <td>Business Development Intern</td>
 <td>🇸🇪 Stockholm, Stockholms län, Sweden</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/devoteam/744000166235449"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>15d</td>
+<td>16d</td>
 </tr>
 <tr>
 <td><strong>Securitas</strong></td>
 <td>Vekter til stasjonært vakthold i Kristiansand (Intern utlysning)</td>
 <td>🇸🇪 Kristiansand, Agder, Norway</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/securitas/744000166206778"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>15d</td>
+<td>16d</td>
 </tr>
 <tr>
 <td><strong>Geely Design Center Gothenburg</strong></td>
 <td>Design Internship - Lynk &amp; Co Design</td>
 <td>🇸🇪 Göteborg, Sweden</td>
 <td><div align="center"><a href="https://geelydesigncenter.teamtailor.com/jobs/8856448-design-internship-lynk-co-design"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>16d</td>
+<td>17d</td>
 </tr>
 <tr>
 <td><strong>Verdane Advisors AB</strong></td>
 <td>Accounting Intern</td>
 <td>🇸🇪 Stockholm</td>
 <td><div align="center"><a href="https://verdane.jobs.personio.com/job/2918371"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>22d</td>
+<td>23d</td>
 </tr>
 <tr>
 <td><strong>Sparbanken Skaraborg</strong></td>
 <td>Praktikant inom marknad och kommunikation</td>
 <td>🇸🇪 Skara, Sweden</td>
 <td><div align="center"><a href="https://sparbankenskaraborg.teamtailor.com/jobs/8823896-praktikant-inom-marknad-och-kommunikation"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>22d</td>
+<td>23d</td>
 </tr>
 <tr>
 <td><strong>Deloitte</strong></td>
 <td>Join our SAP Graduate Programme at Deloitte Transformation &amp; Technology 🎓</td>
 <td>🇸🇪 København, Denmark</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/deloittenordic/744000164527321"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>23d</td>
+<td>24d</td>
 </tr>
 <tr>
 <td><strong>Ericsson</strong></td>
 <td>Summer Internship 2027 Borås R&amp;amp;D</td>
 <td>🇸🇪 Sweden</td>
 <td><div align="center"><a href="https://career2.successfactors.eu/career?company=Ericsson&career_job_req_id=795211&career_ns=job_listing"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>23d</td>
+<td>24d</td>
 </tr>
 <tr>
 <td><strong>Ericsson</strong></td>
 <td>Summer Internship 2027 Gothenburg Business &amp;amp; Operations</td>
 <td>🇸🇪 Sweden</td>
 <td><div align="center"><a href="https://career2.successfactors.eu/career?company=Ericsson&career_job_req_id=795217&career_ns=job_listing"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>23d</td>
+<td>24d</td>
 </tr>
 <tr>
 <td><strong>Ericsson</strong></td>
 <td>Summer Internship 2027 Gothenburg R&amp;amp;D</td>
 <td>🇸🇪 Sweden</td>
 <td><div align="center"><a href="https://career2.successfactors.eu/career?company=Ericsson&career_job_req_id=795207&career_ns=job_listing"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>23d</td>
+<td>24d</td>
 </tr>
 <tr>
 <td><strong>Ericsson</strong></td>
 <td>Summer Internship 2027 Karlskrona R&amp;amp;D</td>
 <td>🇸🇪 Sweden</td>
 <td><div align="center"><a href="https://career2.successfactors.eu/career?company=Ericsson&career_job_req_id=795127&career_ns=job_listing"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>23d</td>
+<td>24d</td>
 </tr>
 <tr>
 <td><strong>Ericsson</strong></td>
 <td>Summer Internship 2027 Kumla R&amp;amp;D</td>
 <td>🇸🇪 Sweden</td>
 <td><div align="center"><a href="https://career2.successfactors.eu/career?company=Ericsson&career_job_req_id=795208&career_ns=job_listing"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>23d</td>
+<td>24d</td>
 </tr>
 <tr>
 <td><strong>Ericsson</strong></td>
 <td>Summer Internship 2027 Linköping R&amp;amp;D</td>
 <td>🇸🇪 Sweden</td>
 <td><div align="center"><a href="https://career2.successfactors.eu/career?company=Ericsson&career_job_req_id=795150&career_ns=job_listing"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>23d</td>
+<td>24d</td>
 </tr>
 <tr>
 <td><strong>Ericsson</strong></td>
 <td>Summer Internship 2027 Luleå R&amp;amp;D</td>
 <td>🇸🇪 Sweden</td>
 <td><div align="center"><a href="https://career2.successfactors.eu/career?company=Ericsson&career_job_req_id=795210&career_ns=job_listing"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>23d</td>
+<td>24d</td>
 </tr>
 <tr>
 <td><strong>Ericsson</strong></td>
 <td>Summer Internship 2027 Lund R&amp;amp;D</td>
 <td>🇸🇪 Sweden</td>
 <td><div align="center"><a href="https://career2.successfactors.eu/career?company=Ericsson&career_job_req_id=792039&career_ns=job_listing"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>23d</td>
+<td>24d</td>
 </tr>
 <tr>
 <td><strong>Ericsson</strong></td>
 <td>Summer Internship 2027 Stockholm Business &amp;amp; Operations</td>
 <td>🇸🇪 Sweden</td>
 <td><div align="center"><a href="https://career2.successfactors.eu/career?company=Ericsson&career_job_req_id=795216&career_ns=job_listing"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>23d</td>
+<td>24d</td>
 </tr>
 <tr>
 <td><strong>Ericsson</strong></td>
 <td>Summer Internship 2027 Stockholm R&amp;amp;D</td>
 <td>🇸🇪 Sweden</td>
 <td><div align="center"><a href="https://career2.successfactors.eu/career?company=Ericsson&career_job_req_id=792035&career_ns=job_listing"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>23d</td>
+<td>24d</td>
 </tr>
 <tr>
 <td><strong>Redpine</strong></td>
 <td>GTM Internship (paid, full-time)</td>
 <td>🇸🇪 Redpine HQ, central Stockholm</td>
 <td><div align="center"><a href="https://jobs.ashbyhq.com/redpine/8d285cef-c9e3-4305-9794-e375a2e967f2"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>27d</td>
+<td>28d</td>
 </tr>
 <tr>
 <td><strong>Upplands el &amp; Bemanning</strong></td>
 <td>LIA-student eller praktikant inom rekrytering!</td>
 <td>🇸🇪 Huddinge, Sweden</td>
 <td><div align="center"><a href="https://upplandselektriker.teamtailor.com/jobs/8800225-lia-student-eller-praktikant-inom-rekrytering"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>28d</td>
+<td>29d</td>
 </tr>
 <tr>
 <td><strong>Fticonsulting</strong></td>
@@ -361,119 +361,119 @@
 <td>Field Applications Engineer Intern</td>
 <td>🇸🇪 Kista, Sweden</td>
 <td><div align="center"><a href="https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25020476"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>30d</td>
+<td>31d</td>
 </tr>
 <tr>
 <td><strong>Eurofins</strong></td>
 <td>Laborant praktikant 2027 - VBM Laboratoriet Ishøj</td>
 <td>🇸🇪 Ishøj, Denmark</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/eurofins/744000163215098"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>31d</td>
+<td>32d</td>
 </tr>
 <tr>
 <td><strong>Securitas</strong></td>
 <td>Intern utlysning / Områdeleder Døgnservice</td>
 <td>🇸🇪 Oslo, Oslo, Norway</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/securitas/744000162496378"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35d</td>
+<td>36d</td>
 </tr>
 <tr>
 <td><strong>Goldman Sachs</strong></td>
 <td>2027 / EMEA / Copenhagen / FICC &amp; Equities (Sales &amp; Trading) / Seasonal/Off Cycle Internship</td>
 <td>🇸🇪 Copenhagen, Hovedstaden, Denmark</td>
 <td><div align="center"><a href="https://hdpc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LateralHiring/job/189444"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35d</td>
+<td>36d</td>
 </tr>
 <tr>
 <td><strong>Bosch Group</strong></td>
 <td>Internship in Manufacturing Engineering</td>
 <td>🇸🇪 Tranås, Jönköpings län, Sweden</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000162249614"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36d</td>
+<td>37d</td>
 </tr>
 <tr>
 <td><strong>Bosch Group</strong></td>
 <td>Internship in Industrial Engineering &amp; Logistics</td>
 <td>🇸🇪 Tranås, Jönköpings län, Sweden</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000162250009"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>36d</td>
+<td>37d</td>
 </tr>
 <tr>
 <td><strong>ASSA ABLOY</strong></td>
 <td>Intern Mobility Engineer</td>
 <td>🇸🇪 Sweden Job ID: 53217 We are currently looking for a university student</td>
 <td><div align="center"><a href="https://career2.successfactors.eu/career?company=assaabloya&career_job_req_id=53217&career_ns=job_listing"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>37d</td>
+<td>38d</td>
 </tr>
 <tr>
 <td><strong>Bosch Group</strong></td>
 <td>Internship in Project and Production Engineering</td>
 <td>🇸🇪 Tranås, Jönköpings län, Sweden</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000161819523"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>38d</td>
+<td>39d</td>
 </tr>
 <tr>
 <td><strong>Bosch Group</strong></td>
 <td>Internship in Production and Process Engineering</td>
 <td>🇸🇪 Tranås, Jönköpings län, Sweden</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000161820109"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>38d</td>
+<td>39d</td>
 </tr>
 <tr>
 <td><strong>Devoteam</strong></td>
 <td>Creative Marketing Intern</td>
 <td>🇸🇪 Stockholm, Stockholms län, Sweden</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/devoteam/744000161741902"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>38d</td>
+<td>39d</td>
 </tr>
 <tr>
 <td><strong>Texas Instruments</strong></td>
 <td>Layout Engineering Intern</td>
 <td>🇸🇪 Oulu, Finland</td>
 <td><div align="center"><a href="https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25012986"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>41d</td>
+<td>42d</td>
 </tr>
 <tr>
 <td><strong>Texas Instruments</strong></td>
 <td>Validation Engineering Intern</td>
 <td>🇸🇪 Oulu, Finland</td>
 <td><div align="center"><a href="https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25012963"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>41d</td>
+<td>42d</td>
 </tr>
 <tr>
 <td><strong>Texas Instruments</strong></td>
 <td>Applications Engineering Intern</td>
 <td>🇸🇪 Oulu, Finland</td>
 <td><div align="center"><a href="https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019759"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>41d</td>
+<td>42d</td>
 </tr>
 <tr>
 <td><strong>Texas Instruments</strong></td>
 <td>Design Verification Engineering Intern</td>
 <td>🇸🇪 Oulu, Finland</td>
 <td><div align="center"><a href="https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019766"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>41d</td>
+<td>42d</td>
 </tr>
 <tr>
 <td><strong>Texas Instruments</strong></td>
 <td>Analog IC Design Engineering Intern</td>
 <td>🇸🇪 Oulu, Finland</td>
 <td><div align="center"><a href="https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25019753"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>41d</td>
+<td>42d</td>
 </tr>
 <tr>
 <td><strong>Simula Research Laboratory</strong></td>
 <td>Summer Internship 2027: Numerical simulation of electrodiffusion in the heart</td>
 <td>🇸🇪 Oslo</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/simula/jobs/8333464"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>49d</td>
+<td>50d</td>
 </tr>
 <tr>
 <td><strong>Securitas</strong></td>
 <td>Intern utlysning: Heltid kveld/natt hos Meta</td>
 <td>🇸🇪 Oslo, Oslo, Norway</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/securitas/744000159379229"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>51d</td>
+<td>52d</td>
 </tr>
 <tr>
 <td><strong>Indie Campers</strong></td>
