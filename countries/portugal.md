@@ -18,301 +18,301 @@
 <td>Extracurricular Internship: AI &amp; Automation Developer, Procurement  Quality (m/f/div)</td>
 <td>🇵🇹 Aveiro, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000169109629"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td><strong>Hilton Worldwide</strong></td>
 <td>Food and Beverage Intern</td>
 <td>🇵🇹 Almancil, Algarve, Portugal</td>
 <td><div align="center"><a href="https://efet.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1009/job/224012"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>3d</td>
+<td>4d</td>
 </tr>
 <tr>
 <td><strong>GetVocal AI</strong></td>
 <td>AI Agent Engineer Intern - Portugal (Estágio IEFP)</td>
 <td>🇵🇹 Lisbon, Lisbon, Portugal</td>
 <td><div align="center"><a href="https://apply.workable.com/j/42F79B2FE8"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>8d</td>
+<td>9d</td>
 </tr>
 <tr>
 <td><strong>Bosch Group</strong></td>
 <td>Extracurricular Internship: Test Management (f/m/div.)</td>
 <td>🇵🇹 Aveiro, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000168543134"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>9d</td>
+<td>10d</td>
 </tr>
 <tr>
 <td><strong>Bosch Group</strong></td>
 <td>Extracurricular Internship: Industrialization Project Management (f/m/div.)</td>
 <td>🇵🇹 Aveiro, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000168509770"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>9d</td>
+<td>10d</td>
 </tr>
 <tr>
 <td><strong>Employeeownedbrands</strong></td>
 <td>Engineering Intern</td>
 <td>🇵🇹 New Lisbon, WI</td>
 <td><div align="center"><a href="https://employeeownedbrands.wd501.myworkdayjobs.com/Leer_New_Lisbon_Operations/job/New-Lisbon-WI/Engineering-Intern_R0004987"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>9d</td>
+<td>10d</td>
 </tr>
 <tr>
 <td><strong>Marriott International</strong></td>
 <td>University Intern-Europe</td>
 <td>🇵🇹 Sintra, Portugal</td>
 <td><div align="center"><a href="https://ejwl.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/26165434"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>10d</td>
+<td>11d</td>
 </tr>
 <tr>
 <td><strong>Bosch Group</strong></td>
 <td>Extracurricular Internship: Lab Engineer within Heat Pump development - Operations (f/m/div.)</td>
 <td>🇵🇹 Aveiro, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000167867061"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
+<td>14d</td>
 </tr>
 <tr>
 <td><strong>Bosch Group</strong></td>
 <td>Extracurricular Internship: Mechanical Design Engineer – eBike (f/m/div.)</td>
 <td>🇵🇹 Ovar, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000167857200"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
+<td>14d</td>
 </tr>
 <tr>
 <td><strong>Bosch Group</strong></td>
 <td>Extracurricular Internship: Hardware Test Intern (f/m/div.)</td>
 <td>🇵🇹 Ovar, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000167843212"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
+<td>14d</td>
 </tr>
 <tr>
 <td><strong>NielsenIQ</strong></td>
 <td>NIQ Early Career Program: Internship - Retail Vertical Analytic Consultant (6 to 12 months)</td>
 <td>🇵🇹 Lisbon, Avenida Fontes Pereira de Melo 32, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/nielseniq/744000167823399"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>13d</td>
+<td>14d</td>
 </tr>
 <tr>
 <td><strong>Bosch Group</strong></td>
 <td>Extracurricular Internship: EMC Test engineer (f/m/div.)</td>
 <td>🇵🇹 Aveiro, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000167698280"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>14d</td>
+<td>15d</td>
 </tr>
 <tr>
 <td><strong>Keenfinity</strong></td>
 <td>Strategic Buyer - Internship (f/m/div.)</td>
 <td>🇵🇹 Ovar, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/keenfinity/744000167662749"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>14d</td>
+<td>15d</td>
 </tr>
 <tr>
 <td><strong>Keenfinity</strong></td>
 <td>Strategic Buyer Assistant - Internship (f/m/div.)</td>
 <td>🇵🇹 Ovar, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/keenfinity/744000167662529"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>14d</td>
+<td>15d</td>
 </tr>
 <tr>
 <td><strong>Natixis in Portugal</strong></td>
 <td>IT Intern / Natixis Trainee Program 2027 S1</td>
 <td>🇵🇹 Moscavide, Lisbon District, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/natixisinportugal/744000167610739"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>14d</td>
+<td>15d</td>
 </tr>
 <tr>
 <td><strong>Emma – The Sleep Company</strong></td>
 <td>Production Process Intern</td>
 <td>🇵🇹 Lisbon</td>
 <td><div align="center"><a href="https://jobs.lever.co/emma-sleep/145ad32c-e0b1-4ef9-8c11-b7175ab26400"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>15d</td>
+<td>16d</td>
 </tr>
 <tr>
 <td><strong>Bosch Group</strong></td>
 <td>Extracurricular Internship: Sales Operations Support (f/m/div.)</td>
 <td>🇵🇹 Lisboa, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000167415849"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>15d</td>
+<td>16d</td>
 </tr>
 <tr>
 <td><strong>MDLZ</strong></td>
 <td>Taste the Future - Category Planning Intern - Lisbon, Portugal</td>
 <td>🇵🇹 Lisbon, Portugal</td>
 <td><div align="center"><a href="https://mdlz.wd3.myworkdayjobs.com/External/job/Lisbon-Portugal/Taste-the-Future---Category-Planning-Intern---Lisbon--Portugal_R-182381"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>15d</td>
+<td>16d</td>
 </tr>
 <tr>
 <td><strong>Emma – The Sleep Company</strong></td>
 <td>Growth Strategy Intern</td>
 <td>🇵🇹 Lisbon</td>
 <td><div align="center"><a href="https://jobs.lever.co/emma-sleep/1ca2513d-2c6a-40c1-ae9e-c24358cc7174"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>16d</td>
+<td>17d</td>
 </tr>
 <tr>
 <td><strong>Bosch Group</strong></td>
 <td>Extracurricular Internship / Learning Services – Course Administration &amp; Event Management (f/m/div.)</td>
 <td>🇵🇹 Lisboa, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000167207569"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>16d</td>
+<td>17d</td>
 </tr>
 <tr>
 <td><strong>CEG</strong></td>
 <td>MBA Graduate Program - Samlino Group 🎓</td>
 <td>🇵🇹 Lisbon, Portugal</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/ceg/jobs/8233698003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>18d</td>
+<td>19d</td>
 </tr>
 <tr>
 <td><strong>CEG</strong></td>
 <td>Technology Graduate Program - Samlino Group 🎓</td>
 <td>🇵🇹 Lisbon, Portugal</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/ceg/jobs/8233691003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>18d</td>
+<td>19d</td>
 </tr>
 <tr>
 <td><strong>ComparaJá</strong></td>
 <td>Graduate Program, Finance - ComparaJá 🎓</td>
 <td>🇵🇹 Lisbon, Portugal</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/comparaja/jobs/8233758003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>18d</td>
+<td>19d</td>
 </tr>
 <tr>
 <td><strong>ComparaJá</strong></td>
 <td>Graduate Program, Management - ComparaJá 🎓</td>
 <td>🇵🇹 Lisbon, Portugal</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/comparaja/jobs/8233757003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>18d</td>
+<td>19d</td>
 </tr>
 <tr>
 <td><strong>ComparaJá</strong></td>
 <td>Graduate Program, Operations - ComparaJá 🎓</td>
 <td>🇵🇹 Lisbon, Portugal</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/comparaja/jobs/8233756003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>18d</td>
+<td>19d</td>
 </tr>
 <tr>
 <td><strong>ComparaJá</strong></td>
 <td>Graduate Program, Product - ComparaJá 🎓</td>
 <td>🇵🇹 Lisbon, Portugal</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/comparaja/jobs/8233755003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>18d</td>
+<td>19d</td>
 </tr>
 <tr>
 <td><strong>ComparaJá</strong></td>
 <td>MBA Graduate Program - ComparaJa 🎓</td>
 <td>🇵🇹 Lisbon, Portugal</td>
 <td><div align="center"><a href="https://job-boards.greenhouse.io/comparaja/jobs/8233729003"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>18d</td>
+<td>19d</td>
 </tr>
 <tr>
 <td><strong>Bosch Group</strong></td>
 <td>Extracurricular Internship: Sustainability Management in Purchasing (f/m/div.)</td>
 <td>🇵🇹 Aveiro, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000166621297"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>20d</td>
+<td>21d</td>
 </tr>
 <tr>
 <td><strong>Delivery Hero</strong></td>
 <td>Intern Sales Top Accounts North Portugal</td>
 <td>🇵🇹 Porto, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/deliveryhero/744000165086369"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>28d</td>
+<td>29d</td>
 </tr>
 <tr>
 <td><strong>SIXT</strong></td>
 <td>Intern Accounts Receivable (m/f/d) - French speaker</td>
 <td>🇵🇹 Lisbon, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/sixt/744000165003939"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>28d</td>
+<td>29d</td>
 </tr>
 <tr>
 <td><strong>Bosch Group</strong></td>
 <td>Extracurricular Internship: Eletronics Reliability Testing (f/m/div.)</td>
 <td>🇵🇹 Aveiro, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164790809"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>29d</td>
+<td>30d</td>
 </tr>
 <tr>
 <td><strong>Bosch Group</strong></td>
 <td>Extracurricular Internship: Embedded Data Engineer Intern – AI &amp; Computer Vision (f/m/div.)</td>
 <td>🇵🇹 Ovar, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164291879"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>31d</td>
+<td>32d</td>
 </tr>
 <tr>
 <td><strong>Bosch Group</strong></td>
 <td>Extracurricular Internship: Embedded Firmware Support &amp; GUI Developer (f/m/div.)</td>
 <td>🇵🇹 Ovar, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000164239489"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>31d</td>
+<td>32d</td>
 </tr>
 <tr>
 <td><strong>Bosch Group</strong></td>
 <td>Extracurricular Internship: Demand Planner (f/m/div.)</td>
 <td>🇵🇹 Aveiro, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000163824439"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>35d</td>
+<td>36d</td>
 </tr>
 <tr>
 <td><strong>Bosch Group</strong></td>
 <td>Extracurricular Internship – Talent Acquisiton &amp; Sourcer (f/m/div.)</td>
 <td>🇵🇹 Aveiro, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/boschgroup/744000163302801"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>38d</td>
+<td>39d</td>
 </tr>
 <tr>
 <td><strong>Red Bull</strong></td>
 <td>On Premise Marketing Intern</td>
 <td>🇵🇹 Lisbon, Lisbon, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/redbull/744000162557199"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>42d</td>
+<td>43d</td>
 </tr>
 <tr>
 <td><strong>Keenfinity</strong></td>
 <td>Finance Process Excellence Internship (m./f./div.)</td>
 <td>🇵🇹 ovar, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/keenfinity/744000160199042"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>55d</td>
+<td>56d</td>
 </tr>
 <tr>
 <td><strong>Natixis in Portugal</strong></td>
 <td>Support Functions Intern / Natixis Trainee Program 2027 S1</td>
 <td>🇵🇹 Lisbon, Lisbon, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/natixisinportugal/744000159699259"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>57d</td>
+<td>58d</td>
 </tr>
 <tr>
 <td><strong>Natixis in Portugal</strong></td>
 <td>Banking Intern / Natixis Trainee Program 2027 S1</td>
 <td>🇵🇹 Lisbon, Lisbon, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/natixisinportugal/744000159699077"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>57d</td>
+<td>58d</td>
 </tr>
 <tr>
 <td><strong>Natixis in Portugal</strong></td>
 <td>Support Functions Intern / Natixis Trainee Program 2027 S1</td>
 <td>🇵🇹 Porto, Porto, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/natixisinportugal/744000159699129"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>57d</td>
+<td>58d</td>
 </tr>
 <tr>
 <td><strong>Natixis in Portugal</strong></td>
 <td>IT Intern / Natixis Trainee Program 2027 S1</td>
 <td>🇵🇹 Porto, Porto, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/natixisinportugal/744000159699089"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>57d</td>
+<td>58d</td>
 </tr>
 <tr>
 <td><strong>Natixis in Portugal</strong></td>
 <td>Banking Intern / Natixis Trainee Program 2027 S1</td>
 <td>🇵🇹 Porto, Porto, Portugal</td>
 <td><div align="center"><a href="https://jobs.smartrecruiters.com/natixisinportugal/744000159699079"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>57d</td>
+<td>58d</td>
 </tr>
 <tr>
 <td><strong>1GLOBAL</strong></td>
 <td>Pre-Sales Intern</td>
 <td>🇵🇹 Lisbon, Lisbon, Portugal</td>
 <td><div align="center"><a href="https://apply.workable.com/j/A7C9544076"><img src="../assets/apply.png" width="70" alt="Apply"></a> <a href="https://jobdrop.email/?src=github-row"><img src="../assets/jobdrop-mini.png" width="26" alt="Get similar roles by email"></a></div></td>
-<td>59d</td>
+<td>2mo</td>
 </tr>
 <tr>
 <td><strong>Inetum</strong></td>
